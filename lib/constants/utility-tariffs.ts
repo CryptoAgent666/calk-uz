@@ -88,8 +88,12 @@ export const GAS_TIERS_WINTER: TariffTier[] = [
 // и расчёт по категориям жилья — lib/constants/utility-regions.ts.
 export const WATER_COLD_RATE = 3808
 
-/** Hot water tariff (UZS per m3) */
-export const WATER_HOT_RATE = 8928.67
+/**
+ * Горячая вода по счётчику, Ташкент (Veolia Energy Tashkent), сум/м³ с НДС.
+ * С 10.12.2026 — 11 607 (ПКМ-644 от 25.11.2026, прил., п. 21); до этого 8 928,67.
+ * Без счётчика — 45 330 сум на человека в месяц, в общежитиях — 33 720.
+ */
+export const WATER_HOT_RATE = 11607
 
 // Note: canalization (водоотведение) is NOT a separate constant — the official
 // Tashkent metered cold-water tariff (3808) already bundles sewerage for both
@@ -99,8 +103,12 @@ export const WATER_HOT_RATE = 8928.67
 // HEATING (Отопление / Isitish)
 // =============================================
 
-/** Central heating tariff (UZS per m2 per day) */
-export const HEATING_RATE_PER_M2_DAY = 241.44
+/**
+ * Центральное отопление, Ташкент (Veolia Energy Tashkent), сум за м² в сутки с НДС.
+ * С 10.12.2026 — 314 (ПКМ-644 от 25.11.2026, прил., п. 21); до этого 241,44.
+ * С 2028 года индексация раз в год с 1 мая, не больше 10%.
+ */
+export const HEATING_RATE_PER_M2_DAY = 314
 
 /** Heating season months (October through March) */
 export const HEATING_SEASON_MONTHS = [10, 11, 12, 1, 2, 3]

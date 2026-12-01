@@ -25,6 +25,14 @@ export const UPDATES: UpdateBlock[] = [
     dateLabelUz: "2026-yil 1-dekabr",
     items: [
       {
+        titleRu: "Отопление и горячая вода в Ташкенте: новые тарифы с 10 декабря",
+        titleUz: "Toshkentda isitish va issiq suv: 10-dekabrdan yangi tariflar",
+        descRu:
+          "Постановлением Кабмина № 644 от 25 ноября 2026 года с 10 декабря в Ташкенте (Veolia Energy Tashkent) действуют новые тарифы с НДС: отопление — 314 сум за м² в сутки вместо 241,44, горячая вода по счётчику — 11 607 сум за кубометр вместо 8 928,67, без счётчика — 45 330 сум на человека в месяц, в общежитиях — 33 720. Тепловая энергия — 203 636 сум за Гкал. С 2028 года тарифы будут индексировать раз в год с 1 мая, не больше чем на 10%. Калькуляторы отопления, воды и коммунальных услуг считают по новым тарифам; отопление квартиры 60 м² за сезон около 140 дней — около 2,6 млн сум вместо 2 млн.",
+        descUz:
+          "Vazirlar Mahkamasining 2026-yil 25-noyabrdagi 644-son qarori bilan 10-dekabrdan Toshkentda (Veolia Energy Tashkent) QQS bilan yangi tariflar amal qiladi: isitish — kuniga m² uchun 241,44 o'rniga 314 so'm, hisoblagich bo'yicha issiq suv — kub metri 8 928,67 o'rniga 11 607 so'm, hisoblagichsiz — kishi boshiga oyiga 45 330 so'm, yotoqxonalarda — 33 720. Issiqlik energiyasi — Gkal uchun 203 636 so'm. 2028-yildan tariflar har yili 1-maydan bir marta, 10% dan oshmagan miqdorda indeksatsiya qilinadi. Isitish, suv va kommunal xizmatlar kalkulyatorlari yangi tariflar bo'yicha hisoblaydi; 60 m² kvartirani taxminan 140 kunlik mavsumda isitish 2 mln o'rniga taxminan 2,6 mln so'm turadi.",
+      },
+      {
         titleRu: "НДС: экспорт на упрощённом порядке 6% — не всегда",
         titleUz: "QQS: soddalashtirilgan tartibda eksport 6% — har doim emas",
         descRu:
