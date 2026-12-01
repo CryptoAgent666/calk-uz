@@ -20,6 +20,21 @@ export interface UpdateBlock {
 
 export const UPDATES: UpdateBlock[] = [
   {
+    date: "2026-12-01",
+    dateLabelRu: "1 декабря 2026",
+    dateLabelUz: "2026-yil 1-dekabr",
+    items: [
+      {
+        titleRu: "НДС: экспорт на упрощённом порядке 6% — не всегда",
+        titleUz: "QQS: soddalashtirilgan tartibda eksport 6% — har doim emas",
+        descRu:
+          "В калькуляторе НДС было написано, что весь экспорт на упрощённом порядке облагается по 6%. Налоговый комитет 26 ноября 2026 года уточнил: 6% применяются только к операциям, которые облагаются НДС в Узбекистане, то есть когда местом реализации признаётся Узбекистан (ст. 238 НК). Если по ст. 241 НК место реализации услуги находится за пределами страны, узбекский НДС не начисляется вовсе — это не нулевая ставка, а операция вне сферы НДС. Исправили статью и FAQ на обоих языках. Ставка 12% в калькуляторе не менялась.",
+        descUz:
+          "QQS kalkulyatorida soddalashtirilgan tartibdagi barcha eksport 6% bilan soliqqa tortiladi deb yozilgan edi. Soliq qo'mitasi 2026-yil 26-noyabrda aniqlashtirdi: 6% faqat O'zbekistonda QQSga tortiladigan operatsiyalarga, ya'ni realizatsiya joyi O'zbekiston deb e'tirof etilganda qo'llaniladi (SK 238-moddasi). SK 241-moddasiga ko'ra xizmatni realizatsiya qilish joyi mamlakatdan tashqarida bo'lsa, O'zbekiston QQSi umuman hisoblanmaydi — bu nol stavka emas, QQS doirasidan tashqaridagi operatsiya. Maqola va FAQ ikkala tilda tuzatildi. Kalkulyatordagi 12% stavka o'zgarmadi.",
+      },
+    ],
+  },
+  {
     date: "2026-11-09",
     dateLabelRu: "9 ноября 2026",
     dateLabelUz: "2026-yil 9-noyabr",
@@ -450,9 +465,9 @@ export const UPDATES: UpdateBlock[] = [
         titleRu: "Упрощённый НДС 6% для общепита, торговли и услуг",
         titleUz: "Umumiy ovqatlanish, savdo va xizmatlar uchun soddalashtirilgan 6% QQS",
         descRu:
-          "Указом Президента № УП-100 от 26 мая 2026 года у субъектов предпринимательства, основной вид деятельности которых — общественное питание, торговля или оказание услуг, появилась добровольная альтернатива обычному НДС: ставка 6% со всего оборота по реализации при налоге на прибыль 0%. Режим действует до 1 января 2030 года. Права на зачёт входного НДС у продавца нет, отрицательная разница списывается — но покупатель у такого поставщика зачёт получает. Импорт облагается по 12%, экспорт — по 6% без нулевой ставки. Крупным налогоплательщикам и компаниям с госдолей от 50% режим недоступен, ограничений по обороту и числу работников у него нет. Добавили описание в статью про НДС с двумя оговорками: фактически ставка применяется не ранее 1 июля 2026 года, а изменения в Налоговый кодекс под этот режим до сих пор не внесены. Попутно исправили название указа: на lex.uz он значится как УП-100, а не ПФ-100 — «ПФ» это узбекский префикс Prezident Farmoni, в русских текстах он не используется.",
+          "Указом Президента № УП-100 от 26 мая 2026 года у субъектов предпринимательства, основной вид деятельности которых — общественное питание, торговля или оказание услуг, появилась добровольная альтернатива обычному НДС: ставка 6% со всего оборота по реализации при налоге на прибыль 0%. Режим действует до 1 января 2030 года. Права на зачёт входного НДС у продавца нет, отрицательная разница списывается — но покупатель у такого поставщика зачёт получает. Импорт облагается по 12%, экспорт — по 6% без нулевой ставки, если место реализации — Узбекистан (уточнено 1 декабря 2026 года, см. запись выше). Крупным налогоплательщикам и компаниям с госдолей от 50% режим недоступен, ограничений по обороту и числу работников у него нет. Добавили описание в статью про НДС с двумя оговорками: фактически ставка применяется не ранее 1 июля 2026 года, а изменения в Налоговый кодекс под этот режим до сих пор не внесены. Попутно исправили название указа: на lex.uz он значится как УП-100, а не ПФ-100 — «ПФ» это узбекский префикс Prezident Farmoni, в русских текстах он не используется.",
         descUz:
-          "Prezidentning 2026-yil 26-maydagi UP-100 Farmoni bilan asosiy faoliyat turi umumiy ovqatlanish, savdo yoki xizmat ko'rsatish bo'lgan tadbirkorlik subyektlarida oddiy QQSga ixtiyoriy muqobil paydo bo'ldi: foyda solig'i 0% bo'lganda realizatsiya bo'yicha butun aylanmadan 6% stavka. Rejim 2030-yil 1-yanvarigacha amal qiladi. Sotuvchida kirim QQSni hisobga olish huquqi yo'q, manfiy farq hisobdan chiqariladi — lekin bunday yetkazib beruvchidan sotib oluvchi hisobga olish huquqini oladi. Import 12%, eksport esa nol stavkasiz 6% bilan soliqqa tortiladi. Yirik soliq to'lovchilar va davlat ulushi 50% dan ortiq kompaniyalar uchun rejim mavjud emas, aylanma va xodimlar soni bo'yicha cheklovlari yo'q. QQS haqidagi maqolaga ikkita izoh bilan tavsif qo'shdik: amalda stavka 2026-yil 1-iyuldan oldin qo'llanilmaydi, Soliq kodeksiga esa bu rejim bo'yicha o'zgartishlar hanuz kiritilmagan. Shu bilan birga farmon nomini tuzatdik: lex.uzda u PF-100 emas, UP-100 deb yuritiladi.",
+          "Prezidentning 2026-yil 26-maydagi UP-100 Farmoni bilan asosiy faoliyat turi umumiy ovqatlanish, savdo yoki xizmat ko'rsatish bo'lgan tadbirkorlik subyektlarida oddiy QQSga ixtiyoriy muqobil paydo bo'ldi: foyda solig'i 0% bo'lganda realizatsiya bo'yicha butun aylanmadan 6% stavka. Rejim 2030-yil 1-yanvarigacha amal qiladi. Sotuvchida kirim QQSni hisobga olish huquqi yo'q, manfiy farq hisobdan chiqariladi — lekin bunday yetkazib beruvchidan sotib oluvchi hisobga olish huquqini oladi. Import 12%, eksport esa realizatsiya joyi O'zbekiston bo'lsa nol stavkasiz 6% bilan soliqqa tortiladi (2026-yil 1-dekabrda aniqlashtirildi, yuqoridagi yozuvga qarang). Yirik soliq to'lovchilar va davlat ulushi 50% dan ortiq kompaniyalar uchun rejim mavjud emas, aylanma va xodimlar soni bo'yicha cheklovlari yo'q. QQS haqidagi maqolaga ikkita izoh bilan tavsif qo'shdik: amalda stavka 2026-yil 1-iyuldan oldin qo'llanilmaydi, Soliq kodeksiga esa bu rejim bo'yicha o'zgartishlar hanuz kiritilmagan. Shu bilan birga farmon nomini tuzatdik: lex.uzda u PF-100 emas, UP-100 deb yuritiladi.",
       },
       {
         titleRu: "Налоги ИП: пример считался по ставке 4%, ИНПС убран",
