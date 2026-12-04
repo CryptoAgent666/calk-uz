@@ -307,7 +307,7 @@ export const CALCULATOR_ARTICLES: CalculatorArticle[] = [
       'Виды вкладов: срочный (с фиксированной ставкой, без досрочного снятия), накопительный (с возможностью пополнения), до востребования (низкая ставка, свободный доступ). Расчёт простых процентов: Доход = Сумма × Ставка × Срок(дней) / 365. Расчёт с ежемесячной капитализацией: Итого = Сумма × (1 + Ставка/12)^Месяцы. Капитализация увеличивает доходность за счёт начисления процентов на проценты.',
       'Пример расчёта: вклад 100 000 000 сум на 12 месяцев под 24% годовых. Без капитализации: доход = 100 000 000 × 24% = 24 000 000 сум, итого 124 000 000 сум. С ежемесячной капитализацией: итого = 100 000 000 × (1 + 0,02)^12 = 126 824 179 сум, доход = 26 824 179 сум — на 2 824 179 сум больше. Эффективная ставка при капитализации: 26,82% вместо номинальных 24%.',
       'Проценты по вкладам физических лиц не облагаются НДФЛ, если вкладчик — налоговый резидент Узбекистана (п. 13 ст. 378 НК, льгота действует с 1998 года). С нерезидентов банк удерживает 10% при выплате процентов (п. 1 ст. 382 НК): льготы раздела о НДФЛ на нерезидентов не распространяются (п. 2 ч. 1 ст. 366 НК), снизить или вернуть налог можно только по соглашению об избежании двойного налогообложения, предъявив сертификат резидентства. Вклады физических лиц гарантированы Фондом гарантирования вкладов граждан в банках на сумму до 200 000 000 сум (эквивалент) на одного вкладчика в одном банке. Это означает, что даже при банкротстве банка вкладчик получит возмещение в пределах гарантированной суммы.',
-      'Для максимизации дохода рекомендуется: выбирать вклады с ежемесячной капитализацией; сравнивать ставки нескольких банков (наш калькулятор сравнения вкладов поможет); распределять крупные суммы между банками в пределах гарантии (200 млн сум на банк); учитывать реальную доходность с поправкой на инфляцию. При инфляции 6,4% (сентябрь 2026) и ставке 20% реальная доходность составляет около 13,6%. Для вкладов в валюте следите за курсом через наш конвертер валют.',
+      'Для максимизации дохода рекомендуется: выбирать вклады с ежемесячной капитализацией; сравнивать ставки нескольких банков, просчитав каждый вклад в этом калькуляторе; распределять крупные суммы между банками в пределах гарантии (200 млн сум на банк); учитывать реальную доходность с поправкой на инфляцию. При инфляции 6,4% (сентябрь 2026) и ставке 20% реальная доходность составляет около 13,6%. Для вкладов в валюте следите за курсом через наш конвертер валют.',
     ],
     paragraphsUz: [
       "O'zbekistonda bank omonatlar bo'yicha stavkalar milliy valyutada (so'm) yillik 17% dan 22,5% gacha, 2026-yil avgustida aholi omonatlari bo'yicha o'rtacha stavka 18,4% (MB ma'lumotlari), va xorijiy valyutada (dollar/yevro) yillik 4% dan 7% gacha. So'mdagi yuqori stavkalar MB kalit stavkasi 14% va inflyatsiyani qoplash zarurati bilan bog'liq. Depozit kalkulyatori foizlar kapitalizatsiyasi, muddat va joylashtirish shartlarini hisobga olgan holda omonat bo'yicha daromadni hisoblaydi.",
@@ -369,41 +369,6 @@ export const CALCULATOR_ARTICLES: CalculatorArticle[] = [
     ],
   },
 
-  {
-    slug: 'bank-rates',
-    lastUpdated: '2026-11-01',
-    sources: [
-      { name: 'Центральный банк РУз', url: 'https://cbu.uz' },
-    ],
-    paragraphsRu: [
-      'Калькулятор пересчитывает сумму в долларах по официальному курсу ЦБ: с ним удобно сравнивать курсы покупки и продажи, которые объявляет ваш банк. Разница между курсом покупки и продажи (спред) в банках обычно составляет от 50 до 200 сум на каждый доллар. Для крупных сумм эта разница может составить значительную экономию.',
-      'Основные банки Узбекистана, предлагающие обмен валют: Национальный банк ВЭД, Ипотека-банк, Капиталбанк, Хамкорбанк, Давр-банк, Infinbank, Uzum Bank. Каждый банк устанавливает свои курсы, которые могут отличаться от курса ЦБ. Как правило, крупные банки предлагают более выгодные курсы для клиентов с большими суммами обмена. Курсы обновляются в течение рабочего дня.',
-      'Пример экономии: при обмене 5 000 USD разница в курсе всего 100 сум даёт экономию 500 000 сум. При обмене 10 000 USD — уже 1 000 000 сум. Поэтому перед обменом крупных сумм рекомендуется сравнить курсы в нескольких банках. Помимо наличного обмена, банки предлагают конвертацию через мобильные приложения — часто с более выгодным курсом.',
-      'Для предприятий и юридических лиц курсы конвертации устанавливаются индивидуально на основе межбанковских торгов. Объём торгов на валютной бирже определяет рыночный курс. Юридические лица обязаны проводить конвертацию через уполномоченные банки. Для расчёта таможенных пошлин используется исключительно официальный курс ЦБ на дату таможенного оформления.',
-      'Рекомендации по обмену валют: сравнивайте курсы до обмена; для сумм свыше $500 обращайтесь в банк, а не обменный пункт; при регулярных переводах рассмотрите мультивалютную карту; следите за динамикой курса — сезонные колебания могут составлять 3-5%; для международных переводов используйте наш калькулятор денежных переводов.',
-    ],
-    paragraphsUz: [
-      "Kalkulyator dollardagi summani MBning rasmiy kursi bo'yicha qayta hisoblaydi: u bilan bankingiz e'lon qilgan sotib olish va sotish kurslarini solishtirish qulay. Banklarda sotib olish va sotish kursi o'rtasidagi farq (spred) odatda har bir dollar uchun 50 dan 200 so'mgacha.",
-      "Valyuta ayirboshlashni taklif etuvchi O'zbekistonning asosiy banklari: Milliy bank TIF, Ipoteka-bank, Kapitalbank, Hamkorbank, Davr-bank, Infinbank, Uzum Bank. Har bir bank o'z kurslarini belgilaydi. Odatda yirik banklar katta miqdordagi ayirboshlash uchun foydaliroq kurslar taklif etadi.",
-      "Tejash misoli: 5 000 USD ayirboshlashda kursdagi atigi 100 so'mlik farq 500 000 so'mlik tejash beradi. 10 000 USD da — 1 000 000 so'm. Shuning uchun yirik summalarni ayirboshlashdan oldin bir nechta banklardagi kurslarni solishtirish tavsiya etiladi.",
-      "Korxonalar va yuridik shaxslar uchun konvertatsiya kurslari banklar aro savdolar asosida individual belgilanadi. Bojxona boji hisobi uchun faqat bojxona rasmiylash sanasidagi MB rasmiy kursi qo'llaniladi.",
-      "Valyuta ayirboshlash bo'yicha tavsiyalar: ayirboshlashdan oldin kurslarni solishtiring; $500 dan ortiq summalarda ayirboshlash punkti emas, bankka murojaat qiling; muntazam o'tkazmalar uchun multivalyuta kartasini ko'rib chiqing; kurs dinamikasini kuzatib boring — mavsumiy tebranishlar 3-5% bo'lishi mumkin.",
-    ],
-    faqRu: [
-      { question: 'Чем курс банков отличается от курса ЦБ?', answer: 'Банки устанавливают свои курсы с небольшим спредом (50-200 сум/доллар) относительно курса ЦБ. Курс покупки ниже, курс продажи выше.' },
-      { question: 'Где выгоднее менять валюту — в банке или обменном пункте?', answer: 'Для сумм от $500 обычно выгоднее в банке. Мелкие суммы — без существенной разницы.' },
-      { question: 'Как часто обновляются курсы банков?', answer: 'В течение рабочего дня. Официальный курс ЦБ обновляется ежедневно до 16:00.' },
-      { question: 'Можно ли обменять валюту через мобильное приложение?', answer: 'Да, большинство банков предлагают конвертацию в приложении, часто с более выгодным курсом, чем в кассе.' },
-      { question: 'Какой курс используется для таможенных расчётов?', answer: 'Исключительно официальный курс ЦБ на дату таможенного оформления.' },
-    ],
-    faqUz: [
-      { question: "Banklar kursi MB kursidan nimasi bilan farq qiladi?", answer: "Banklar MB kursiga nisbatan kichik spred (dollar uchun 50-200 so'm) bilan o'z kurslarini belgilaydi. Sotib olish kursi pastroq, sotish kursi yuqoriroq." },
-      { question: "Valyutani qayerda foydaliroq ayirboshlash mumkin?", answer: "$500 dan ortiq summalar uchun odatda bankda foydaliroq. Kichik summalar uchun sezilarli farq yo'q." },
-      { question: "Bank kurslari qanchalik tez-tez yangilanadi?", answer: "Ish kuni davomida. MB rasmiy kursi har kuni 16:00 gacha yangilanadi." },
-      { question: "Mobil ilova orqali valyuta ayirboshlash mumkinmi?", answer: "Ha, ko'pchilik banklar ilovada konvertatsiya taklif etadi, ko'pincha kassadagiga qaraganda foydaliroq kursda." },
-      { question: "Bojxona hisoblari uchun qaysi kurs qo'llaniladi?", answer: "Faqat bojxona rasmiylash sanasidagi MB rasmiy kursi." },
-    ],
-  },
 
   {
     slug: 'customs',
@@ -1075,42 +1040,6 @@ export const CALCULATOR_ARTICLES: CalculatorArticle[] = [
     ],
   },
 
-  {
-    slug: 'remittances',
-    lastUpdated: '2026-11-01',
-    sources: [
-      { name: 'Центральный банк РУз', url: 'https://cbu.uz' },
-      { name: 'Всемирный банк — Миграция', url: 'https://worldbank.org' },
-    ],
-    paragraphsRu: [
-      'Калькулятор денежных переводов рассчитывает стоимость отправки денег из/в Узбекистан с учётом комиссий и курсов обмена. Узбекистан — один из крупнейших получателей денежных переводов в Центральной Азии: в 2025 году поступило $18,9 млрд (данные Центрального банка). Основные коридоры: Россия → Узбекистан, Казахстан → Узбекистан, Турция → Узбекистан, ОАЭ → Узбекистан.',
-      'Системы переводов и комиссии (ориентировочно): Western Union — 1-3% (от $5 за мелкие суммы); MoneyGram — 1,5-3%; Золотая Корона (Koronapay) — 1-1,5% (самая популярная для переводов из России); Contact — 1-2%; банковский SWIFT — $15-30 фиксированно; мобильные переводы через Uzum и Click — 0,5-1% внутри Узбекистана. Для крупных сумм (свыше $1 000) банковский SWIFT обычно выгоднее по совокупности расходов.',
-      'Пример: трудовой мигрант отправляет $500 из России в Узбекистан. Koronapay: комиссия ~$7 (1,4%), получение ~$493 в сумах по курсу ЦБ. Western Union: комиссия ~$12 (2,4%), получение ~$488. Банковский SWIFT: комиссия ~$25, получение ~$475. Через Uzum Bank (карта→карта): комиссия ~$3 (0,6%) — самый выгодный вариант при наличии карт обоих банков.',
-      'При получении перевода в Узбекистане важно учитывать курс конвертации: коммерческие банки предлагают курс на 0,5-2% ниже официального курса ЦБ РУз. Получение через пункты выдачи банков (Ipoteka bank, Kapitalbank, NBU, Hamkorbank) — бесплатно при предъявлении паспорта и кода перевода. Вывозить наличную валюту без декларации можно в эквиваленте до 100 млн сум, при большей сумме декларируется вся сумма. Указ от 27 августа 2026 года поручил подготовить повышение порога до $10 000, пока он не действует.',
-      'Калькулятор переводов считает один выбранный способ: введите сумму, валюту, комиссию и курс — он покажет, сколько получит адресат и каким вышел эффективный курс. Чтобы сравнить способы, подставьте их комиссии по очереди.',
-    ],
-    paragraphsUz: [
-      "Pul o'tkazmalari kalkulyatori O'zbekistonga/dan pul jo'natish narxini komissiyalar va ayirboshlash kurslarini hisobga olib hisoblaydi. O'zbekiston Markaziy Osiyoda pul o'tkazmalarining eng yirik oluvchilaridan biri: 2025-yilda $18,9 mlrd kelib tushgan (Markaziy bank ma'lumotlari). Asosiy yo'nalishlar: Rossiya → O'zbekiston, Qozog'iston → O'zbekiston, Turkiya → O'zbekiston, BAA → O'zbekiston.",
-      "O'tkazma tizimlari va komissiyalar (taxminan): Western Union — 1-3% (kichik summalar uchun $5 dan); MoneyGram — 1,5-3%; Zolotaya Korona (Koronapay) — 1-1,5% (Rossiyadan o'tkazmalar uchun eng mashhur); Contact — 1-2%; bank SWIFT — qat'iy $15-30; Uzum va Click orqali mobil o'tkazmalar — O'zbekiston ichida 0,5-1%. Yirik summalar ($1 000 dan ortiq) uchun bank SWIFT odatda umumiy xarajatlar bo'yicha foydaliroq.",
-      "Misol: mehnat migranti Rossiyadan O'zbekistonga $500 jo'natadi. Koronapay: komissiya ~$7 (1,4%), MB kursida ~$493 so'mda olinadi. Western Union: komissiya ~$12 (2,4%), ~$488 olinadi. Bank SWIFT: komissiya ~$25, ~$475 olinadi. Uzum Bank (karta→karta): komissiya ~$3 (0,6%) — ikkala bank kartasi mavjud bo'lganda eng foydali variant.",
-      "O'zbekistonda o'tkazma olishda konvertatsiya kursini hisobga olish muhim: tijorat banklari O'zbekiston MB rasmiy kursidan 0,5-2% past kurs taklif etadi. Banklarning berilish punktlari (Ipoteka bank, Kapitalbank, NBU, Hamkorbank) orqali olish — pasport va o'tkazma kodi taqdim etilganda bepul. Naqd valyutani deklaratsiyasiz 100 mln so'm ekvivalentigacha olib chiqish mumkin, undan ko'p bo'lsa butun summa deklaratsiya qilinadi. 2026-yil 27-avgustdagi farmon chegarani $10 000 gacha oshirishni tayyorlashni topshirgan, u hali amal qilmaydi.",
-      "O'tkazmalar kalkulyatori tanlangan bitta usulni hisoblaydi: summa, valyuta, komissiya va kursni kiriting — oluvchi qancha olishini va samarali kursni ko'rsatadi. Usullarni solishtirish uchun ularning komissiyalarini navbat bilan kiriting.",
-    ],
-    faqRu: [
-      { question: 'Какой самый дешёвый способ перевода?', answer: 'Карта→карта через Uzum/банк (0,5-1%). Из России — Koronapay (1-1,5%). Для крупных сумм — SWIFT ($15-30 фиксированно).' },
-      { question: 'Сколько берёт Western Union?', answer: '1-3% от суммы. За перевод $500 — комиссия около $10-15. Koronapay дешевле: $5-7 за ту же сумму.' },
-      { question: 'Как получить перевод в Узбекистане?', answer: 'В банковском отделении с паспортом и кодом перевода (Ipoteka bank, Kapitalbank, NBU). Или через мобильное приложение банка.' },
-      { question: 'Какой лимит на провоз наличных без декларации?', answer: 'Вывоз без декларации — до эквивалента 100 млн сум. При большей сумме декларируется вся сумма. Повышение порога до $10 000 пока только готовится.' },
-      { question: 'Какой объём переводов в Узбекистан?', answer: '$18,9 млрд в 2025 году. Основной коридор — Россия: 72,4% поступлений в I квартале 2026 года (годом ранее 77,6%).' },
-    ],
-    faqUz: [
-      { question: "Pul o'tkazishning eng arzon usuli qanday?", answer: "Karta→karta Uzum/bank orqali (0,5-1%). Rossiyadan — Koronapay (1-1,5%). Yirik summalar uchun — SWIFT (qat'iy $15-30)." },
-      { question: "Western Union qancha oladi?", answer: "Summaning 1-3%. $500 o'tkazma uchun komissiya taxminan $10-15. Koronapay arzonroq: xuddi shu summa uchun $5-7." },
-      { question: "O'zbekistonda o'tkazmani qanday olish mumkin?", answer: "Bank bo'limida pasport va o'tkazma kodi bilan (Ipoteka bank, Kapitalbank, NBU). Yoki bank mobil ilovasi orqali." },
-      { question: "Deklaratsiyasiz naqd pul olib o'tish limiti qancha?", answer: "Deklaratsiyasiz olib chiqish — 100 mln so'm ekvivalentigacha. Undan ko'p bo'lsa butun summa deklaratsiya qilinadi. Chegarani $10 000 gacha oshirish hali tayyorlanmoqda." },
-      { question: "O'zbekistonga o'tkazmalar hajmi qancha?", answer: "2025-yilda $18,9 mlrd. Asosiy yo'nalish — Rossiya: 2026-yil I choragida tushumlarning 72,4% i (bir yil oldin 77,6%)." },
-    ],
-  },
 
   {
     slug: 'vat-threshold',
@@ -1755,42 +1684,6 @@ export const CALCULATOR_ARTICLES: CalculatorArticle[] = [
     ],
   },
 
-  {
-    slug: 'deposit-comparison',
-    lastUpdated: '2026-11-01',
-    sources: [
-      { name: 'Центральный банк РУз', url: 'https://cbu.uz' },
-      { name: 'Фонд гарантирования вкладов', url: 'https://dif.uz' },
-    ],
-    paragraphsRu: [
-      'Калькулятор сравнения вкладов позволяет сопоставить условия депозитов в разных банках Узбекистана по итоговой сумме с ежемесячной капитализацией. Для объективного сравнения важно использовать эффективную годовую ставку (ЭГС), а не номинальную — вклад под 23% с ежемесячной капитализацией может быть выгоднее вклада под 24% с выплатой в конце срока.',
-      'Ставки по вкладам в банках Узбекистана (2026): в сумах — 17-22,5% годовых (топ-ставки у Ипотека-банк, Капиталбанк, Давр Банк); в долларах США — 4-7% (Узнацбанк, Асакабанк); в евро — 2-4%. Срок вкладов: от 3 месяцев до 3 лет. Минимальная сумма: от 100 000 сум до 1 000 000 сум в зависимости от банка.',
-      'Ключевые параметры для сравнения: номинальная ставка, частота капитализации (ежемесячная выгоднее квартальной на 1-2%), возможность пополнения, условия досрочного снятия (потеря процентов — полная или частичная), минимальная сумма и минимальный срок. Некоторые вклады с высокой ставкой не допускают досрочное снятие или пополнение.',
-      'Все вклады физических лиц в банках Узбекистана гарантированы Фондом гарантирования вкладов граждан. Максимальная сумма возмещения — до 200 млн сум на одного вкладчика в одном банке. Проценты по вкладам физических лиц не облагаются НДФЛ, если вкладчик — налоговый резидент Узбекистана (п. 13 ст. 378 НК, льгота действует с 1998 года). С нерезидентов банк удерживает 10% при выплате процентов (п. 1 ст. 382 НК): льготы раздела о НДФЛ на нерезидентов не распространяются (п. 2 ч. 1 ст. 366 НК), снизить или вернуть налог можно только по соглашению об избежании двойного налогообложения, предъявив сертификат резидентства.',
-      'Наш калькулятор сравнения вкладов позволяет ввести параметры двух и более вкладов и увидеть: эффективную ставку, итоговый доход, разницу между вкладами в абсолютных числах. Пример: Вклад А — 24% с годовой капитализацией (ЭГС 24%). Вклад Б — 23% с ежемесячной капитализацией (ЭГС 25,59%). На 50 млн за 1 год: А принесёт 12 000 000, Б — 12 795 000. Разница: 795 000 сум в пользу Б.',
-    ],
-    paragraphsUz: [
-      "Omonatlarni solishtirish kalkulyatori O'zbekiston turli banklaridagi depozit shartlarini oylik kapitalizatsiyali yakuniy summa bo'yicha solishtiradi. Ob'ektiv solishtirish uchun nominal emas, samarali yillik stavkani (SYS) ishlatish muhim — oylik kapitalizatsiyali 23% omonat muddat oxiridagi to'lovli 24% omonatdan foydaliroq bo'lishi mumkin.",
-      "O'zbekiston banklarida omonat stavkalari (2026): so'mda — yillik 17-22,5% (eng yuqori stavkalar Ipoteka-bank, Kapitalbank, Davr Bank da); AQSh dollarida — 4-7% (O'zmilliybank, Asakabank); yevroda — 2-4%. Omonat muddatlari: 3 oydan 3 yilgacha. Minimal summa: bankga qarab 100 000 so'mdan 1 000 000 so'mgacha.",
-      "Solishtirish uchun asosiy parametrlar: nominal stavka, kapitalizatsiya chastotasi (oylik choraklikdan 1-2% foydaliroq), to'ldirish imkoniyati, muddatidan oldin yechib olish shartlari (foizlarni yo'qotish — to'liq yoki qisman), minimal summa va minimal muddat. Yuqori stavkali ba'zi omonatlar muddatidan oldin yechib olish yoki to'ldirishga ruxsat bermaydi.",
-      "O'zbekiston banklaridagi jismoniy shaxslarning barcha omonatlari Fuqarolar omonatlarini kafolatlash fondi tomonidan kafolatlangan. Maksimal qoplov summasi — bir omonatchiga bir bankda 200 mln so'mgacha. Jismoniy shaxslarning bank omonatlari bo'yicha foizlar, agar omonatchi O'zbekiston soliq rezidenti bo'lsa, JShShSga tortilmaydi (SK 378-moddasi 13-bandi, imtiyoz 1998-yildan amal qiladi). Norezidentlardan bank foizlarni to'lashda 10% ushlab qoladi (SK 382-moddasi 1-bandi): JShShS bo'limidagi imtiyozlar norezidentlarga tatbiq etilmaydi (SK 366-moddasi 1-qismi 2-bandi), soliqni faqat qo'sh soliqqa tortishning oldini olish to'g'risidagi bitim asosida, rezidentlik sertifikatini taqdim etib, kamaytirish yoki qaytarish mumkin.",
-      "Bizning omonatlarni solishtirish kalkulyatorimiz ikki va undan ortiq omonat parametrlarini kiritish va ko'rish imkonini beradi: samarali stavka, yakuniy daromad, omonatlar orasidagi farqni mutlaq raqamlarda. Misol: A omonat — yillik kapitalizatsiyali 24% (SYS 24%). B omonat — oylik kapitalizatsiyali 23% (SYS 25,59%). 50 mln ga 1 yilga: A 12 000 000 keltiradi, B — 12 795 000. Farq: B foydasiga 795 000 so'm.",
-    ],
-    faqRu: [
-      { question: 'Как сравнить вклады в разных банках?', answer: 'По эффективной годовой ставке (с учётом капитализации), а не по номинальной. Наш калькулятор покажет реальный доход.' },
-      { question: 'Какие ставки по вкладам в 2026?', answer: 'В сумах: 17-22,5% годовых. В долларах: 4-7%. В евро: 2-4%. Зависит от банка и срока.' },
-      { question: 'Лучше ежемесячная капитализация или выплата в конце?', answer: 'Ежемесячная капитализация выгоднее: повышает эффективную ставку на 1-3% в зависимости от номинальной ставки.' },
-      { question: 'Застрахованы ли вклады?', answer: 'Да, все вклады физлиц гарантированы Фондом гарантирования до 200 млн сум на одного вкладчика в одном банке.' },
-      { question: 'Облагается ли доход по вкладам налогом?', answer: 'Нет, если вы налоговый резидент Узбекистана: проценты по вкладам в банках освобождены от НДФЛ (п. 13 ст. 378 НК). С нерезидентов банк удерживает 10% при выплате процентов.' },
-    ],
-    faqUz: [
-      { question: "Turli banklardagi omonatlarni qanday solishtirish mumkin?", answer: "Nominal emas, samarali yillik stavka (kapitalizatsiyani hisobga olgan holda) bo'yicha. Kalkulyatorimiz haqiqiy daromadni ko'rsatadi." },
-      { question: "2026-yilda omonat stavkalari qanday?", answer: "So'mda: yillik 17-22,5%. Dollarda: 4-7%. Yevroda: 2-4%. Bank va muddatga bog'liq." },
-      { question: "Oylik kapitalizatsiya yoki oxirida to'lov yaxshiroqmi?", answer: "Oylik kapitalizatsiya foydaliroq: nominal stavkaga qarab samarali stavkani 1-3% ga oshiradi." },
-      { question: "Omonatlar sug'urtalanganmi?", answer: "Ha, barcha jismoniy shaxs omonatlari Kafolatlash fondi tomonidan bir omonatchiga bir bankda 200 mln so'mgacha kafolatlangan." },
-      { question: "Omonat daromadi soliqqa tortiladimi?", answer: "Yo'q, agar siz O'zbekiston soliq rezidenti bo'lsangiz: bank omonatlari bo'yicha foizlar JShShSdan ozod qilingan (SK 378-moddasi 13-bandi). Norezidentlardan bank foizlarni to'lashda 10% ushlab qoladi." },
-    ],
-  },
 
   {
     slug: 'money-transfer',
@@ -1859,35 +1752,6 @@ export const CALCULATOR_ARTICLES: CalculatorArticle[] = [
     ],
   },
 
-  {
-    slug: 'trip-cost',
-    lastUpdated: '2026-11-07',
-    sources: [],
-    paragraphsRu: [
-      'Калькулятор стоимости поездки помогает заранее оценить расходы на автомобильное путешествие по Узбекистану. Дорожная сеть страны насчитывает более 180 000 км дорог, связывающих все регионы — от Ташкента до Нукуса. Калькулятор считает топливо, платные дороги и парковку, а также долю на одного пассажира; амортизацию и обслуживание добавляйте по ориентирам ниже.',
-      'Структура расходов на автомобильную поездку: топливо составляет 70–80% общей стоимости, амортизация автомобиля — около 15–20% (~300 сум/км для бюджетных моделей Chevrolet Cobalt/Nexia), техническое обслуживание — 5–10% (~100 сум/км). Расход топлива существенно зависит от стиля вождения, загрузки автомобиля, состояния дороги и скоростного режима — на трассе расход ниже, чем в городе.',
-      'Пример расчёта маршрута Ташкент — Бухара (600 км): при расходе 9 л/100 км на бензине АИ-92 (13 500 сум/л) стоимость топлива составит 729 000 сум, амортизация и обслуживание — ещё ~240 000 сум, итого около 969 000 сум. На метане та же поездка обойдётся в ~242 000 сум за топливо (около 42 м³ при расходе 7 м³/100 км, по 5 750 сум). Для сравнения: билет на поезд «Afrosiyob» — от 400 000 сум, авиабилет — от 800 000 сум.',
-      'При поездке на автомобиле с пассажирами стоимость на одного человека существенно снижается. Если в машине 4 человека, расходы в ~969 000 сум делятся на четверых — всего ~242 000 сум на каждого, что дешевле любого альтернативного транспорта. Это делает автомобильные поездки особенно выгодными для семей и компаний, путешествующих по популярным маршрутам Узбекистана.',
-      'Наш калькулятор стоимости поездки считает по расстоянию, расходу, цене топлива, платным дорогам, парковке и числу пассажиров: покажет общую сумму и долю на человека. Используйте его для планирования отпуска, деловых поездок или регулярных маршрутов между городами.',
-    ],
-    paragraphsUz: [
-      "Sayohat narxi kalkulyatori O'zbekiston bo'ylab avtomobil sayohatining xarajatlarini oldindan baholashga yordam beradi. Mamlakatning yo'l tarmog'i 180 000 km dan ortiq yo'llarni o'z ichiga oladi va barcha hududlarni — Toshkentdan Nukusgacha bog'laydi. Kalkulyator yoqilg'i, pullik yo'llar va to'xtash joyini hamda bir yo'lovchiga ulushni hisoblaydi; amortizatsiya va xizmatni quyidagi mo'ljallar bo'yicha qo'shing.",
-      "Avtomobil sayohati xarajatlarining tarkibi: yoqilg'i umumiy qiymatning 70–80% ini tashkil etadi, avtomobil amortizatsiyasi — taxminan 15–20% (~300 so'm/km byudjet Chevrolet Cobalt/Nexia modellari uchun), texnik xizmat — 5–10% (~100 so'm/km). Yoqilg'i sarfi haydash uslubi, avtomobil yuklanishi, yo'l holati va tezlik rejimiga sezilarli bog'liq — trassada sarf shaharga qaraganda pastroq.",
-      "Toshkent — Buxoro marshruti (600 km) hisob-kitobi: 9 l/100 km sarfda AI-92 benzinda (13 500 so'm/l) yoqilg'i narxi 729 000 so'm, amortizatsiya va xizmat — yana ~240 000 so'm, jami taxminan 969 000 so'm. Metanda xuddi shu sayohat yoqilg'iga ~242 000 so'm tushadi (100 km ga 7 m³ sarfda taxminan 42 m³, 5 750 so'mdan). Solishtirish uchun: «Afrosiyob» poyezd chiptasi — 400 000 so'mdan, aviabilet — 800 000 so'mdan.",
-      "Avtomobilda yo'lovchilar bilan sayohat qilganda bir kishiga narx sezilarli kamayadi. Mashinada 4 kishi bo'lsa, ~969 000 so'mlik xarajatlar to'rtga bo'linadi — har biriga atigi ~242 000 so'm, bu har qanday muqobil transportdan arzon. Bu avtomobil sayohatlarini O'zbekistonning mashhur marshrutlari bo'ylab sayohat qiluvchi oilalar va guruhlar uchun ayniqsa foydali qiladi.",
-      "Bizning sayohat narxi kalkulyatorimiz masofa, sarf, yoqilg'i narxi, pullik yo'llar, to'xtash joyi va yo'lovchilar soni bo'yicha hisoblaydi: umumiy summa va bir kishiga ulushni ko'rsatadi. Uni ta'til rejalashtirish, ishbilarmonlik safarlari yoki shaharlar orasidagi muntazam marshrutlar uchun ishlating.",
-    ],
-    faqRu: [
-      { question: 'Из чего складывается стоимость поездки на авто?', answer: 'Топливо (70-80%), амортизация авто (15-20%), обслуживание (5-10%), платные дороги.' },
-      { question: 'Что дешевле — авто или поезд?', answer: 'На дальних расстояниях поезд обычно дешевле на 40-50%. Авто выгоднее при 3+ пассажирах.' },
-      { question: 'Как рассчитать стоимость топлива?', answer: '(Расстояние / 100) × расход л/100 км × цена литра. Используйте наш калькулятор расхода топлива.' },
-    ],
-    faqUz: [
-      { question: "Avtoda sayohat narxi nimalardan tashkil topadi?", answer: "Yoqilg'i (70-80%), avtomobil amortizatsiyasi (15-20%), xizmat (5-10%), pullik yo'llar." },
-      { question: "Avto yoki poyezd arzonroqmi?", answer: "Uzoq masofalarda poyezd odatda 40-50% arzon. Avto 3+ yo'lovchida foydaliroq." },
-      { question: "Yoqilg'i narxini qanday hisoblash mumkin?", answer: "(Masofa / 100) × sarf l/100 km × litr narxi. Yoqilg'i sarfi kalkulyatorimizdan foydalaning." },
-    ],
-  },
 
   {
     slug: 'car-leasing',
@@ -1961,42 +1825,6 @@ export const CALCULATOR_ARTICLES: CalculatorArticle[] = [
     ],
   },
 
-  {
-    slug: 'internet',
-    lastUpdated: '2026-11-01',
-    sources: [
-      { name: 'Uztelecom — Тарифы', url: 'https://uztelecom.uz' },
-      { name: 'Министерство цифровых технологий', url: 'https://mitc.uz' },
-    ],
-    paragraphsRu: [
-      'Калькулятор стоимости интернета считает расход по ориентировочной цене выбранной скорости за нужное число месяцев. По данным Министерства цифровых технологий, в 2025 году проникновение интернета в Узбекистане превысило 85%, а число абонентов широкополосного доступа достигло 10 млн. Основные операторы: Uztelecom (GPON), TuronTelecom, Humans (бывш. Turontelecom), Beeline, Ucell, Mobiuz.',
-      'Тарифы домашнего интернета (ориентировочно): Uztelecom GPON — от 89 000 сум/мес (50 Мбит/с) до 399 000 сум/мес (500 Мбит/с); TuronTelecom — от 79 000 сум/мес (30 Мбит/с) до 449 000 сум/мес (1 Гбит/с); Humans — от 99 000 сум/мес (100 Мбит/с). Подключение GPON обычно бесплатное или за символическую плату 100 000-200 000 сум.',
-      'Мобильный интернет: Beeline — от 25 000 сум/мес (3 ГБ) до 159 000 сум/мес (безлимит 4G); Ucell — от 29 000 сум/мес (5 ГБ) до 179 000 сум/мес (безлимит); Mobiuz — от 25 000 сум/мес (3 ГБ) до 149 000 сум/мес (безлимит). 5G запущен в пилотном режиме в центре Ташкента с теоретической скоростью до 1 Гбит/с, коммерческие тарифы — от 200 000 сум/мес.',
-      'При выборе провайдера учитывайте: для соцсетей и мессенджеров достаточно 30 Мбит/с (~80 000 сум/мес), для стриминга видео 4K — от 100 Мбит/с (~150 000 сум/мес), для работы из дома (видеозвонки, VPN) — 50-100 Мбит/с, для геймеров — от 100 Мбит/с с низким пингом. В Ташкенте и областных центрах доступна оптика, в сельской местности — ADSL или мобильный 4G.',
-      'Калькулятор интернета считает годовой бюджет: выберите скорость и число месяцев. Цены в нём ориентировочные, точный тариф смотрите у провайдера. Оплата возможна через Click, Payme, Uzum, банковские терминалы или в офисах провайдеров.',
-    ],
-    paragraphsUz: [
-      "Internet narxi kalkulyatori O'zbekistonning barcha yirik provayderlari tariflarini solishtiradi. Raqamli texnologiyalar vazirligi ma'lumotlariga ko'ra, 2025-yilda O'zbekistonda internet penetratsiyasi 85% dan oshdi, keng polosali ulanish abonentlari soni 10 mln ga yetdi. Asosiy operatorlar: Uztelecom (GPON), TuronTelecom, Humans, Beeline, Ucell, Mobiuz.",
-      "Uy interneti tariflari (taxminan): Uztelecom GPON — 89 000 so'm/oy (50 Mbit/s) dan 399 000 so'm/oy (500 Mbit/s) gacha; TuronTelecom — 79 000 so'm/oy (30 Mbit/s) dan 449 000 so'm/oy (1 Gbit/s) gacha; Humans — 99 000 so'm/oy (100 Mbit/s) dan. GPON ulash odatda bepul yoki 100 000-200 000 so'm ramziy to'lov evaziga.",
-      "Mobil internet: Beeline — 25 000 so'm/oy (3 GB) dan 159 000 so'm/oy (cheksiz 4G) gacha; Ucell — 29 000 so'm/oy (5 GB) dan 179 000 so'm/oy (cheksiz) gacha; Mobiuz — 25 000 so'm/oy (3 GB) dan 149 000 so'm/oy (cheksiz) gacha. 5G Toshkent markazida sinov rejimida ishga tushirilgan, nazariy tezlik 1 Gbit/s gacha, tijorat tariflari — 200 000 so'm/oy dan.",
-      "Provayder tanlashda hisobga oling: ijtimoiy tarmoqlar va messenjerlar uchun 30 Mbit/s yetarli (~80 000 so'm/oy), 4K video striming uchun — 100 Mbit/s dan (~150 000 so'm/oy), uydan ishlash (videoqung'iroqlar, VPN) uchun — 50-100 Mbit/s, geymerlar uchun — past ping bilan 100 Mbit/s dan. Toshkent va viloyat markazlarida optika mavjud, qishloq joylarda — ADSL yoki mobil 4G.",
-      "Internet kalkulyatori yillik byudjetni hisoblaydi: tezlik va oylar sonini tanlang. Undagi narxlar taxminiy, aniq tarifni provayderdan bilib oling. To'lov Click, Payme, Uzum, bank terminallari yoki provayderlar ofislarida amalga oshiriladi.",
-    ],
-    faqRu: [
-      { question: 'Сколько стоит домашний интернет?', answer: 'От 79 000 сум (30 Мбит/с) до 449 000 сум (1 Гбит/с) в месяц. Uztelecom GPON: от 89 000 (50 Мбит/с).' },
-      { question: 'Какой интернет самый быстрый?', answer: 'GPON-оптика (Uztelecom, TuronTelecom): до 1 Гбит/с. 5G (пилот в Ташкенте): до 1 Гбит/с. Мобильный 4G: до 150 Мбит/с.' },
-      { question: 'Какую скорость выбрать?', answer: 'Соцсети: 30 Мбит/с (~80 000 сум). Стриминг 4K: 100+ Мбит/с (~150 000). Работа из дома: 50-100 Мбит/с. Геймерам: 100+ Мбит/с.' },
-      { question: 'Есть ли 5G в Узбекистане?', answer: 'Да, 5G запущен в пилотном режиме в центре Ташкента. Коммерческие тарифы от 200 000 сум/мес.' },
-      { question: 'Как оплатить интернет?', answer: 'Через Click, Payme, Uzum, банковские терминалы, в офисах провайдеров или настроить автоплатёж.' },
-    ],
-    faqUz: [
-      { question: "Uy interneti qancha turadi?", answer: "Oyiga 79 000 so'm (30 Mbit/s) dan 449 000 so'm (1 Gbit/s) gacha. Uztelecom GPON: 89 000 dan (50 Mbit/s)." },
-      { question: "Eng tez internet qaysi?", answer: "GPON optika (Uztelecom, TuronTelecom): 1 Gbit/s gacha. 5G (Toshkentda sinov): 1 Gbit/s gacha. Mobil 4G: 150 Mbit/s gacha." },
-      { question: "Qanday tezlik tanlash kerak?", answer: "Ijtimoiy tarmoqlar: 30 Mbit/s (~80 000 so'm). 4K striming: 100+ Mbit/s (~150 000). Uydan ishlash: 50-100 Mbit/s. Geymerlar: 100+ Mbit/s." },
-      { question: "O'zbekistonda 5G bormi?", answer: "Ha, 5G Toshkent markazida sinov rejimida ishga tushirilgan. Tijorat tariflari 200 000 so'm/oy dan. Ommaviy qamrov 2026-yilda kutilmoqda." },
-      { question: "Internetni qanday to'lash mumkin?", answer: "Click, Payme, Uzum, bank terminallari, provayderlar ofislarida yoki avtomatik to'lov sozlash orqali." },
-    ],
-  },
 
   {
     slug: 'rental',
@@ -2064,35 +1892,6 @@ export const CALCULATOR_ARTICLES: CalculatorArticle[] = [
     ],
   },
 
-  {
-    slug: 'moving',
-    lastUpdated: '2026-11-01',
-    sources: [],
-    paragraphsRu: [
-      'Калькулятор переезда помогает заранее рассчитать стоимость перевозки вещей в пределах Ташкента или между городами Узбекистана. Рынок грузоперевозок в стране активно развивается: помимо традиционных «газелей» действуют специализированные сервисы заказа грузчиков через приложения. Средняя стоимость переезда в пределах Ташкента составляет от 500 000 до 3 000 000 сум в зависимости от объёма и расстояния.',
-      'На итоговую цену влияют несколько ключевых факторов: количество комнат определяет объём вещей и необходимое число рейсов; этаж погрузки и выгрузки — при отсутствии лифта стоимость возрастает на 20–40%; расстояние — междугородние переезды рассчитываются по тарифу за километр. Разборка и сборка мебели, упаковка хрупких предметов и необходимость специальной техники для крупногабаритных грузов оплачиваются отдельно.',
-      'Типичные расценки на услуги переезда в 2026 году: работа одного грузчика — от 200 000 сум за смену, аренда грузового транспорта (газель) — от 300 000 сум, фургон повышенной вместимости — от 500 000 сум. Упаковка квартиры «под ключ» стоит от 400 000 до 1 000 000 сум. Междугородние перевозки, например Ташкент — Самарканд, обойдутся от 3 000 000 до 6 000 000 сум.',
-      'При организации переезда рекомендуется заключать письменный договор с указанием перечня вещей и их состояния — это защитит вас в случае повреждения имущества. Согласно Гражданскому кодексу Узбекистана, перевозчик несёт ответственность за сохранность груза. Полезно фотографировать ценные предметы перед погрузкой и уточнять наличие страховки у транспортной компании.',
-      'Наш калькулятор переезда учитывает все основные параметры: количество комнат, этаж, наличие лифта и расстояние. Введите данные — и получите ориентировочную стоимость за считанные секунды. Это поможет спланировать бюджет и сравнить предложения нескольких компаний перед принятием решения.',
-    ],
-    paragraphsUz: [
-      "Ko'chish kalkulyatori Toshkent ichida yoki O'zbekiston shaharlari o'rtasida buyumlarni tashish narxini oldindan hisoblashga yordam beradi. Mamlakatda yuk tashish bozori jadal rivojlanmoqda: an'anaviy «gazel»lardan tashqari ilovalar orqali yuk tashuvchilarni buyurtma qilish xizmatlari faoliyat yuritmoqda. Toshkent ichida ko'chishning o'rtacha narxi hajm va masofaga qarab 500 000 dan 3 000 000 so'mgacha.",
-      "Yakuniy narxga bir necha asosiy omillar ta'sir qiladi: xonalar soni buyumlar hajmi va kerakli reyslar sonini belgilaydi; yuklash va tushirish qavati — lift bo'lmaganda narx 20–40% ga oshadi; masofa — shaharlararo ko'chishlar kilometr bo'yicha tarifda hisoblanadi. Mebelni yig'ish va qo'yish, mo'rt buyumlarni qadoqlash hamda katta o'lchamli yuklar uchun maxsus texnika alohida to'lanadi.",
-      "2026-yilda ko'chish xizmatlarining odatiy narxlari: bir yuk tashuvchining ishi — smenasiga 200 000 so'mdan, yuk transporti (gazel) ijarasi — 300 000 so'mdan, katta sig'imli furgon — 500 000 so'mdan. Kvartirani «kalit topshirguncha» qadoqlash 400 000 dan 1 000 000 so'mgacha turadi. Shaharlararo tashishlar, masalan Toshkent — Samarqand, 3 000 000 dan 6 000 000 so'mgacha tushadi.",
-      "Ko'chishni tashkil etishda buyumlar ro'yxati va holati ko'rsatilgan yozma shartnoma tuzish tavsiya etiladi — bu mol-mulk shikastlanganda sizni himoya qiladi. O'zbekiston Fuqarolik kodeksiga ko'ra, tashuvchi yukning saqlanishi uchun javobgardir. Yuklashdan oldin qimmatbaho buyumlarni suratga olish va transport kompaniyasida sug'urta mavjudligini aniqlash foydalidir.",
-      "Bizning ko'chish kalkulyatorimiz barcha asosiy parametrlarni hisobga oladi: xonalar soni, qavat, lift mavjudligi va masofa. Ma'lumotlarni kiriting — bir necha soniyada taxminiy narxni oling. Bu byudjetni rejalashtirish va qaror qabul qilishdan oldin bir necha kompaniyalar takliflarini solishtirish imkonini beradi.",
-    ],
-    faqRu: [
-      { question: 'Сколько стоит переезд?', answer: 'В пределах Ташкента: 500 000 − 3 000 000 сум. Зависит от объёма, этажа и доп. услуг.' },
-      { question: 'Что входит в стоимость?', answer: 'Транспорт + грузчики. Упаковка, разборка мебели — обычно оплачиваются отдельно.' },
-      { question: 'Сколько грузчиков нужно?', answer: '1-комн: 2 человека. 2-комн: 2-3. 3-комн+: 3-4 грузчика.' },
-    ],
-    faqUz: [
-      { question: "Ko'chish qancha turadi?", answer: "Toshkent ichida: 500 000 − 3 000 000 so'm. Hajm, qavat va qo'shimcha xizmatlarga bog'liq." },
-      { question: "Narxga nima kiradi?", answer: "Transport + yuk tashuvchilar. Qadoqlash, mebel yig'ish — odatda alohida to'lanadi." },
-      { question: "Nechta yuk tashuvchi kerak?", answer: "1 xonali: 2 kishi. 2 xonali: 2-3. 3 xonali+: 3-4 yuk tashuvchi." },
-    ],
-  },
 
   {
     slug: 'margin',
@@ -2582,15 +2381,6 @@ export const CALCULATOR_ARTICLES: CalculatorArticle[] = [
     faqUz: [{ question: "O'zbekistonda to'y qancha turadi?", answer: "40 dan 120 mln so'mgacha: shahar, mehmonlar soni va zalga bog'liq. Aniqroq kalkulyator mehmonlaringiz soni bo'yicha hisoblaydi." }, { question: "Eng katta xarajat moddasi qanday?", answer: "Restoran yoki to'yxona — byudjetning 40-50% (mehmonga 150 000-300 000 so'm)." }, { question: "To'yda qanday tejash mumkin?", answer: "Ish kuni (20-30% chegirma), may-iyun bo'lmagan mavsum, kamroq mehmon, o'z qo'li bilan bezash." }],
   },
 
-  {
-    slug: 'cotton-yield',
-    lastUpdated: '2026-11-01',
-    sources: [],
-    paragraphsRu: ['Калькулятор урожайности хлопка рассчитывает ожидаемый урожай и потенциальный доход от выращивания хлопка-сырца в Узбекистане — одном из крупнейших хлопкопроизводителей мира. Узбекистан занимает 5-6 место в мире по производству хлопка, ежегодно выращивая около 3 млн тонн хлопка-сырца. Средняя урожайность составляет 25-30 центнеров с гектара в зависимости от сорта, региона и агротехнических условий.', 'Основные хлопкосеющие регионы Узбекистана: Кашкадарья, Сурхандарья, Бухара, Навои, Джизак и Сырдарья. Наиболее высокая урожайность отмечается в Сурхандарье (до 35 ц/га) благодаря тёплому климату и развитой ирригации. Районированные сорта — Бухара-6, Наманган-77, С-6524 — адаптированы к местным условиям и обеспечивают стабильный урожай при соблюдении агротехнологий.', 'На урожайность влияют ключевые факторы: оптимальные сроки посева (середина апреля — начало мая), режим полива (4-6 поливов за сезон, 800-1200 м³ воды на гектар за полив), внесение удобрений (азот, фосфор, калий по нормам для каждого региона), а также своевременная обработка от вредителей — хлопковой совки и паутинного клеща. Несоблюдение любого из этих факторов снижает урожайность на 15-30%.', 'Пример расчёта: фермер обрабатывает 10 гектаров в Кашкадарьинской области, ожидаемая урожайность — 28 ц/га. Общий урожай: 28 тонн хлопка-сырца. При условной цене 8 000 сум/кг (стартовая биржевая цена 2024 года — 7 800 сум/кг, цену 2026 года уточняйте у кластера) валовой доход составит 224 млн сум. За вычетом расходов на семена, удобрения, полив и аренду техники (примерно 120-150 млн сум) чистая прибыль — около 74-104 млн сум.', 'С 2020 года в Узбекистане полностью отменён государственный план по хлопку, и фермеры свободно продают урожай на бирже или напрямую текстильным предприятиям. Биржевые торги хлопком проходят на Узбекской республиканской товарно-сырьевой бирже (УЗРТСБ). Калькулятор поможет спрогнозировать доход при различных сценариях урожайности и цен, что важно для планирования бюджета фермерского хозяйства.'],
-    paragraphsUz: ["Paxta hosildorligi kalkulyatori dunyodagi eng yirik paxtakor mamlakatlardan biri — O'zbekistonda xom paxta yetishtirishdan kutilayotgan hosil va potentsial daromadni hisoblaydi. O'zbekiston paxta ishlab chiqarish bo'yicha dunyoda 5-6-o'rinni egallaydi va har yili taxminan 3 mln tonna xom paxta yetishtiradi. O'rtacha hosildorlik nav, hudud va agrotexnik sharoitlarga qarab gektaridan 25-30 sentnerni tashkil etadi.", "O'zbekistonning asosiy paxtakor hududlari: Qashqadaryo, Surxondaryo, Buxoro, Navoiy, Jizzax va Sirdaryo. Eng yuqori hosildorlik iliq iqlim va rivojlangan irrigatsiya tufayli Surxondaryoda kuzatiladi (35 s/ga gacha). Rayonlashtirilgan navlar — Buxoro-6, Namangan-77, S-6524 — mahalliy sharoitlarga moslashtirilgan va agrotexnologiyalarga rioya qilinganda barqaror hosil beradi.", "Hosildorlikka asosiy omillar ta'sir qiladi: optimal ekish muddatlari (aprel o'rtasi — may boshi), sug'orish rejimi (mavsumda 4-6 marta sug'orish, bir sug'orishda gektariga 800-1200 m³ suv), o'g'itlar kiritish (har bir hudud uchun me'yorlar bo'yicha azot, fosfor, kaliy), shuningdek zararkunandalar — paxta tunlami va o'rgimchak kanasiga o'z vaqtida ishlov berish. Bu omillarning birortasiga rioya qilmaslik hosildorlikni 15-30% ga kamaytiradi.", "Hisoblash misoli: fermer Qashqadaryo viloyatida 10 gektar maydonni ishlaydi, kutilayotgan hosildorlik — 28 s/ga. Umumiy hosil: 28 tonna xom paxta. Shartli narx kg uchun 8 000 so'm bo'lganda (2024-yil birja boshlang'ich narxi — 7 800 so'm/kg, 2026-yil narxini klasterdan aniqlang) yalpi daromad 224 mln so'm bo'ladi. Urug', o'g'it, sug'orish va texnika ijarasi xarajatlari (taxminan 120-150 mln so'm) chegirilgach, sof foyda — taxminan 74-104 mln so'm.", "2020-yildan boshlab O'zbekistonda paxta bo'yicha davlat rejasi to'liq bekor qilindi va fermerlar hosilni birjada yoki to'g'ridan-to'g'ri to'qimachilik korxonalariga erkin sotadi. Paxta birja savdolari O'zbekiston respublika tovar-xom ashyo birjasida (O'zRTXB) o'tkaziladi. Kalkulyator turli hosildorlik va narx stsenariylarida daromadni prognozlashga yordam beradi, bu fermer xo'jaligi byudjetini rejalashtirishda muhim."],
-    faqRu: [{ question: 'Какова средняя урожайность хлопка?', answer: '25-30 центнеров с гектара в Узбекистане.' }, { question: 'Какие факторы влияют на урожайность?', answer: 'Сорт, климат, полив, удобрения, сроки посева и обработки.' }, { question: 'В каких регионах выращивают хлопок?', answer: 'Кашкадарья, Сурхандарья, Бухара, Навои — основные хлопкосеющие регионы.' }],
-    faqUz: [{ question: "Paxtaning o'rtacha hosildorligi qancha?", answer: "O'zbekistonda gektaridan 25-30 sentner." }, { question: "Hosildorlikka qanday omillar ta'sir qiladi?", answer: "Nav, iqlim, sug'orish, o'g'itlar, ekish va ishlov berish muddatlari." }, { question: "Qaysi hududlarda paxta yetishtiriladi?", answer: "Qashqadaryo, Surxondaryo, Buxoro, Navoiy — asosiy paxtakor hududlar." }],
-  },
 
   {
     slug: 'visa-cost',
@@ -2628,6 +2418,108 @@ export const CALCULATOR_ARTICLES: CalculatorArticle[] = [
       { question: "Viza narxi nimalardan tashkil topadi?", answer: "Konsullik yig'imi (Yaponiyada noldan AQShda $185 gacha) + viza markazi servis yig'imi (€20-30) + foto (30 000-50 000 so'm) + hujjatlar tarjimasi (200 000-500 000 so'm) + tibbiy sug'urta (200 000-800 000 so'm)." },
       { question: "Toshkentda viza uchun hujjatlarni qayerga topshirish mumkin?", answer: "Mamlakatga bog'liq: Janubiy Koreya — faqat akkreditatsiyalangan agentliklar orqali, Yaponiya — elchixonada qog'ozda, yozilib, Shengen mamlakatlari — tegishli mamlakatning viza markazi orqali. Dolzarb manzilni konsullik saytida ko'ring." },
       { question: "Bolalar uchun viza qancha turadi?", answer: "Shengen: 6 yoshgacha bolalar — bepul, 6-12 yosh — €45 (~600 000 so'm). AQSh (B1/B2): barcha yoshdagilar uchun bir xil $185. Servis yig'imi va sug'urta yoshdan qat'i nazar to'lanadi." },
+    ],
+  },
+  {
+    slug: 'basic-calculator',
+    lastUpdated: '2026-12-04',
+    sources: [],
+    paragraphsRu: [
+      "Онлайн-калькулятор считает обычные арифметические выражения: сложение, вычитание, умножение и деление, скобки и проценты. Выражение видно целиком, а результат появляется ещё до нажатия «=», поэтому ошибку в наборе легко заметить сразу. Калькулятор работает в браузере телефона и компьютера, ничего не нужно устанавливать.",
+      "Порядок действий как в математике: сначала скобки, потом умножение и деление, потом сложение и вычитание. Поэтому 2 + 2 × 2 = 6, а (2 + 2) × 2 = 8. Десятичная часть отделяется запятой, как принято в Узбекистане: 7 ÷ 2 = 3,5. Дробные результаты округляются до 12 значащих цифр, поэтому 0,1 + 0,2 даёт ровно 0,3.",
+      "Процент работает так же, как на телефоне. Если процент стоит после сложения или вычитания, он берётся от числа слева: 200 000 + 12% = 224 000, 1 500 000 − 10% = 1 350 000. Если процент стоит отдельно или в умножении, это просто доля: 50% = 0,5, 3 000 000 × 12% = 360 000. Так удобно прибавлять НДС, считать скидку или наценку без отдельного калькулятора.",
+      "На компьютере удобно вводить с клавиатуры: щёлкните по калькулятору и набирайте цифры и знаки + − * /. Enter — результат, Backspace стирает последний символ, Escape очищает всё. Последние пять расчётов сохраняются в истории под кнопками; нажмите на строку, чтобы продолжить считать с этого результата.",
+      "Для типичных задач на сайте есть отдельные калькуляторы, которые знают ставки и правила Узбекистана: процент от числа и изменение в процентах, скидки, перевод числа в слова для договоров, НДС, зарплата на руки. Обычный калькулятор подходит для всего остального — сложить чеки, разделить счёт в кафе, проверить сумму в квитанции.",
+    ],
+    paragraphsUz: [
+      "Onlayn kalkulyator oddiy arifmetik ifodalarni hisoblaydi: qo'shish, ayirish, ko'paytirish va bo'lish, qavslar va foizlar. Ifoda to'liq ko'rinib turadi, natija esa «=» bosilishidan oldin chiqadi, shuning uchun terishdagi xatoni darhol sezish oson. Kalkulyator telefon va kompyuter brauzerida ishlaydi, hech narsa o'rnatish shart emas.",
+      "Amallar tartibi matematikadagidek: avval qavslar, keyin ko'paytirish va bo'lish, so'ng qo'shish va ayirish. Shuning uchun 2 + 2 × 2 = 6, (2 + 2) × 2 = 8. O'nli qism O'zbekistonda qabul qilinganidek vergul bilan ajratiladi: 7 ÷ 2 = 3,5. Kasr natijalar 12 ta muhim raqamgacha yaxlitlanadi, shuning uchun 0,1 + 0,2 aynan 0,3 bo'ladi.",
+      "Foiz telefondagidek ishlaydi. Agar foiz qo'shish yoki ayirishdan keyin tursa, u chapdagi sondan olinadi: 200 000 + 12% = 224 000, 1 500 000 − 10% = 1 350 000. Agar foiz alohida yoki ko'paytirishda tursa, bu shunchaki ulush: 50% = 0,5, 3 000 000 × 12% = 360 000. Shu tarzda QQS qo'shish, chegirma yoki ustama hisoblash qulay.",
+      "Kompyuterda klaviaturadan kiritish qulay: kalkulyatorni bosing va raqamlar hamda + − * / belgilarini tering. Enter — natija, Backspace oxirgi belgini o'chiradi, Escape hammasini tozalaydi. Oxirgi beshta hisob tugmalar ostidagi tarixda saqlanadi; shu natijadan davom etish uchun qatorni bosing.",
+      "Odatiy vazifalar uchun saytda O'zbekiston stavkalari va qoidalarini biladigan alohida kalkulyatorlar bor: sondan foiz va foizdagi o'zgarish, chegirmalar, shartnomalar uchun sonni so'z bilan yozish, QQS, qo'lga tegadigan ish haqi. Oddiy kalkulyator qolgan hamma narsa uchun: cheklarni qo'shish, kafedagi hisobni bo'lish, kvitansiyadagi summani tekshirish.",
+    ],
+    faqRu: [
+      { question: "Как посчитать процент на калькуляторе?", answer: "Наберите число, знак + или − и процент: 200 000 + 12% = 224 000. Процент от числа без сложения — через умножение: 3 000 000 × 12% = 360 000." },
+      { question: "Почему 2 + 2 × 2 = 6, а не 8?", answer: "Калькулятор соблюдает порядок действий: умножение выполняется раньше сложения. Чтобы получить 8, поставьте скобки: (2 + 2) × 2." },
+      { question: "Можно ли вводить с клавиатуры?", answer: "Да. Щёлкните по калькулятору и вводите цифры и знаки + − * /. Enter — результат, Backspace — стереть символ, Escape — очистить." },
+      { question: "Где взять калькулятор с налогами?", answer: "Для расчётов со ставками Узбекистана есть отдельные калькуляторы: НДС, зарплата на руки, НДФЛ, проценты по кредиту и вкладу." },
+    ],
+    faqUz: [
+      { question: "Kalkulyatorda foizni qanday hisoblash mumkin?", answer: "Sonni, + yoki − belgisini va foizni tering: 200 000 + 12% = 224 000. Qo'shishsiz sondan foiz — ko'paytirish orqali: 3 000 000 × 12% = 360 000." },
+      { question: "Nega 2 + 2 × 2 = 6, 8 emas?", answer: "Kalkulyator amallar tartibiga rioya qiladi: ko'paytirish qo'shishdan oldin bajariladi. 8 olish uchun qavs qo'ying: (2 + 2) × 2." },
+      { question: "Klaviaturadan kiritish mumkinmi?", answer: "Ha. Kalkulyatorni bosing va raqamlar hamda + − * / belgilarini kiriting. Enter — natija, Backspace — belgini o'chirish, Escape — tozalash." },
+      { question: "Soliqlar bilan kalkulyator qayerda?", answer: "O'zbekiston stavkalari bilan hisoblash uchun alohida kalkulyatorlar bor: QQS, qo'lga tegadigan ish haqi, JShShS, kredit va omonat foizlari." },
+    ],
+  },
+  {
+    slug: 'utility-tariffs',
+    lastUpdated: '2026-12-04',
+    sources: [
+      { name: "Постановление Кабмина № 243 от 15.05.2026 (электроэнергия, газ)", url: "https://lex.uz/ru/docs/8195731" },
+      { name: "Постановление Кабмина № 644 от 25.11.2026 (отопление, горячая вода)", url: "https://lex.uz/ru/docs/8641184" },
+      { name: "Реестр тарифов «Узсувтаъминот» (вода)", url: "https://api.uzsuv.uz/api/v1/r/service/tariff/" }
+    ],
+    paragraphsRu: [
+      "На этой странице собраны тарифы на коммунальные услуги для населения Узбекистана: электроэнергия, газ, холодная вода и канализация по всем 14 регионам, отопление и горячая вода в Ташкенте, вывоз мусора. Это те же значения, по которым считают калькуляторы сайта, поэтому таблица обновляется вместе с ними.",
+      "Электроэнергия и газ стоят одинаково по всей стране: цены утверждает Кабинет министров (постановление № 243, с 1 июня 2026 года). Свет стоит от 650 сум за кВт·ч в пределах нормы 200 кВт·ч в месяц до 2 200 сум при потреблении свыше 10 000 кВт·ч. С 1 ноября 2026 года в домах без газа норма в ноябре–феврале — 350 кВт·ч. В многоквартирных домах с централизованными электроплитами каждая ступень вдвое дешевле. Газ по счётчику — 1 100 сум за м³ в пределах нормы (500 м³ в ноябре–феврале, 100 м³ в марте–октябре), сверх нормы — от 2 000 до 3 300 сум.",
+      "Вода дороже всего различается по регионам: тарифы утверждают областные кенгаши, а реестр ведёт «Узсувтаъминот». Питьевая вода с НДС стоит от 1 568 сум за м³ в Ташкенте до 7 616 сум в Сурхандарьинской области, канализация — отдельной строкой. В домах с центральным горячим водоснабжением стоки горячей воды начисляются на счётчик холодной с региональным коэффициентом, поэтому кубометр холодной воды в Ташкенте в таком доме стоит 3 808 сум.",
+      "Отопление и горячую воду в Ташкенте оказывает Veolia Energy Tashkent. С 10 декабря 2026 года по постановлению Кабмина № 644 отопление стоит 314 сум за м² в сутки, горячая вода по счётчику — 11 607 сум за м³, без счётчика — 45 330 сум на человека в месяц. С 2028 года эти тарифы будут индексировать раз в год с 1 мая, не больше чем на 10%. В других городах тарифы на тепло свои; их стоит брать из квитанции.",
+      "Вывоз мусора оплачивается с человека в месяц, тариф утверждает хоким или кенгаш региона: в Ташкенте — 8 400 сум. Все цены указаны с НДС. Чтобы посчитать месячный счёт, используйте калькуляторы электроэнергии, газа, воды, отопления или общий калькулятор коммунальных услуг с выбором региона.",
+    ],
+    paragraphsUz: [
+      "Bu sahifada O'zbekiston aholisi uchun kommunal xizmatlar tariflari jamlangan: elektr energiya, gaz, 14 ta hudud bo'yicha sovuq suv va kanalizatsiya, Toshkentda isitish va issiq suv, chiqindilarni olib chiqish. Bu sayt kalkulyatorlari hisoblaydigan qiymatlarning o'zi, shuning uchun jadval ular bilan birga yangilanadi.",
+      "Elektr energiya va gaz butun mamlakatda bir xil narxda: narxlarni Vazirlar Mahkamasi tasdiqlaydi (243-son qaror, 2026-yil 1-iyundan). Elektr oyiga 200 kVt·soatlik me'yor doirasida kVt·soati 650 so'mdan 10 000 kVt·soatdan ortiq iste'molda 2 200 so'mgacha. 2026-yil 1-noyabrdan gazsiz uylarda noyabr–fevralda me'yor 350 kVt·soat. Markazlashgan elektr plitali ko'p kvartirali uylarda har bir bosqich ikki baravar arzon. Hisoblagich bo'yicha gaz me'yor doirasida 1 kub 1 100 so'm (noyabr–fevralda 500 m³, mart–oktabrda 100 m³), me'yordan ortig'i 2 000 dan 3 300 so'mgacha.",
+      "Suv narxi hududlar bo'yicha eng ko'p farq qiladi: tariflarni viloyat kengashlari tasdiqlaydi, reyestrni «O'zsuvta'minot» yuritadi. QQS bilan ichimlik suvi Toshkentda kub metri 1 568 so'mdan Surxondaryo viloyatida 7 616 so'mgacha, kanalizatsiya alohida qatorda. Markaziy issiq suv ta'minoti bor uylarda issiq suv oqovasi sovuq suv hisoblagichiga hududiy koeffitsiyent bilan hisoblanadi, shuning uchun Toshkentda bunday uyda bir kub sovuq suv 3 808 so'm turadi.",
+      "Toshkentda isitish va issiq suv xizmatini Veolia Energy Tashkent ko'rsatadi. Vazirlar Mahkamasining 644-son qaroriga ko'ra 2026-yil 10-dekabrdan isitish kuniga m² uchun 314 so'm, hisoblagich bo'yicha issiq suv kub metri 11 607 so'm, hisoblagichsiz kishi boshiga oyiga 45 330 so'm. 2028-yildan bu tariflar har yili 1-maydan bir marta, 10% dan oshmagan miqdorda indeksatsiya qilinadi. Boshqa shaharlarda issiqlik tariflari o'ziga xos, ularni kvitansiyadan olish kerak.",
+      "Chiqindilarni olib chiqish uchun kishi boshiga oyiga to'lanadi, tarifni hudud hokimi yoki kengashi tasdiqlaydi: Toshkentda — 8 400 so'm. Barcha narxlar QQS bilan. Oylik to'lovni hisoblash uchun elektr, gaz, suv, isitish kalkulyatorlari yoki hudud tanlanadigan umumiy kommunal kalkulyatoridan foydalaning.",
+    ],
+    faqRu: [
+      { question: "Сколько стоит 1 кВт·ч электроэнергии в 2026 году?", answer: "650 сум в пределах нормы 200 кВт·ч в месяц, дальше 900, 1 100, 1 600, 1 900 и 2 200 сум по ступеням. В домах с централизованными электроплитами — вдвое дешевле: от 325 сум." },
+      { question: "Сколько стоит 1 куб газа?", answer: "1 100 сум в пределах нормы: 500 м³ в ноябре–феврале и 100 м³ в марте–октябре. Сверх нормы — 2 000 сум до 2 500 м³, дальше 2 300, 2 700 и 3 300 сум." },
+      { question: "Сколько стоит 1 куб холодной воды в Ташкенте?", answer: "Питьевая вода — 1 568 сум за м³ с НДС, канализация — 1 120 сум. В доме с центральным горячим водоснабжением кубометр по счётчику холодной воды стоит 3 808 сум." },
+      { question: "Сколько стоит отопление в Ташкенте?", answer: "С 10 декабря 2026 года — 314 сум за м² в сутки (было 241,44). Квартира 60 м² за 30 дней — около 565 000 сум." },
+      { question: "Когда меняются тарифы?", answer: "Свет и газ — постановлениями Кабмина, последнее повышение 1 июня 2026 года. Воду меняют кенгаши регионов в разное время, отопление в Ташкенте — с 10 декабря 2026 года, а с 2028 года раз в год с 1 мая." },
+    ],
+    faqUz: [
+      { question: "2026-yilda 1 kVt·soat elektr energiya qancha turadi?", answer: "Oyiga 200 kVt·soatlik me'yor doirasida 650 so'm, keyin bosqichlar bo'yicha 900, 1 100, 1 600, 1 900 va 2 200 so'm. Markazlashgan elektr plitali uylarda ikki baravar arzon: 325 so'mdan." },
+      { question: "1 kub gaz qancha turadi?", answer: "Me'yor doirasida 1 100 so'm: noyabr–fevralda 500 m³, mart–oktabrda 100 m³. Me'yordan ortig'i 2 500 m³ gacha 2 000 so'm, keyin 2 300, 2 700 va 3 300 so'm." },
+      { question: "Toshkentda 1 kub sovuq suv qancha turadi?", answer: "Ichimlik suvi QQS bilan kub metri 1 568 so'm, kanalizatsiya — 1 120 so'm. Markaziy issiq suv ta'minoti bor uyda sovuq suv hisoblagichi bo'yicha bir kub 3 808 so'm." },
+      { question: "Toshkentda isitish qancha turadi?", answer: "2026-yil 10-dekabrdan kuniga m² uchun 314 so'm (241,44 edi). 60 m² kvartira 30 kunda — taxminan 565 000 so'm." },
+      { question: "Tariflar qachon o'zgaradi?", answer: "Elektr va gaz — Vazirlar Mahkamasi qarorlari bilan, oxirgi oshirish 2026-yil 1-iyunda. Suvni hudud kengashlari turli vaqtda o'zgartiradi, Toshkentda isitish — 2026-yil 10-dekabrdan, 2028-yildan esa har yili 1-maydan." },
+    ],
+  },
+  {
+    slug: 'ovulation',
+    lastUpdated: '2026-12-04',
+    sources: [
+      { name: "ВОЗ: бесплодие", url: "https://www.who.int/news-room/fact-sheets/detail/infertility" },
+      { name: "NHS: trying for a baby", url: "https://www.nhs.uk/pregnancy/trying-for-a-baby/" }
+    ],
+    paragraphsRu: [
+      "Калькулятор овуляции показывает, в какие дни цикла вероятность зачатия выше всего, по дате начала последних месячных и длине цикла. Он считает ближайшие три цикла, а для текущего — предполагаемую дату родов и сроки, когда можно узнать пол ребёнка. Расчёт идёт по календарному методу и даёт ориентир, а не медицинский прогноз.",
+      "Овуляция наступает примерно за 14 дней до следующих месячных: вторая половина цикла длится почти одинаково у всех, а меняется длина первой. Поэтому при цикле 28 дней овуляция приходится на 14-й день, при цикле 32 дня — на 18-й. Благоприятные для зачатия дни — пять дней до овуляции и сам день овуляции: сперматозоиды сохраняют активность до пяти дней, а яйцеклетка — около суток.",
+      "Пример: месячные начались 1 декабря 2026 года, цикл 28 дней. Следующие месячные ожидаются 29 декабря, овуляция — 15 декабря, благоприятные дни — с 10 по 15 декабря. Если беременность наступит в этом цикле, предполагаемая дата родов — 7 сентября 2027 года (280 дней от первого дня месячных, с поправкой на длину цикла).",
+      "Пол ребёнка народные таблицы — «китайский календарь», расчёт по дню цикла или по возрасту родителей — предсказывают не лучше подбрасывания монеты. Надёжно его можно узнать двумя способами: неинвазивный пренатальный тест (НИПТ, анализ крови матери) — с 10 недель беременности, и УЗИ второго триместра — обычно на 18–21 неделе. Калькулятор показывает даты, когда наступят эти сроки.",
+      "Календарный метод точнее всего при регулярном цикле. Если длина цикла меняется больше чем на несколько дней, лучше дополнить его тестами на овуляцию (полосками на ЛГ) или измерением базальной температуры; точнее всего — УЗИ-мониторинг у гинеколога. Как способ предохранения календарный метод ненадёжен. Если беременность не наступает за 12 месяцев регулярных попыток (после 35 лет — за 6 месяцев), стоит обратиться к врачу.",
+    ],
+    paragraphsUz: [
+      "Ovulyatsiya kalkulyatori oxirgi hayz boshlangan sana va sikl davomiyligi bo'yicha siklning qaysi kunlarida homilador bo'lish ehtimoli eng yuqori ekanini ko'rsatadi. U yaqin uchta siklni hisoblaydi, joriy sikl uchun esa taxminiy tug'ruq sanasi va bola jinsini bilish mumkin bo'lgan muddatlarni ko'rsatadi. Hisob kalendar usulida bajariladi va tibbiy bashorat emas, mo'ljal beradi.",
+      "Ovulyatsiya keyingi hayzdan taxminan 14 kun oldin bo'ladi: siklning ikkinchi yarmi deyarli hammada bir xil davom etadi, birinchi yarmining uzunligi esa o'zgaradi. Shuning uchun 28 kunlik siklda ovulyatsiya 14-kunga, 32 kunlik siklda 18-kunga to'g'ri keladi. Homilador bo'lish uchun qulay kunlar — ovulyatsiyadan oldingi besh kun va ovulyatsiya kunining o'zi: spermatozoidlar besh kungacha faol qoladi, tuxum hujayra esa taxminan bir sutka.",
+      "Misol: hayz 2026-yil 1-dekabrda boshlangan, sikl 28 kun. Keyingi hayz 29-dekabrda kutiladi, ovulyatsiya — 15-dekabrda, qulay kunlar — 10-dan 15-dekabrgacha. Agar shu siklda homiladorlik boshlansa, taxminiy tug'ruq sanasi — 2027-yil 7-sentabr (hayzning birinchi kunidan 280 kun, sikl uzunligiga tuzatish bilan).",
+      "Bola jinsini xalq jadvallari — «Xitoy kalendari», sikl kuni yoki ota-ona yoshi bo'yicha hisob — tanga tashlashdan yaxshiroq bashorat qilmaydi. Uni ishonchli ikki usulda bilish mumkin: noinvaziv prenatal test (NIPT, onaning qon tahlili) — homiladorlikning 10-haftasidan, va ikkinchi trimestr UTT — odatda 18–21-haftada. Kalkulyator shu muddatlar boshlanadigan sanalarni ko'rsatadi.",
+      "Kalendar usuli muntazam siklda eng aniq. Agar sikl uzunligi bir necha kundan ko'proq o'zgarsa, uni ovulyatsiya testlari (LG chiziqlari) yoki bazal haroratni o'lchash bilan to'ldirish yaxshiroq; eng anig'i — ginekolog nazoratidagi UTT monitoringi. Himoyalanish usuli sifatida kalendar usuli ishonchsiz. Agar 12 oy davomida muntazam urinishlarda (35 yoshdan keyin — 6 oy) homiladorlik bo'lmasa, shifokorga murojaat qilish kerak.",
+    ],
+    faqRu: [
+      { question: "Как рассчитать день овуляции?", answer: "Отнимите 14 дней от даты следующих месячных. При цикле 28 дней это 14-й день цикла, при 30 днях — 16-й." },
+      { question: "В какие дни можно забеременеть?", answer: "В пять дней до овуляции и в день овуляции. Самые высокие шансы — за 1–2 дня до овуляции." },
+      { question: "Можно ли рассчитать пол ребёнка по дню зачатия или по таблице?", answer: "Нет. Китайский календарь и расчёт по дню цикла угадывают пол примерно в половине случаев, как случайный выбор. Надёжно пол показывает НИПТ с 10 недель и УЗИ на 18–21 неделе." },
+      { question: "Насколько точен календарный метод?", answer: "При регулярном цикле — как ориентир. При нерегулярном ошибка велика; точнее тесты на овуляцию, базальная температура или УЗИ-мониторинг." },
+    ],
+    faqUz: [
+      { question: "Ovulyatsiya kunini qanday hisoblash mumkin?", answer: "Keyingi hayz sanasidan 14 kun ayiring. 28 kunlik siklda bu siklning 14-kuni, 30 kunlikda — 16-kuni." },
+      { question: "Qaysi kunlarda homilador bo'lish mumkin?", answer: "Ovulyatsiyadan oldingi besh kunda va ovulyatsiya kunida. Eng yuqori imkoniyat — ovulyatsiyadan 1–2 kun oldin." },
+      { question: "Bola jinsini homila bo'lgan kun yoki jadval bo'yicha aniqlash mumkinmi?", answer: "Yo'q. Xitoy kalendari va sikl kuni bo'yicha hisob jinsni taxminan yarim holatda topadi, xuddi tasodifiy tanlovdek. Jinsni ishonchli tarzda 10-haftadan NIPT va 18–21-haftada UTT ko'rsatadi." },
+      { question: "Kalendar usuli qanchalik aniq?", answer: "Muntazam siklda — mo'ljal sifatida. Notekis siklda xato katta; ovulyatsiya testlari, bazal harorat yoki UTT monitoringi aniqroq." },
     ],
   },
 ]

@@ -1,5 +1,5 @@
 /**
- * Localized slug mapping for all 78 calculators.
+ * Localized slug mapping for all calculators.
  * English slug → { ru: Russian transliterated slug, uz: Uzbek transliterated slug }
  */
 export const CALCULATOR_SLUGS: Record<string, { ru: string; uz: string }> = {
@@ -36,18 +36,15 @@ export const CALCULATOR_SLUGS: Record<string, { ru: string; uz: string }> = {
   // DEPOSIT (3)
   'deposit': { ru: 'depozit', uz: 'depozit' },
   'compound-interest': { ru: 'slozhnyy-protsent', uz: 'murakkab-foiz' },
-  'deposit-comparison': { ru: 'sravnenie-depozitov', uz: 'depozitlarni-solishtirish' },
 
   // CURRENCY (3)
   'currency-converter': { ru: 'valyuta', uz: 'valyuta-konvertori' },
-  'bank-rates': { ru: 'kursy-bankov', uz: 'bank-kurslari' },
   'money-transfer': { ru: 'denezhnye-perevody', uz: 'pul-otkazmalari' },
 
   // AUTO (5)
   'customs': { ru: 'rastamozhka', uz: 'rastamozhka' },
   'osago': { ru: 'osago', uz: 'osago' },
   'fuel-consumption': { ru: 'rashod-topliva', uz: 'yoqilgi-sarfi' },
-  'trip-cost': { ru: 'stoimost-poezdki', uz: 'sayohat-narxi' },
   'car-leasing': { ru: 'lizing-avto', uz: 'avto-lizing' },
 
   // UTILITIES (6)
@@ -55,14 +52,13 @@ export const CALCULATOR_SLUGS: Record<string, { ru: string; uz: string }> = {
   'gas': { ru: 'gaz', uz: 'gaz' },
   'water': { ru: 'voda', uz: 'suv' },
   'heating': { ru: 'otoplenie', uz: 'isitish' },
-  'internet': { ru: 'internet', uz: 'internet' },
   'utilities-total': { ru: 'obshchaya-kommunalka', uz: 'umumiy-kommunal' },
+  'utility-tariffs': { ru: 'tarify-zhkh', uz: 'kommunal-tariflar' },
 
   // REAL ESTATE (4)
   'apartment-cost': { ru: 'stoimost-kvartiry', uz: 'kvartira-narxi' },
   'rental': { ru: 'arenda-vs-pokupka', uz: 'ijara-vs-sotib-olish' },
   'renovation': { ru: 'stoimost-remonta', uz: 'tamirlash-narxi' },
-  'moving': { ru: 'stoimost-pereezda', uz: 'kochish-narxi' },
 
   // BUSINESS (6)
   'ip-calculator': { ru: 'kalkulyator-ip', uz: 'yatt-kalkulyatori' },
@@ -78,6 +74,7 @@ export const CALCULATOR_SLUGS: Record<string, { ru: string; uz: string }> = {
   'ideal-weight': { ru: 'idealnyy-ves', uz: 'ideal-vazn' },
   'macros': { ru: 'bzhu', uz: 'oyu' },
   'pregnancy': { ru: 'beremennost', uz: 'homiladorlik' },
+  'ovulation': { ru: 'ovulyatsiya', uz: 'ovulyatsiya-kalkulyatori' },
 
   // EDUCATION (3)
   'tuition': { ru: 'stoimost-obucheniya', uz: 'oqish-narxi' },
@@ -99,13 +96,12 @@ export const CALCULATOR_SLUGS: Record<string, { ru: string; uz: string }> = {
   'number-to-words': { ru: 'chislo-propisyu', uz: 'sonni-soz-bilan' },
   'age': { ru: 'vozrast', uz: 'yosh' },
   'random': { ru: 'generator-chisel', uz: 'son-generatori' },
+  'basic-calculator': { ru: 'kalkulyator-onlayn', uz: 'onlayn-kalkulyator' },
 
   // UNIQUE UZ (7)
   'passport-fees': { ru: 'pasportnye-sbory', uz: 'pasport-yigimlari' },
   'state-duties': { ru: 'gosposhliny', uz: 'davlat-boji' },
   'wedding': { ru: 'svadba', uz: 'toy' },
-  'cotton-yield': { ru: 'urozhaynost-khlopka', uz: 'paxta-hosildorligi' },
-  'remittances': { ru: 'perevody-iz-za-rubezha', uz: 'xorijdan-pul-otkazmalari' },
   'visa-cost': { ru: 'stoimost-vizy', uz: 'viza-narxi' },
   'brv': { ru: 'brv', uz: 'bhm' },
 }

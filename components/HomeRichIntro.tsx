@@ -120,8 +120,8 @@ export async function HomeRichIntro() {
                 },
                 {
                   icon: BookOpen,
-                  textRu: "78 калькуляторов с подробными статьями и примерами",
-                  textUz: "Batafsil maqolalar va misollar bilan 78 kalkulyator",
+                  textRu: "74 калькулятора с подробными статьями и примерами",
+                  textUz: "Batafsil maqolalar va misollar bilan 74 ta kalkulyator",
                 },
               ].map((item, idx) => {
                 const Icon = item.icon

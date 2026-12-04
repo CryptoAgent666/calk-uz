@@ -1,7 +1,7 @@
 {
   "name": "Calk.UZ — Онлайн калькуляторы для Узбекистана",
   "short_name": "Calk.UZ",
-  "description": "78 бесплатных онлайн-калькуляторов для Узбекистана",
+  "description": "74 бесплатных онлайн-калькулятора для Узбекистана",
   "start_url": "/ru",
   "display": "standalone",
   "background_color": "#FAFBFC",

@@ -636,34 +636,6 @@ export const CALCULATOR_HOWTOS: CalculatorHowTo[] = [
     ],
   },
   {
-    slug: 'deposit-comparison',
-    totalTimeMinutes: 2,
-    stepsRu: [
-      { name: 'Введите сумму вклада', text: 'Укажите сумму, которую планируете разместить.' },
-      { name: 'Укажите условия банков', text: 'Введите ставки и сроки по вкладам разных банков (до 3).' },
-      { name: 'Получите сравнение', text: 'Результат появится сразу — сравните доходность вкладов и выберите лучший вариант.' },
-    ],
-    stepsUz: [
-      { name: 'Omonat summasini kiriting', text: "Joylashtirmoqchi bo'lgan summangizni kiriting." },
-      { name: "Banklar shartlarini ko'rsating", text: "Turli banklarning (3 tagacha) omonat stavkalari va muddatlarini kiriting." },
-      { name: 'Solishtirishni oling', text: "Natija darhol chiqadi — omonatlar daromadliligini solishtiring va eng yaxshisini tanlang." },
-    ],
-  },
-  {
-    slug: 'bank-rates',
-    totalTimeMinutes: 1,
-    stepsRu: [
-      { name: 'Введите сумму', text: 'Укажите сумму в валюте, которую хотите пересчитать.' },
-      { name: 'Сверьте курс ЦБ', text: 'Курс подтягивается автоматически с сайта Центрального банка.' },
-      { name: 'Получите сумму в сумах', text: 'Результат появится сразу — итог по курсу ЦБ на текущую дату.' },
-    ],
-    stepsUz: [
-      { name: 'Summani kiriting', text: 'Qayta hisoblamoqchi bo\'lgan valyuta summasini kiriting.' },
-      { name: 'Markaziy bank kursini tekshiring', text: 'Kurs Markaziy bank saytidan avtomatik olinadi.' },
-      { name: 'So\'mdagi summani oling', text: 'Natija darhol chiqadi — joriy sanadagi MB kursi bo\'yicha jami.' },
-    ],
-  },
-  {
     slug: 'money-transfer',
     totalTimeMinutes: 1,
     stepsRu: [
@@ -675,24 +647,6 @@ export const CALCULATOR_HOWTOS: CalculatorHowTo[] = [
       { name: "O'tkazma yo'nalishini tanlang", text: "Jo'natuvchi va qabul qiluvchi mamlakatni ko'rsating." },
       { name: "O'tkazma summasini kiriting", text: "Jo'natish valyutasida summani kiriting." },
       { name: 'Hisobni oling', text: "Natija darhol chiqadi — komissiya va qabul qilinadigan summani bilib oling." },
-    ],
-  },
-  {
-    slug: 'trip-cost',
-    totalTimeMinutes: 2,
-    stepsRu: [
-      { name: 'Укажите расстояние', text: 'Введите протяжённость поездки в километрах.' },
-      { name: 'Укажите расход и цену топлива', text: 'Расход в литрах на 100 км и цена литра — отсюда считается топливная часть.' },
-      { name: 'Добавьте платные дороги и парковку', text: 'Введите сопутствующие расходы, если они есть.' },
-      { name: 'Укажите число пассажиров', text: 'Стоимость поездки будет разделена на каждого.' },
-      { name: 'Получите расчёт', text: 'Результат появится сразу: топливо, общая стоимость и доля на пассажира.' },
-    ],
-    stepsUz: [
-      { name: 'Masofani ko\'rsating', text: 'Safar uzunligini kilometrda kiriting.' },
-      { name: 'Sarfiyot va yoqilg\'i narxini ko\'rsating', text: '100 km ga litr hisobida sarfiyot va bir litr narxi — yoqilg\'i qismi shundan hisoblanadi.' },
-      { name: 'Pullik yo\'llar va avtoturargohni qo\'shing', text: 'Yondosh xarajatlar bo\'lsa kiriting.' },
-      { name: 'Yo\'lovchilar sonini ko\'rsating', text: 'Safar narxi har biriga bo\'linadi.' },
-      { name: 'Hisobni oling', text: 'Natija darhol chiqadi: yoqilg\'i, umumiy xarajat va bir yo\'lovchiga to\'g\'ri keladigan ulush.' },
     ],
   },
   {
@@ -709,20 +663,6 @@ export const CALCULATOR_HOWTOS: CalculatorHowTo[] = [
       { name: "Avans va muddatni ko'rsating", text: "Avans to'lov va lizing muddatini oylarda kiriting." },
       { name: "Qimmatlanishni ko'rsating", text: "Qimmatlanish foizi yoki lizing stavkasini kiriting." },
       { name: "To'lov jadvalini oling", text: "Natija darhol chiqadi — oylik to'lov va lizingning to'liq narxini ko'ring." },
-    ],
-  },
-  {
-    slug: 'internet',
-    totalTimeMinutes: 1,
-    stepsRu: [
-      { name: 'Выберите скорость', text: 'Укажите скорость тарифа в Мбит/с — от неё зависит месячная плата.' },
-      { name: 'Укажите число месяцев', text: 'Введите период, за который считать стоимость.' },
-      { name: 'Получите расчёт', text: 'Результат появится сразу: подобранный тариф, месячная плата и итог за период.' },
-    ],
-    stepsUz: [
-      { name: 'Tezlikni tanlang', text: 'Tarif tezligini Mbit/s da ko\'rsating — oylik to\'lov shunga bog\'liq.' },
-      { name: 'Oylar sonini ko\'rsating', text: 'Hisob qilinadigan davrni kiriting.' },
-      { name: 'Hisobni oling', text: 'Natija darhol chiqadi: tanlangan tarif, oylik to\'lov va davr uchun jami.' },
     ],
   },
   {
@@ -787,22 +727,6 @@ export const CALCULATOR_HOWTOS: CalculatorHowTo[] = [
       { name: "Ta'mir turini tanlang", text: "Turini ko'rsating: kosmetik, kapital yoki yevrota'mir." },
       { name: "Qo'shimcha ishlarni ko'rsating", text: "Kerakli ishlarni belgilang (santexnika, elektrika, mebel)." },
       { name: 'Smetani oling', text: "Natija darhol chiqadi — ta'mirning taxminiy narxini ko'ring." },
-    ],
-  },
-  {
-    slug: 'moving',
-    totalTimeMinutes: 1,
-    stepsRu: [
-      { name: 'Укажите маршрут', text: 'Введите адрес отправления и назначения.' },
-      { name: 'Опишите объём вещей', text: 'Укажите количество комнат или примерный объём груза.' },
-      { name: 'Выберите дополнительные услуги', text: 'Отметьте услуги (грузчики, упаковка, подъём на этаж).' },
-      { name: 'Получите расчёт', text: 'Результат появится сразу — вы узнаете примерную стоимость переезда.' },
-    ],
-    stepsUz: [
-      { name: "Yo'nalishni ko'rsating", text: "Jo'natish va yetkazish manzilini kiriting." },
-      { name: "Yuk hajmini tavsiflang", text: "Xonalar sonini yoki yuk hajmini taxminiy ko'rsating." },
-      { name: "Qo'shimcha xizmatlarni tanlang", text: "Xizmatlarni belgilang (yukchilar, qadoqlash, qavatga ko'tarish)." },
-      { name: 'Hisobni oling', text: "Natija darhol chiqadi — ko'chishning taxminiy narxini bilib oling." },
     ],
   },
   {
@@ -1120,34 +1044,6 @@ export const CALCULATOR_HOWTOS: CalculatorHowTo[] = [
     ],
   },
   {
-    slug: 'cotton-yield',
-    totalTimeMinutes: 1,
-    stepsRu: [
-      { name: 'Введите площадь посева', text: 'Укажите площадь хлопкового поля в гектарах.' },
-      { name: 'Укажите урожайность', text: 'Введите ожидаемую урожайность (ц/га) или используйте среднюю по региону.' },
-      { name: 'Получите расчёт', text: 'Результат появится сразу — вы узнаете ожидаемый объём урожая и его стоимость.' },
-    ],
-    stepsUz: [
-      { name: "Ekish maydonini kiriting", text: "Paxta dala maydonini gektarlarda kiriting." },
-      { name: "Hosildorlikni ko'rsating", text: "Kutilayotgan hosildorlikni (s/ga) kiriting yoki hudud bo'yicha o'rtachadan foydalaning." },
-      { name: 'Hisobni oling', text: "Natija darhol chiqadi — kutilayotgan hosil hajmi va narxini bilib oling." },
-    ],
-  },
-  {
-    slug: 'remittances',
-    totalTimeMinutes: 1,
-    stepsRu: [
-      { name: 'Выберите валюту', text: 'Укажите валюту, в которой отправляется перевод — курс подтягивается с сайта ЦБ.' },
-      { name: 'Введите сумму', text: 'Укажите сумму перевода в валюте отправления.' },
-      { name: 'Получите расчёт', text: 'Результат появится сразу — вы узнаете сумму к получению в сумах с учётом комиссии.' },
-    ],
-    stepsUz: [
-      { name: "Valyutani tanlang", text: "O'tkazma jo'natilayotgan valyutani tanlang — kurs MB saytidan olinadi." },
-      { name: 'Summani kiriting', text: "Jo'natish valyutasida o'tkazma summasini kiriting." },
-      { name: 'Hisobni oling', text: "Natija darhol chiqadi — komissiyani hisobga olgan holda so'mda qabul qilinadigan summani bilib oling." },
-    ],
-  },
-  {
     slug: 'visa-cost',
     totalTimeMinutes: 2,
     stepsRu: [
@@ -1171,6 +1067,48 @@ export const CALCULATOR_HOWTOS: CalculatorHowTo[] = [
     stepsUz: [
       { name: 'BHM koeffitsiyentini kiriting', text: 'Norma nechta BHM ekanini kiriting — masalan, nikoh boji uchun 0,2.' },
       { name: 'Summani oling', text: 'Natija darhol chiqadi: amaldagi BHM bo\'yicha so\'mdagi summa.' },
+    ],
+  },
+  {
+    slug: 'basic-calculator',
+    totalTimeMinutes: 1,
+    stepsRu: [
+      { name: "Наберите выражение", text: "Нажимайте кнопки или вводите с клавиатуры: числа, знаки + − × ÷, скобки и %." },
+      { name: "Проверьте предварительный результат", text: "Над выражением сразу видно, что получится." },
+      { name: "Нажмите «=»", text: "Результат станет новым числом для следующего расчёта, а пример сохранится в истории." },
+    ],
+    stepsUz: [
+      { name: "Ifodani tering", text: "Tugmalarni bosing yoki klaviaturadan kiriting: sonlar, + − × ÷ belgilari, qavslar va %." },
+      { name: "Dastlabki natijani tekshiring", text: "Ifoda ustida nima chiqishi darhol ko'rinadi." },
+      { name: "«=» ni bosing", text: "Natija keyingi hisob uchun yangi songa aylanadi, misol esa tarixda saqlanadi." },
+    ],
+  },
+  {
+    slug: 'utility-tariffs',
+    totalTimeMinutes: 1,
+    stepsRu: [
+      { name: "Найдите нужную услугу", text: "Таблицы разделены по видам услуг: свет, газ, вода, отопление, мусор." },
+      { name: "Выберите свой регион", text: "Тарифы на воду и вывоз мусора указаны по каждому региону." },
+      { name: "Посчитайте счёт", text: "Перейдите в калькулятор услуги по ссылкам ниже, чтобы посчитать месячный платёж." },
+    ],
+    stepsUz: [
+      { name: "Kerakli xizmatni toping", text: "Jadvallar xizmat turlari bo'yicha ajratilgan: elektr, gaz, suv, isitish, chiqindi." },
+      { name: "Hududingizni tanlang", text: "Suv va chiqindi tariflari har bir hudud bo'yicha ko'rsatilgan." },
+      { name: "To'lovni hisoblang", text: "Oylik to'lovni hisoblash uchun quyidagi havolalar orqali xizmat kalkulyatoriga o'ting." },
+    ],
+  },
+  {
+    slug: 'ovulation',
+    totalTimeMinutes: 1,
+    stepsRu: [
+      { name: "Укажите первый день последних месячных", text: "Выберите дату в календаре." },
+      { name: "Введите длину цикла", text: "Это число дней от начала одних месячных до начала следующих; обычно 21–35 дней." },
+      { name: "Посмотрите даты", text: "Калькулятор покажет овуляцию и благоприятные дни на три цикла вперёд, дату родов и сроки, когда можно узнать пол ребёнка." },
+    ],
+    stepsUz: [
+      { name: "Oxirgi hayzning birinchi kunini ko'rsating", text: "Kalendarda sanani tanlang." },
+      { name: "Sikl davomiyligini kiriting", text: "Bu bir hayz boshlanishidan keyingisi boshlanishigacha bo'lgan kunlar soni; odatda 21–35 kun." },
+      { name: "Sanalarni ko'ring", text: "Kalkulyator uch sikl oldinga ovulyatsiya va qulay kunlarni, tug'ruq sanasini va bola jinsini bilish muddatlarini ko'rsatadi." },
     ],
   },
 ]

@@ -410,21 +410,6 @@ export const CALCULATORS: CalculatorMeta[] = [
     keywords: ['сложный процент', 'murakkab foiz', 'compound interest', 'капитализация'],
     priority: 2,
   },
-  {
-    slug: 'deposit-comparison',
-    slugRu: CALCULATOR_SLUGS['deposit-comparison'].ru,
-    slugUz: CALCULATOR_SLUGS['deposit-comparison'].uz,
-    titleRu: 'Сравнение депозитов',
-    titleUz: 'Depozitlarni solishtirish',
-    descriptionRu:
-      'Сравните условия вкладов разных банков Узбекистана. Найдите самый выгодный депозит по вашим параметрам.',
-    descriptionUz:
-      "O'zbekistonning turli banklari omonat shartlarini solishtiring. Parametrlaringiz bo'yicha eng foydali depozitni toping.",
-    category: 'deposit',
-    icon: 'GitCompare',
-    keywords: ['сравнение депозитов', 'depozitlarni solishtirish', 'лучший вклад', 'банки'],
-    priority: 2,
-  },
 
   // =============================================
   // CURRENCY (3)
@@ -442,21 +427,6 @@ export const CALCULATORS: CalculatorMeta[] = [
     category: 'currency',
     icon: 'ArrowLeftRight',
     keywords: ['конвертер валют', 'valyuta konvertori', 'currency converter', 'курс доллара', 'UZS'],
-    priority: 1,
-  },
-  {
-    slug: 'bank-rates',
-    slugRu: CALCULATOR_SLUGS['bank-rates'].ru,
-    slugUz: CALCULATOR_SLUGS['bank-rates'].uz,
-    titleRu: 'Курсы банков',
-    titleUz: 'Bank kurslari',
-    descriptionRu:
-      'Официальный курс ЦБ Узбекистана и пересчёт суммы по нему. Курсы покупки и продажи в коммерческих банках отличаются — уточняйте в своём банке.',
-    descriptionUz:
-      "O'zbekiston Markaziy bankining rasmiy kursi va summani shu kurs bo'yicha qayta hisoblash. Tijorat banklaridagi sotib olish va sotish kurslari farq qiladi — o'z bankingizda aniqlashtiring.",
-    category: 'currency',
-    icon: 'Building2',
-    keywords: ['курсы банков', 'bank kurslari', 'bank rates', 'обмен валют', 'курс покупки'],
     priority: 1,
   },
   {
@@ -522,21 +492,6 @@ export const CALCULATORS: CalculatorMeta[] = [
     icon: 'Fuel',
     keywords: ['расход топлива', 'yoqilg\'i sarfi', 'fuel consumption', 'бензин', 'газ'],
     priority: 2,
-  },
-  {
-    slug: 'trip-cost',
-    slugRu: CALCULATOR_SLUGS['trip-cost'].ru,
-    slugUz: CALCULATOR_SLUGS['trip-cost'].uz,
-    titleRu: 'Стоимость поездки',
-    titleUz: 'Sayohat narxi',
-    descriptionRu:
-      'Рассчитайте полную стоимость поездки на авто. Топливо, платные дороги и амортизация.',
-    descriptionUz:
-      "Avtomobilda sayohatning to'liq narxini hisoblang. Yoqilg'i, pullik yo'llar va amortizatsiya.",
-    category: 'auto',
-    icon: 'Route',
-    keywords: ['стоимость поездки', 'sayohat narxi', 'trip cost', 'маршрут', 'дорога'],
-    priority: 3,
   },
   {
     slug: 'car-leasing',
@@ -618,19 +573,19 @@ export const CALCULATORS: CalculatorMeta[] = [
     priority: 2,
   },
   {
-    slug: 'internet',
-    slugRu: CALCULATOR_SLUGS['internet'].ru,
-    slugUz: CALCULATOR_SLUGS['internet'].uz,
-    titleRu: 'Интернет',
-    titleUz: 'Internet',
+    slug: 'utility-tariffs',
+    slugRu: CALCULATOR_SLUGS['utility-tariffs'].ru,
+    slugUz: CALCULATOR_SLUGS['utility-tariffs'].uz,
+    titleRu: 'Тарифы ЖКХ',
+    titleUz: "Kommunal tariflar",
     descriptionRu:
-      'Сравните тарифы интернет-провайдеров Узбекистана. Найдите оптимальный тариф по скорости и цене.',
+      'Все тарифы на коммунальные услуги для населения Узбекистана: свет, газ, вода и канализация по регионам, отопление, вывоз мусора.',
     descriptionUz:
-      "O'zbekiston internet-provayderlarining tariflarini solishtiring. Tezlik va narx bo'yicha optimal tarifni toping.",
+      "O'zbekiston aholisi uchun barcha kommunal tariflar: elektr, gaz, viloyatlar bo'yicha suv va kanalizatsiya, isitish, chiqindi olib chiqish.",
     category: 'utilities',
-    icon: 'Wifi',
-    keywords: ['интернет', 'internet', 'тариф', 'провайдер', 'скорость'],
-    priority: 3,
+    icon: 'Receipt',
+    keywords: ['тарифы ЖКХ', 'коммунальные тарифы', 'kommunal tariflar', 'narxi', 'цена газа', 'цена воды', 'svet narxi'],
+    priority: 1,
   },
   {
     slug: 'utilities-total',
@@ -695,21 +650,6 @@ export const CALCULATORS: CalculatorMeta[] = [
     icon: 'PaintBucket',
     keywords: ['ремонт', 'ta\'mirlash', 'renovation', 'стоимость ремонта', 'отделка'],
     priority: 2,
-  },
-  {
-    slug: 'moving',
-    slugRu: CALCULATOR_SLUGS['moving'].ru,
-    slugUz: CALCULATOR_SLUGS['moving'].uz,
-    titleRu: 'Стоимость переезда',
-    titleUz: "Ko'chish narxi",
-    descriptionRu:
-      'Рассчитайте стоимость переезда: грузчики, транспорт и упаковка. По Ташкенту и между городами.',
-    descriptionUz:
-      "Ko'chish narxini hisoblang: yukchilar, transport va qadoqlash. Toshkent bo'ylab va shaharlar aro.",
-    category: 'realestate',
-    icon: 'Truck',
-    keywords: ['переезд', 'ko\'chish', 'moving', 'грузчики', 'перевозка'],
-    priority: 3,
   },
 
   // =============================================
@@ -882,6 +822,21 @@ export const CALCULATORS: CalculatorMeta[] = [
     category: 'health',
     icon: 'Baby',
     keywords: ['беременность', 'homiladorlik', 'pregnancy', 'дата родов', 'срок', 'неделя'],
+    priority: 2,
+  },
+  {
+    slug: 'ovulation',
+    slugRu: CALCULATOR_SLUGS['ovulation'].ru,
+    slugUz: CALCULATOR_SLUGS['ovulation'].uz,
+    titleRu: 'Калькулятор овуляции',
+    titleUz: "Ovulyatsiya kalkulyatori",
+    descriptionRu:
+      'Рассчитайте день овуляции и благоприятные дни для зачатия по дате последних месячных и длине цикла. Плюс дата родов и сроки, когда можно узнать пол ребёнка.',
+    descriptionUz:
+      "Oxirgi hayz sanasi va sikl davomiyligi bo'yicha ovulyatsiya kuni va homilador bo'lish uchun qulay kunlarni hisoblang. Taxminiy tug'ruq sanasi va bola jinsini bilish muddatlari.",
+    category: 'health',
+    icon: 'CalendarHeart',
+    keywords: ['овуляция', 'ovulyatsiya', 'зачатие', 'фертильные дни', 'пол ребёнка', 'bola jinsi', 'homilador bo\'lish'],
     priority: 2,
   },
 
@@ -1121,6 +1076,21 @@ export const CALCULATORS: CalculatorMeta[] = [
     keywords: ['генератор', 'generator', 'random', 'случайное число', 'рандом'],
     priority: 3,
   },
+  {
+    slug: 'basic-calculator',
+    slugRu: CALCULATOR_SLUGS['basic-calculator'].ru,
+    slugUz: CALCULATOR_SLUGS['basic-calculator'].uz,
+    titleRu: 'Калькулятор онлайн',
+    titleUz: "Onlayn kalkulyator",
+    descriptionRu:
+      'Обычный калькулятор: сложение, вычитание, умножение, деление, скобки и проценты. Работает с клавиатуры, хранит историю.',
+    descriptionUz:
+      "Oddiy kalkulyator: qo'shish, ayirish, ko'paytirish, bo'lish, qavslar va foizlar. Klaviaturadan ishlaydi, tarixni saqlaydi.",
+    category: 'tools',
+    icon: 'Calculator',
+    keywords: ['калькулятор', 'kalkulyator', 'калькулятор онлайн', 'onlayn kalkulyator', 'calculator', 'посчитать'],
+    priority: 1,
+  },
 
   // =============================================
   // UNIQUE UZ (7)
@@ -1169,36 +1139,6 @@ export const CALCULATORS: CalculatorMeta[] = [
     icon: 'Heart',
     keywords: ['свадьба', 'to\'y', 'wedding', 'калым', 'qalin', 'бюджет свадьбы'],
     priority: 2,
-  },
-  {
-    slug: 'cotton-yield',
-    slugRu: CALCULATOR_SLUGS['cotton-yield'].ru,
-    slugUz: CALCULATOR_SLUGS['cotton-yield'].uz,
-    titleRu: 'Урожайность хлопка',
-    titleUz: 'Paxta hosildorligi',
-    descriptionRu:
-      'Рассчитайте ожидаемую урожайность хлопка. Учитывает площадь, сорт, регион и условия полива.',
-    descriptionUz:
-      "Kutilayotgan paxta hosildorligini hisoblang. Maydon, nav, hudud va sug'orish sharoitlarini hisobga oladi.",
-    category: 'unique',
-    icon: 'Flower2',
-    keywords: ['хлопок', 'paxta', 'cotton', 'урожайность', 'hosildorlik', 'фермер'],
-    priority: 3,
-  },
-  {
-    slug: 'remittances',
-    slugRu: CALCULATOR_SLUGS['remittances'].ru,
-    slugUz: CALCULATOR_SLUGS['remittances'].uz,
-    titleRu: 'Переводы из-за рубежа',
-    titleUz: "Xorijdan pul o'tkazmalari",
-    descriptionRu:
-      'Рассчитайте стоимость денежных переводов из-за рубежа в Узбекистан. Сравнение систем и курсов.',
-    descriptionUz:
-      "Xorijdan O'zbekistonga pul o'tkazmalari narxini hisoblang. Tizimlar va kurslarni solishtirish.",
-    category: 'unique',
-    icon: 'Globe',
-    keywords: ['переводы', 'remittances', 'xorijdan', 'из-за рубежа', 'мигранты'],
-    priority: 1,
   },
   {
     slug: 'visa-cost',

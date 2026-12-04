@@ -32,7 +32,7 @@ const RULES_RU: LinkRule[] = [
   { term: "калькулятор автокредита", slug: "auto-credit" },
   { term: "калькулятор ОСАГО", slug: "osago" },
   { term: "калькулятор растаможки", slug: "customs" },
-  { term: "ставка рефинансирования", slug: "bank-rates" },
+  { term: "ставка рефинансирования", slug: "tax-penalty" },
   { term: "автокредит", slug: "auto-credit" },
   { term: "ипотека", slug: "mortgage" },
   { term: "ОСАГО", slug: "osago" },

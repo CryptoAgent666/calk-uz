@@ -97,7 +97,7 @@ Monitored by DATA_HUB: Tier-1 weekly (`calk-uz-monitor-config.json`) + Tier-2 qu
 
 # Monetization (сайт + приложения) — не переоткрывать обследованием
 
-Четыре канала, других (партнёрки/донаты/подписки) НЕТ намеренно. Стек общий с
+Четыре канала плюс с 04.12.2026 ссылки на свой zanimaem.uz под кредитными калькуляторами (`components/calculator/PartnerOffers.tsx`, nofollow + UTM; решение владельца, см. `GROWTH-2026-12-04.md`). Сторонних партнёрок, донатов и подписок НЕТ. Стек общий с
 флотом (US/AU/KZ); calk.uz был пилотом IAP.
 
 - **Сайт — AdSense Auto Ads** (ручных слотов нет ни одного): грузится из

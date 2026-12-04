@@ -14,13 +14,13 @@ export async function generateMetadata({
 
   const title =
     locale === "uz"
-      ? "Calk.UZ — O'zbekiston uchun 78 ta bepul onlayn kalkulyator"
-      : "Calk.UZ — 78 бесплатных онлайн-калькуляторов для Узбекистана"
+      ? "Onlayn kalkulyator va O'zbekiston uchun 74 ta kalkulyator — Calk.UZ"
+      : "Калькулятор онлайн и 74 калькулятора для Узбекистана — Calk.UZ"
 
   const description =
     locale === "uz"
-      ? "O'zbekiston uchun onlayn kalkulyatorlar: ish haqi, soliqlar, kreditlar, ipoteka, kommunal xizmatlar, valyuta va boshqa hisob-kitoblar."
-      : "Онлайн-калькуляторы для Узбекистана: зарплата, налоги, кредиты, ипотека, коммунальные услуги, валюта и другие расчёты."
+      ? "Oddiy onlayn kalkulyator va O'zbekiston uchun 74 ta bepul kalkulyator: ish haqi, soliqlar, kreditlar, kommunal tariflar, valyuta va boshqa hisob-kitoblar."
+      : "Обычный онлайн-калькулятор и 74 бесплатных калькулятора для Узбекистана: зарплата, налоги, кредиты, тарифы ЖКХ, валюта и другие расчёты."
 
   const canonicalUrl = `${BASE_URL}/${locale}`
 
@@ -59,11 +59,11 @@ export default async function HomePage({
     "@context": "https://schema.org",
     "@type": "WebPage",
     name: locale === "uz"
-      ? "Calk.UZ — O'zbekiston uchun 78 ta bepul onlayn kalkulyator"
-      : "Calk.UZ — 78 бесплатных онлайн-калькуляторов для Узбекистана",
+      ? "Onlayn kalkulyator va O'zbekiston uchun 74 ta kalkulyator — Calk.UZ"
+      : "Калькулятор онлайн и 74 калькулятора для Узбекистана — Calk.UZ",
     description: locale === "uz"
-      ? "O'zbekiston uchun onlayn kalkulyatorlar: ish haqi, soliqlar, kreditlar, ipoteka, kommunal xizmatlar, valyuta va boshqa hisob-kitoblar."
-      : "Онлайн-калькуляторы для Узбекистана: зарплата, налоги, кредиты, ипотека, коммунальные услуги, валюта и другие расчёты.",
+      ? "Oddiy onlayn kalkulyator va O'zbekiston uchun 74 ta bepul kalkulyator: ish haqi, soliqlar, kreditlar, kommunal tariflar, valyuta va boshqa hisob-kitoblar."
+      : "Обычный онлайн-калькулятор и 74 бесплатных калькулятора для Узбекистана: зарплата, налоги, кредиты, тарифы ЖКХ, валюта и другие расчёты.",
     url: `${BASE_URL}/${locale}`,
     isPartOf: { "@type": "WebSite", name: "Calk.UZ", url: BASE_URL },
     inLanguage: locale === "uz" ? "uz" : "ru",

@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import createNextIntlPlugin from "next-intl/plugin";
+import { CALCULATOR_SLUGS } from "./lib/data/calculator-slugs";
 
 const withNextIntl = createNextIntlPlugin();
 
@@ -67,6 +68,68 @@ const CSP = [
 ].join("; ");
 
 const nextConfig: NextConfig = {
+  /**
+   * Калькуляторы, убранные 04.12.2026 (меньше 50 кликов за 90 дней, дубли тем
+   * или рыночные цены, которые некому поддерживать). 301 на ближайшую живую
+   * страницу, для локализованных и английских слагов. См. GROWTH-2026-12-04.md.
+   */
+  async redirects() {
+    // [английский слаг, ru, uz, куда ru, куда uz]
+    const gone: [string, string, string, string, string][] = [
+      ['remittances', 'perevody-iz-za-rubezha', 'xorijdan-pul-otkazmalari', '/ru/calculator/denezhnye-perevody', '/uz/calculator/pul-otkazmalari'],
+      ['deposit-comparison', 'sravnenie-depozitov', 'depozitlarni-solishtirish', '/ru/calculator/depozit', '/uz/calculator/depozit'],
+      ['bank-rates', 'kursy-bankov', 'bank-kurslari', '/ru/calculator/valyuta', '/uz/calculator/valyuta-konvertori'],
+      ['trip-cost', 'stoimost-poezdki', 'sayohat-narxi', '/ru/calculator/rashod-topliva', '/uz/calculator/yoqilgi-sarfi'],
+      ['internet', 'internet', 'internet', '/ru/calculator/tarify-zhkh', '/uz/calculator/kommunal-tariflar'],
+      ['moving', 'stoimost-pereezda', 'kochish-narxi', '/ru/calculator/stoimost-kvartiry', '/uz/calculator/kvartira-narxi'],
+      ['cotton-yield', 'urozhaynost-khlopka', 'paxta-hosildorligi', '/ru/category/unique', '/uz/category/unique'],
+    ]
+    const removed = gone.flatMap(([en, ru, uz, toRu, toUz]) => {
+      const rules = [
+        { source: `/ru/calculator/${ru}`, destination: toRu },
+        { source: `/uz/calculator/${uz}`, destination: toUz },
+        { source: `/ru/calculator/${en}`, destination: toRu },
+        { source: `/uz/calculator/${en}`, destination: toUz },
+        { source: `/calculator/${ru}`, destination: toRu },
+        { source: `/calculator/${uz}`, destination: toUz },
+        { source: `/calculator/${en}`, destination: toRu },
+      ]
+      // ru и uz слаг совпадают с английским — не дублировать правило
+      const seen = new Set<string>()
+      return rules
+        .filter((r) => !seen.has(r.source) && seen.add(r.source))
+        .map((r) => ({ ...r, statusCode: 301 as const }))
+    })
+
+    /**
+     * Адреса без языкового префикса и слаги не того языка. Middleware (next-intl)
+     * обрабатывает только «/» и /ru|/uz, поэтому /calculator/alimenty отдавал 404,
+     * а Яндекс по таким адресам ходит (история обхода в Вебмастере, 26–28.11.2026).
+     * Это следы старой структуры URL и переключателя языка до 06.10.2026.
+     */
+    const seen = new Set(removed.map((r) => r.source))
+    const slugRules: { source: string; destination: string; statusCode: 301 }[] = []
+    const add = (source: string, destination: string) => {
+      if (source === destination || seen.has(source)) return
+      seen.add(source)
+      slugRules.push({ source, destination, statusCode: 301 })
+    }
+    for (const [en, { ru, uz }] of Object.entries(CALCULATOR_SLUGS)) {
+      add(`/calculator/${ru}`, `/ru/calculator/${ru}`)
+      add(`/calculator/${uz}`, `/uz/calculator/${uz}`)
+      add(`/calculator/${en}`, `/ru/calculator/${ru}`)
+      add(`/uz/calculator/${ru}`, `/uz/calculator/${uz}`)
+      add(`/ru/calculator/${uz}`, `/ru/calculator/${ru}`)
+    }
+    const pages = ["about", "contact", "privacy", "terms", "updates", "methodology"].flatMap((page) => [
+      { source: `/${page}`, destination: `/ru/${page}`, statusCode: 301 as const },
+    ])
+    const sections = [
+      { source: "/category/:id", destination: "/ru/category/:id", statusCode: 301 as const },
+      { source: "/author/:id", destination: "/ru/author/:id", statusCode: 301 as const },
+    ]
+    return [...removed, ...slugRules, ...pages, ...sections]
+  },
   async headers() {
     return [
       {

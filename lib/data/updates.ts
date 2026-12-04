@@ -20,6 +20,29 @@ export interface UpdateBlock {
 
 export const UPDATES: UpdateBlock[] = [
   {
+    date: "2026-12-04",
+    dateLabelRu: "4 декабря 2026",
+    dateLabelUz: "2026-yil 4-dekabr",
+    items: [
+      {
+        titleRu: "Три новых калькулятора: обычный калькулятор, тарифы ЖКХ и овуляция",
+        titleUz: "Uchta yangi kalkulyator: oddiy kalkulyator, kommunal tariflar va ovulyatsiya",
+        descRu:
+          "Обычный онлайн-калькулятор со скобками и процентами — на отдельной странице и на главной. Справочник тарифов ЖКХ: свет, газ, вода и канализация по всем 14 регионам, отопление и горячая вода в Ташкенте, вывоз мусора — те же цифры, по которым считают калькуляторы. Калькулятор овуляции: благоприятные для зачатия дни на три цикла вперёд, дата родов и сроки, когда можно узнать пол ребёнка.",
+        descUz:
+          "Qavslar va foizlar bilan oddiy onlayn kalkulyator — alohida sahifada va bosh sahifada. Kommunal tariflar ma'lumotnomasi: elektr, gaz, 14 ta hudud bo'yicha suv va kanalizatsiya, Toshkentda isitish va issiq suv, chiqindi olib chiqish — kalkulyatorlar hisoblaydigan raqamlarning o'zi. Ovulyatsiya kalkulyatori: uch sikl oldinga homilador bo'lish uchun qulay kunlar, tug'ruq sanasi va bola jinsini bilish muddatlari.",
+      },
+      {
+        titleRu: "Семь калькуляторов объединены с похожими",
+        titleUz: "Yettita kalkulyator o'xshashlari bilan birlashtirildi",
+        descRu:
+          "Убрали страницы, которые повторяли другие или держались на рыночных ценах, которые сложно поддерживать точными: «Курсы банков» (теперь конвертер валют), «Переводы из-за рубежа» (денежные переводы), «Сравнение депозитов» (калькулятор депозита), «Стоимость поездки» (расход топлива), «Интернет», «Переезд» и «Урожайность хлопка». Старые ссылки ведут на ближайшую страницу. На сайте теперь 74 калькулятора.",
+        descUz:
+          "Boshqalarini takrorlaydigan yoki aniq saqlash qiyin bo'lgan bozor narxlariga tayangan sahifalarni olib tashladik: «Bank kurslari» (endi valyuta konvertori), «Xorijdan pul o'tkazmalari» (pul o'tkazmalari), «Depozitlarni solishtirish» (depozit kalkulyatori), «Sayohat narxi» (yoqilg'i sarfi), «Internet», «Ko'chish narxi» va «Paxta hosildorligi». Eski havolalar eng yaqin sahifaga olib boradi. Saytda endi 74 ta kalkulyator.",
+      },
+    ],
+  },
+  {
     date: "2026-12-01",
     dateLabelRu: "1 декабря 2026",
     dateLabelUz: "2026-yil 1-dekabr",

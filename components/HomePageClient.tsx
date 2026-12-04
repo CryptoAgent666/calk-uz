@@ -30,6 +30,7 @@ import { CALCULATORS } from "@/lib/data/calculators"
 import { CATEGORIES } from "@/lib/data/categories"
 import { getSlugByLocale } from "@/lib/data/calculator-slugs"
 import { LazyCalculatorCard } from "@/components/calculator/LazyCalculatorCard"
+import BasicCalculator from "@/components/calculators/BasicCalculator"
 import type { CategoryId, CalculatorMeta } from "@/lib/types/calculator"
 
 const ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
@@ -205,7 +206,7 @@ export default function HomePageClient({ richIntro }: HomePageClientProps = {}) 
                 className="bg-white/15 text-white border-white/20 backdrop-blur-sm px-4 py-1.5 text-sm font-medium mb-6"
               >
                 <Sparkles className="h-3.5 w-3.5 mr-1.5" />
-                {locale === "uz" ? "78 ta bepul kalkulyator" : "78 бесплатных калькуляторов"}
+                {locale === "uz" ? `${CALCULATORS.length} ta bepul kalkulyator` : `${CALCULATORS.length} бесплатных калькуляторов`}
               </Badge>
             </motion.div>
 
@@ -330,6 +331,18 @@ export default function HomePageClient({ richIntro }: HomePageClientProps = {}) 
               className="fill-background"
             />
           </svg>
+        </div>
+      </section>
+
+      {/* Обычный калькулятор на главной: по запросам «калькулятор», «kalkulyator»,
+          «онлайн калькулятор» Google ведёт на главную (~100 тыс. показов за 90 дней, 12.2026),
+          а люди ищут именно арифметический калькулятор. */}
+      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-8">
+        <div className="mx-auto max-w-md rounded-2xl border border-border bg-card p-4 sm:p-6 shadow-sm">
+          <h2 className="text-lg font-semibold text-foreground mb-3 text-center">
+            {locale === "uz" ? "Onlayn kalkulyator" : "Калькулятор онлайн"}
+          </h2>
+          <BasicCalculator />
         </div>
       </section>
 

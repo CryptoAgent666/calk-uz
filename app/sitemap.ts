@@ -38,7 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
   }
 
-  // All 78 calculators for each locale — use localized slugs
+  // All calculators for each locale — use localized slugs
   for (const calc of CALCULATORS) {
     for (const locale of LOCALES) {
       const localizedSlug = getSlugByLocale(calc.slug, locale)

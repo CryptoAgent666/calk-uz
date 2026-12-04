@@ -1,5 +1,5 @@
 /**
- * Auto calculators: OSAGO, fuel consumption, trip cost, car leasing
+ * Auto calculators: OSAGO, fuel consumption, car leasing
  * (Customs is in customs.ts)
  */
 
@@ -103,32 +103,6 @@ export function calculateFuelConsumption(
     totalCost,
     costPerKm,
   }
-}
-
-// Trip Cost Calculator
-export interface TripCostResult {
-  distance: number
-  fuelCost: number
-  tollRoads: number
-  parkingCost: number
-  totalCost: number
-  costPerPassenger: number
-}
-
-export function calculateTripCost(
-  distance: number,
-  consumptionPer100Km: number,
-  fuelPricePerLiter: number,
-  tollRoads: number = 0,
-  parkingCost: number = 0,
-  passengers: number = 1
-): TripCostResult {
-  const fuelLiters = (distance / 100) * consumptionPer100Km
-  const fuelCost = fuelLiters * fuelPricePerLiter
-  const totalCost = fuelCost + tollRoads + parkingCost
-  const costPerPassenger = passengers > 0 ? totalCost / passengers : totalCost
-
-  return { distance, fuelCost, tollRoads, parkingCost, totalCost, costPerPassenger }
 }
 
 // Car Leasing Calculator

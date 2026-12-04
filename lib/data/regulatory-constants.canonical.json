@@ -10,9 +10,9 @@
     "market_or_other": 17,
     "conflicts": 10,
     "status_summary": {
-      "current": 169,
-      "removed": 11,
-      "unverified": 8
+      "current": 168,
+      "removed": 13,
+      "unverified": 7
     },
     "themes": {
       "utility_tariff": 36,
@@ -2302,8 +2302,8 @@
       "last_updated_hint": null,
       "source_hint": "Uzpaxtasanoat / cotton procurement price",
       "conflict": true,
-      "status": "unverified",
-      "notes": "Cotton procurement price (9000 UZS/kg seed cotton) is a state-influenced reference but coded as market default and user-overridable; yield 3000 kg/ha (Uzpaxtasanoat avg). Flagging as market; could verify if procurement price is gov-set."
+      "status": "removed",
+      "notes": "Cotton procurement price (9000 UZS/kg seed cotton) is a state-influenced reference but coded as market default and user-overridable; yield 3000 kg/ha (Uzpaxtasanoat avg). Flagging as market; could verify if procurement price is gov-set.  ||  2026-12-04: калькулятор убран (меньше 50 кликов за 90 дней, рыночные данные без поддержки; 301 на ближайшую страницу, см. GROWTH-2026-12-04.md)."
     },
     {
       "id": "unique.ts__remittance default FX / fee",
@@ -3981,14 +3981,14 @@
       "theme": "currency_control",
       "is_gov_regulated": true,
       "surfaces": [
-        "lib/data/calculator-articles.ts:1078",
-        "lib/data/calculator-articles.ts:1092"
+        "lib/data/calculator-faq-uz-extras.ts (currency-converter)",
+        "lib/data/calculator-articles.ts (currency-converter, money-transfer)"
       ],
       "last_updated_hint": null,
       "source_hint": "lex.uz — лимит перевода без декларации $10 000",
       "conflict": false,
       "status": "current",
-      "notes": "Maximum money transfer without declaration = USD 10,000 equivalent (currency-control rule). Not in ledger. [completeness pass 2026-06-25] || 2026-07-03 phase4-reconcile: fix applied in code/content (commits d916670, 3e2b6b1, defcff0, d69b5ec, 6e874ed + 2026-07-03 UZ/prose pass), status -> current. || 2026-10-06 перевод источника с norma.uz на первоисточник, значение подтверждено: ПКМ-66 от 30.01.2018 (в ред. ПКМ-443), п. 2, 3, 5: 100 000 000 сумов.",
+      "notes": "Maximum money transfer without declaration = USD 10,000 equivalent (currency-control rule). Not in ledger. [completeness pass 2026-06-25] || 2026-07-03 phase4-reconcile: fix applied in code/content (commits d916670, 3e2b6b1, defcff0, d69b5ec, 6e874ed + 2026-07-03 UZ/prose pass), status -> current. || 2026-10-06 перевод источника с norma.uz на первоисточник, значение подтверждено: ПКМ-66 от 30.01.2018 (в ред. ПКМ-443), п. 2, 3, 5: 100 000 000 сумов.  ||  2026-12-04: калькулятор «Переводы из-за рубежа» убран, но порог 100 млн сум остаётся в текстах конвертера валют и узбекских доп. FAQ.",
       "official_value": "For physical cross-border movement of cash, the declaration-free / no-restriction threshold is now denominated in сумы: up to the equivalent of 100,000,000 UZS may be carried without restriction; amounts above 100 млн сум must be declared (raised from 70 млн). A fixed '$10,000 equivalent' figure is no longer the operative rule.",
       "source_url": "https://lex.uz/ru/docs/3540206",
       "source_title": "Norma.uz — увеличен лимит вывозимой наличной иностранной валюты (Пост. КМ №443 от 04.09.2023)",
@@ -4579,8 +4579,8 @@
       "last_updated_hint": null,
       "source_hint": "https://www.gazeta.uz/ru/2026/01/28/money-transfers/",
       "conflict": false,
-      "status": "current",
-      "notes": "Рыночная статистика. Доля России 72,4% за I кв. 2026.",
+      "status": "removed",
+      "notes": "Рыночная статистика. Доля России 72,4% за I кв. 2026.  ||  2026-12-04: калькулятор убран (меньше 50 кликов за 90 дней, рыночные данные без поддержки; 301 на ближайшую страницу, см. GROWTH-2026-12-04.md).",
       "official_value": "18.9",
       "source_url": "https://www.gazeta.uz/ru/2026/01/28/money-transfers/",
       "last_verified": "2026-11-01",

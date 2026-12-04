@@ -162,6 +162,27 @@ const QUICK_ANSWERS: QuickAnswer[] = [
     textUz:
       "O'zbekistonda pensiya yoshi: erkaklar — 60 yosh (25 yildan ortiq staj), ayollar — 55 yosh (20 yildan ortiq staj). Pensiya miqdori = eng yaxshi 5 yillik o'rtacha ish haqining 55% + minimumdan ortiq har yillik staj uchun 1% (maks 75%). Hisob uchun ish haqi 6 048 000 so'mdan oshmaydi (12 bazaviy miqdor, 2026-yil 1-iyuldan), shuning uchun bunday pensiya 4 536 000 so'mdan oshmaydi. Imtiyozli toifalar: shaxtyorlar, kimyogarlar — erta.",
   },
+  {
+    slug: 'basic-calculator',
+    textRu:
+      "Онлайн-калькулятор считает выражения с учётом порядка действий: 2 + 2 × 2 = 6. Процент после сложения берётся от числа слева, как на телефоне: 200 000 + 12% = 224 000. Работает с клавиатуры и хранит пять последних расчётов.",
+    textUz:
+      "Onlayn kalkulyator ifodalarni amallar tartibini hisobga olib hisoblaydi: 2 + 2 × 2 = 6. Qo'shishdan keyingi foiz telefondagidek chapdagi sondan olinadi: 200 000 + 12% = 224 000. Klaviaturadan ishlaydi va oxirgi beshta hisobni saqlaydi.",
+  },
+  {
+    slug: 'utility-tariffs',
+    textRu:
+      "Тарифы ЖКХ в Узбекистане на декабрь 2026 года: свет 650–2 200 сум за кВт·ч, газ 1 100 сум за м³ в пределах нормы, питьевая вода от 1 568 сум за м³ в Ташкенте до 7 616 сум в Сурхандарье, отопление в Ташкенте 314 сум за м² в сутки с 10 декабря. Все цены с НДС.",
+    textUz:
+      "O'zbekistonda 2026-yil dekabr holatiga kommunal tariflar: elektr kVt·soati 650–2 200 so'm, gaz me'yor doirasida kubi 1 100 so'm, ichimlik suvi Toshkentda kubi 1 568 so'mdan Surxondaryoda 7 616 so'mgacha, Toshkentda isitish 10-dekabrdan kuniga m² uchun 314 so'm. Barcha narxlar QQS bilan.",
+  },
+  {
+    slug: 'ovulation',
+    textRu:
+      "Овуляция наступает примерно за 14 дней до следующих месячных: при цикле 28 дней — на 14-й день. Забеременеть вероятнее всего в пять дней до овуляции и в день овуляции. Пол ребёнка надёжно показывают НИПТ с 10 недель и УЗИ на 18–21 неделе; народные таблицы угадывают его примерно в половине случаев.",
+    textUz:
+      "Ovulyatsiya keyingi hayzdan taxminan 14 kun oldin bo'ladi: 28 kunlik siklda — 14-kuni. Homilador bo'lish ehtimoli ovulyatsiyadan oldingi besh kunda va ovulyatsiya kunida eng yuqori. Bola jinsini 10-haftadan NIPT va 18–21-haftada UTT ishonchli ko'rsatadi; xalq jadvallari uni taxminan yarim holatda topadi.",
+  },
 ]
 
 export function getQuickAnswer(slug: string): QuickAnswer | undefined {

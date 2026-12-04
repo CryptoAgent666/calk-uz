@@ -43,18 +43,15 @@ export const CALCULATOR_COMPONENTS: Record<string, ComponentType> = {
   // Deposit (3)
   'deposit': c('DepositCalculator'),
   'compound-interest': c('CompoundInterestCalculator'),
-  'deposit-comparison': c('DepositComparisonCalculator'),
 
   // Currency (3)
   'currency-converter': c('CurrencyConverterCalculator'),
-  'bank-rates': c('BankRatesCalculator'),
   'money-transfer': c('MoneyTransferCalculator'),
 
   // Auto (5)
   'customs': c('CustomsCalculator'),
   'osago': c('OsagoCalculator'),
   'fuel-consumption': c('FuelConsumptionCalculator'),
-  'trip-cost': c('TripCostCalculator'),
   'car-leasing': c('CarLeasingCalculator'),
 
   // Utilities (6)
@@ -62,14 +59,13 @@ export const CALCULATOR_COMPONENTS: Record<string, ComponentType> = {
   'gas': c('GasCalculator'),
   'water': c('WaterCalculator'),
   'heating': c('HeatingCalculator'),
-  'internet': c('InternetCalculator'),
+  'utility-tariffs': c('UtilityTariffsTable'),
   'utilities-total': c('UtilitiesTotalCalculator'),
 
   // Real Estate (4)
   'apartment-cost': c('ApartmentCostCalculator'),
   'rental': c('RentalCalculator'),
   'renovation': c('RenovationCalculator'),
-  'moving': c('MovingCalculator'),
 
   // Business (6)
   'ip-calculator': c('IpCalculator'),
@@ -85,6 +81,7 @@ export const CALCULATOR_COMPONENTS: Record<string, ComponentType> = {
   'ideal-weight': c('IdealWeightCalculator'),
   'macros': c('MacrosCalculator'),
   'pregnancy': c('PregnancyCalculator'),
+  'ovulation': c('OvulationCalculator'),
 
   // Education (3)
   'tuition': c('TuitionCalculator'),
@@ -106,13 +103,12 @@ export const CALCULATOR_COMPONENTS: Record<string, ComponentType> = {
   'number-to-words': c('NumberToWordsCalculator'),
   'age': c('AgeCalculator'),
   'random': c('RandomCalculator'),
+  'basic-calculator': c('BasicCalculator'),
 
   // Unique UZ (7)
   'passport-fees': c('PassportFeesCalculator'),
   'state-duties': c('StateDutiesCalculator'),
   'wedding': c('WeddingCalculator'),
-  'cotton-yield': c('CottonYieldCalculator'),
-  'remittances': c('RemittancesCalculator'),
   'visa-cost': c('VisaCostCalculator'),
   'brv': c('BrvCalculator'),
 }

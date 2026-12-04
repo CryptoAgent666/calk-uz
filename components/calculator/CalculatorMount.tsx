@@ -12,6 +12,7 @@ const TIYIN_STORAGE_KEY = 'calk-show-tiyin'
 const NO_MONEY = new Set([
   'age', 'area', 'bmi', 'calories', 'date-calc', 'gpa', 'ideal-weight', 'macros',
   'number-to-words', 'percentage', 'pregnancy', 'random', 'unit-converter',
+  'basic-calculator', 'ovulation', 'utility-tariffs',
 ])
 
 const listeners = new Set<() => void>()

@@ -1,5 +1,8 @@
+import { getSeoMeta } from "@/lib/data/calculator-seo"
+import { PartnerOffers } from "@/components/calculator/PartnerOffers"
+import { NextStepTracker } from "@/components/calculator/NextStepTracker"
 import type { Metadata } from "next"
-import { notFound, redirect } from "next/navigation"
+import { notFound, permanentRedirect } from "next/navigation"
 import { setRequestLocale } from "next-intl/server"
 import { getTranslations } from "next-intl/server"
 import { Link } from "@/i18n/navigation"
@@ -56,8 +59,11 @@ export async function generateMetadata({
   }
 
   const article = getCalculatorArticle(englishSlug)
-  const title = locale === "uz" ? calc.titleUz : calc.titleRu
-  const description = locale === "uz" ? calc.descriptionUz : calc.descriptionRu
+  // Для выдачи — сниппет с ценой и годом из констант (lib/data/calculator-seo.ts),
+  // иначе название и описание из интерфейса.
+  const seo = getSeoMeta(calc.slug, locale)
+  const title = seo?.title ?? (locale === "uz" ? calc.titleUz : calc.titleRu)
+  const description = seo?.description ?? (locale === "uz" ? calc.descriptionUz : calc.descriptionRu)
   const lastUpdated = article?.lastUpdated || "2026-01-01"
 
   // Canonical URL always uses the localized slug
@@ -118,7 +124,7 @@ export default async function CalculatorPage({
   // If the user hit an English slug (not the localized one), redirect to the localized URL
   const localizedSlug = getSlugByLocale(calc.slug, locale)
   if (slug !== localizedSlug && slug === calc.slug) {
-    redirect(`/${locale}/calculator/${localizedSlug}`)
+    permanentRedirect(`/${locale}/calculator/${localizedSlug}`)
   }
 
   const category = CATEGORIES[calc.category]
@@ -432,6 +438,47 @@ export default async function CalculatorPage({
               </ErrorBoundary>
             </div>
 
+            <PartnerOffers slug={calc.slug} locale={locale} />
+
+            {/* «Что посчитать дальше» — сразу под результатом: 1,37 просмотра на сессию (GA4, 12.2026) */}
+            {crossLinkedCalculators.length > 0 && (
+              <NextStepTracker from={calc.slug}>
+              <div className="mt-6 p-4 rounded-xl bg-muted/30 border border-border">
+                <h2 className="font-semibold text-foreground mb-3">
+                  {locale === "uz" ? "Keyingi hisob-kitob" : "Что посчитать дальше"}
+                </h2>
+                <div className="flex flex-wrap gap-2">
+                  {crossLinkedCalculators.map((linked, linkIndex) => {
+                    const linkedTitle = locale === "uz" ? linked.titleUz : linked.titleRu
+                    const linkedSlug = getSlugByLocale(linked.slug, locale)
+                    const linkedCategory = CATEGORIES[linked.category]
+                    return (
+                      <Link
+                        key={linked.slug}
+                        href={`/calculator/${linkedSlug}`}
+                        className="inline-block"
+                        data-next-step={linked.slug}
+                        data-position={linkIndex + 1}
+                      >
+                        <Badge
+                          variant="secondary"
+                          className="cursor-pointer hover:bg-accent transition-colors"
+                        >
+                          <DynamicIcon
+                            name={linkedCategory.icon}
+                            className={`h-3 w-3 mr-1.5 ${linkedCategory.iconColor}`}
+                          />
+                          {linkedTitle}
+                        </Badge>
+                      </Link>
+                    )
+                  })}
+                </div>
+              </div>
+              </NextStepTracker>
+            )}
+
+
             {/* Practical case studies — unique editorial content for priority-1 calcs */}
             {caseStudies && caseStudies.cases.length > 0 && (
               <div className="mt-8 rounded-2xl border border-border bg-card p-6 sm:p-8">
@@ -505,40 +552,6 @@ export default async function CalculatorPage({
                     </li>
                   ))}
                 </ol>
-              </div>
-            )}
-
-            {/* Cross-category links */}
-            {crossLinkedCalculators.length > 0 && (
-              <div className="mt-6 p-4 rounded-xl bg-muted/30 border border-border">
-                <h3 className="font-semibold text-foreground mb-3">
-                  {t("see_also")}
-                </h3>
-                <div className="flex flex-wrap gap-2">
-                  {crossLinkedCalculators.map((linked) => {
-                    const linkedTitle = locale === "uz" ? linked.titleUz : linked.titleRu
-                    const linkedSlug = getSlugByLocale(linked.slug, locale)
-                    const linkedCategory = CATEGORIES[linked.category]
-                    return (
-                      <Link
-                        key={linked.slug}
-                        href={`/calculator/${linkedSlug}`}
-                        className="inline-block"
-                      >
-                        <Badge
-                          variant="secondary"
-                          className="cursor-pointer hover:bg-accent transition-colors"
-                        >
-                          <DynamicIcon
-                            name={linkedCategory.icon}
-                            className={`h-3 w-3 mr-1.5 ${linkedCategory.iconColor}`}
-                          />
-                          {linkedTitle}
-                        </Badge>
-                      </Link>
-                    )
-                  })}
-                </div>
               </div>
             )}
 

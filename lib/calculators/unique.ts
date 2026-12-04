@@ -1,5 +1,5 @@
 /**
- * Unique Uzbekistan calculators: passport fees, state duties, wedding, cotton, remittances, visa, BRV
+ * Unique Uzbekistan calculators: passport fees, state duties, wedding, remittances, visa, BRV
  */
 
 import { BRV, brvToUzs } from '@/lib/constants/brv'
@@ -159,37 +159,6 @@ export function calculateWedding(
     otherCost,
     totalCost,
     costPerGuest: guestCount > 0 ? totalCost / guestCount : 0,
-  }
-}
-
-// Cotton Yield Calculator
-export interface CottonYieldResult {
-  areaHectares: number
-  yieldPerHectare: number
-  totalYieldKg: number
-  pricePerKg: number
-  grossRevenue: number
-  costs: number
-  netProfit: number
-}
-
-export function calculateCottonYield(
-  areaHectares: number,
-  yieldPerHectare: number = 3000, // 2025 nationwide average per Uzpaxtasanoat
-  pricePerKg: number = 9_000, // 2026 reference procurement price for raw cotton (seed cotton)
-  costsPerHectare: number = 11_000_000 // 2026 inputs incl. seeds, fertilizer, water, labor
-): CottonYieldResult {
-  const totalYieldKg = areaHectares * yieldPerHectare
-  const grossRevenue = totalYieldKg * pricePerKg
-  const costs = areaHectares * costsPerHectare
-  return {
-    areaHectares,
-    yieldPerHectare,
-    totalYieldKg,
-    pricePerKg,
-    grossRevenue,
-    costs,
-    netProfit: grossRevenue - costs,
   }
 }
 

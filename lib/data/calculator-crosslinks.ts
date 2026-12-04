@@ -1,5 +1,5 @@
 /**
- * Cross-category internal links for all 78 calculators.
+ * Cross-category internal links for all calculators.
  * Each calculator maps to 3–5 related calculators from DIFFERENT categories
  * to improve internal linking and SEO.
  */
@@ -22,9 +22,9 @@ export const CROSS_LINKS: Record<string, string[]> = {
   // SALARY (8)
   // =============================================
   'salary': ['income-tax', 'employer-cost', 'vacation-pay', 'pension', 'currency-converter'],
-  'vacation-pay': ['salary', 'sick-leave', 'severance', 'maternity'],
+  'vacation-pay': ['salary', 'maternity', 'sick-leave', 'severance', 'income-tax'],
   'sick-leave': ['salary', 'vacation-pay', 'maternity', 'severance'],
-  'maternity': ['sick-leave', 'salary', 'vacation-pay', 'calories', 'pregnancy'],
+  'maternity': ['pregnancy', 'vacation-pay', 'sick-leave', 'salary', 'income-tax'],
   'severance': ['salary', 'vacation-pay', 'alimony', 'income-tax'],
   'alimony': ['salary', 'severance', 'income-tax', 'credit'],
   'overtime': ['salary', 'employer-cost', 'income-tax', 'vacation-pay'],
@@ -38,40 +38,36 @@ export const CROSS_LINKS: Record<string, string[]> = {
   'auto-credit': ['credit', 'customs', 'car-leasing', 'osago', 'vehicle-tax'],
   'installment': ['credit', 'discount', 'mortgage', 'early-repayment'],
   'early-repayment': ['credit', 'mortgage', 'refinancing', 'deposit'],
-  'refinancing': ['credit', 'mortgage', 'early-repayment', 'bank-rates'],
+  'refinancing': ['credit', 'mortgage', 'early-repayment', 'currency-converter'],
 
   // =============================================
   // DEPOSIT (3)
   // =============================================
-  'deposit': ['credit', 'compound-interest', 'bank-rates', 'currency-converter', 'roi'],
-  'compound-interest': ['deposit', 'deposit-comparison', 'roi', 'percentage'],
-  'deposit-comparison': ['deposit', 'compound-interest', 'bank-rates', 'currency-converter'],
+  'deposit': ['credit', 'compound-interest', 'currency-converter', 'roi'],
+  'compound-interest': ['deposit', 'roi', 'percentage'],
 
   // =============================================
   // CURRENCY (3)
   // =============================================
-  'currency-converter': ['bank-rates', 'money-transfer', 'remittances', 'deposit'],
-  'bank-rates': ['currency-converter', 'deposit', 'deposit-comparison', 'money-transfer'],
-  'money-transfer': ['currency-converter', 'bank-rates', 'remittances', 'salary'],
+  'currency-converter': ['money-transfer', 'deposit', 'customs', 'percentage'],
+  'money-transfer': ['currency-converter', 'salary'],
 
   // =============================================
   // AUTO (5)
   // =============================================
   'customs': ['vehicle-tax', 'osago', 'auto-credit', 'fuel-consumption', 'car-leasing'],
-  'osago': ['vehicle-tax', 'customs', 'auto-credit', 'trip-cost'],
-  'fuel-consumption': ['trip-cost', 'customs', 'vehicle-tax', 'car-leasing'],
-  'trip-cost': ['fuel-consumption', 'currency-converter', 'osago', 'discount'],
+  'osago': ['vehicle-tax', 'customs', 'auto-credit', 'fuel-consumption'],
+  'fuel-consumption': ['customs', 'vehicle-tax', 'osago', 'car-leasing'],
   'car-leasing': ['auto-credit', 'customs', 'credit', 'vehicle-tax'],
 
   // =============================================
   // UTILITIES (6)
   // =============================================
-  'electricity': ['gas', 'water', 'heating', 'utilities-total', 'internet'],
-  'gas': ['electricity', 'water', 'heating', 'utilities-total'],
-  'water': ['electricity', 'gas', 'heating', 'utilities-total'],
-  'heating': ['electricity', 'gas', 'water', 'utilities-total'],
-  'internet': ['electricity', 'utilities-total', 'discount', 'percentage'],
-  'utilities-total': ['electricity', 'gas', 'water', 'heating', 'apartment-cost'],
+  'electricity': ['utility-tariffs', 'gas', 'water', 'heating', 'utilities-total'],
+  'gas': ['utility-tariffs', 'electricity', 'water', 'heating', 'utilities-total'],
+  'water': ['utility-tariffs', 'electricity', 'gas', 'heating', 'utilities-total'],
+  'heating': ['utility-tariffs', 'electricity', 'gas', 'water', 'utilities-total'],
+  'utilities-total': ['utility-tariffs', 'electricity', 'gas', 'water', 'heating'],
 
   // =============================================
   // REAL ESTATE (4)
@@ -79,7 +75,6 @@ export const CROSS_LINKS: Record<string, string[]> = {
   'apartment-cost': ['mortgage', 'property-tax', 'rental', 'renovation', 'deposit'],
   'rental': ['apartment-cost', 'mortgage', 'property-tax', 'utilities-total'],
   'renovation': ['apartment-cost', 'credit', 'area', 'mortgage'],
-  'moving': ['apartment-cost', 'rental', 'renovation', 'trip-cost'],
 
   // =============================================
   // BUSINESS (6)
@@ -98,7 +93,7 @@ export const CROSS_LINKS: Record<string, string[]> = {
   'bmi': ['calories', 'ideal-weight', 'macros', 'unit-converter'],
   'ideal-weight': ['bmi', 'calories', 'macros', 'unit-converter'],
   'macros': ['calories', 'bmi', 'ideal-weight', 'percentage'],
-  'pregnancy': ['maternity', 'sick-leave', 'date-calc', 'calories'],
+  'pregnancy': ['ovulation', 'maternity', 'sick-leave', 'date-calc', 'calories'],
 
   // =============================================
   // EDUCATION (3)
@@ -118,14 +113,14 @@ export const CROSS_LINKS: Record<string, string[]> = {
   // =============================================
   // TOOLS (8)
   // =============================================
-  'percentage': ['discount', 'vat', 'margin', 'compound-interest'],
+  'percentage': ['basic-calculator', 'discount', 'vat', 'compound-interest'],
   'discount': ['percentage', 'margin', 'installment', 'credit'],
   'date-calc': ['pregnancy', 'age', 'vacation-pay', 'sick-leave'],
   'area': ['apartment-cost', 'renovation', 'land-tax', 'unit-converter'],
   'unit-converter': ['area', 'currency-converter', 'fuel-consumption', 'bmi'],
   'number-to-words': ['salary', 'percentage', 'random', 'brv'],
   'age': ['date-calc', 'pension', 'pregnancy', 'bmi'],
-  'random': ['percentage', 'number-to-words', 'discount', 'gpa'],
+  'random': ['basic-calculator', 'percentage', 'number-to-words', 'date-calc'],
 
   // =============================================
   // UNIQUE UZ (7)
@@ -133,8 +128,11 @@ export const CROSS_LINKS: Record<string, string[]> = {
   'passport-fees': ['state-duties', 'visa-cost', 'brv', 'currency-converter'],
   'state-duties': ['passport-fees', 'brv', 'visa-cost', 'property-tax'],
   'wedding': ['credit', 'installment', 'currency-converter', 'discount'],
-  'cotton-yield': ['area', 'unit-converter', 'currency-converter', 'percentage'],
-  'remittances': ['money-transfer', 'currency-converter', 'bank-rates', 'salary'],
   'visa-cost': ['passport-fees', 'state-duties', 'currency-converter', 'brv'],
   'brv': ['state-duties', 'passport-fees', 'salary', 'income-tax', 'fitr-sadaka'],
+
+  // Новые страницы (04.12.2026)
+  'basic-calculator': ['percentage', 'discount', 'number-to-words', 'unit-converter', 'date-calc'],
+  'utility-tariffs': ['utilities-total', 'electricity', 'gas', 'water', 'heating'],
+  'ovulation': ['pregnancy', 'maternity', 'date-calc', 'calories'],
 }
