@@ -945,7 +945,7 @@ export const CALCULATOR_HOWTOS: CalculatorHowTo[] = [
     ],
     stepsUz: [
       { name: 'Qiymatni kiriting', text: 'Sonni dastlabki maydon o\'lchov birligida kiriting.' },
-      { name: 'O\'lchov birligini tanlang', text: 'Kvadrat metr, kilometr, gektar, sotka, fut yoki akr.' },
+      { name: 'O\'lchov birligini tanlang', text: 'Kvadrat metr, kilometr, gektar, sotix, fut yoki akr.' },
       { name: 'Qayta hisobni oling', text: 'Natija darhol chiqadi — qiymat qolgan barcha maydon birliklarida.' },
     ],
   },

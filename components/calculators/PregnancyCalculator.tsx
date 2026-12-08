@@ -29,7 +29,7 @@ export default function PregnancyCalculator() {
     <div className="space-y-6">
       <Card>
         <CardContent className="pt-6 space-y-4">
-          <div><Label>{t.lastPeriod}</Label><Input type="date" value={lastPeriod} onChange={(e) => setLastPeriod(e.target.value)} className="mt-1 text-lg" /></div>
+          <div><Label htmlFor="pregnancy-last-period">{t.lastPeriod}</Label><Input id="pregnancy-last-period" type="date" value={lastPeriod} onChange={(e) => setLastPeriod(e.target.value)} className="mt-1 text-lg" /></div>
         </CardContent>
       </Card>
       {result && (

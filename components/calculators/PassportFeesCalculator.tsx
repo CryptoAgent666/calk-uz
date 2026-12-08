@@ -71,8 +71,8 @@ export default function PassportFeesCalculator() {
     <div className="space-y-6">
       <Card>
         <CardContent className="pt-6 space-y-4">
-          <div><Label>{t.type}</Label><select value={type} onChange={(e) => setType(e.target.value as PassportDocType)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">{Object.entries(t.types).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select></div>
-          <div><Label>{t.reason}</Label><select value={reason} onChange={(e) => setReason(e.target.value as PassportReason)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">{Object.entries(t.reasons).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select></div>
+          <div><Label htmlFor="passport-fees-type">{t.type}</Label><select id="passport-fees-type" value={type} onChange={(e) => setType(e.target.value as PassportDocType)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">{Object.entries(t.types).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select></div>
+          <div><Label htmlFor="passport-fees-reason">{t.reason}</Label><select id="passport-fees-reason" value={reason} onChange={(e) => setReason(e.target.value as PassportReason)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">{Object.entries(t.reasons).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select></div>
           {isPassport && (
             <div className="flex items-center justify-between"><Label htmlFor="online" className="cursor-pointer">{t.online}</Label><Switch id="online" checked={online} onCheckedChange={setOnline} /></div>
           )}

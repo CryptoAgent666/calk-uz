@@ -53,26 +53,26 @@ export default function CompoundInterestCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-5">
           <div>
-            <Label>{t.principal}</Label>
-            <Input type="text" inputMode="decimal" placeholder={t.placeholder} value={principal} onChange={(e) => setPrincipal(e.target.value)} className="mt-1 text-lg" />
+            <Label htmlFor="compound-interest-principal">{t.principal}</Label>
+            <Input id="compound-interest-principal" type="text" inputMode="decimal" placeholder={t.placeholder} value={principal} onChange={(e) => setPrincipal(e.target.value)} className="mt-1 text-lg" />
           </div>
           <div>
             <div className="flex justify-between mb-2">
-              <Label>{t.rate}</Label>
+              <Label id="compound-interest-rate">{t.rate}</Label>
               <span className="text-sm font-medium text-primary">{rate}%</span>
             </div>
-            <Slider value={[parseFloat(rate) || 0]} onValueChange={(v) => setRate(String(Array.isArray(v) ? v[0] : v))} min={1} max={50} step={0.5} />
+            <Slider aria-labelledby="compound-interest-rate" value={[parseFloat(rate) || 0]} onValueChange={(v) => setRate(String(Array.isArray(v) ? v[0] : v))} min={1} max={50} step={0.5} />
           </div>
           <div>
             <div className="flex justify-between mb-2">
-              <Label>{t.years}</Label>
+              <Label id="compound-interest-years">{t.years}</Label>
               <span className="text-sm font-medium text-primary">{years}</span>
             </div>
-            <Slider value={[parseInt(years) || 0]} onValueChange={(v) => setYears(String(Array.isArray(v) ? v[0] : v))} min={1} max={30} step={1} />
+            <Slider aria-labelledby="compound-interest-years" value={[parseInt(years) || 0]} onValueChange={(v) => setYears(String(Array.isArray(v) ? v[0] : v))} min={1} max={30} step={1} />
           </div>
           <div>
-            <Label>{t.compounds}</Label>
-            <Input type="number" value={compoundsPerYear} onChange={(e) => setCompoundsPerYear(e.target.value)} className="mt-1 w-24" min={1} max={365} />
+            <Label htmlFor="compound-interest-compounds">{t.compounds}</Label>
+            <Input id="compound-interest-compounds" type="number" value={compoundsPerYear} onChange={(e) => setCompoundsPerYear(e.target.value)} className="mt-1 w-24" min={1} max={365} />
           </div>
         </CardContent>
       </Card>

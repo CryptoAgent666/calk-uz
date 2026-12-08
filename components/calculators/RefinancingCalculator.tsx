@@ -70,27 +70,27 @@ export default function RefinancingCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div>
-            <Label>{t.remainingDebt}</Label>
-            <Input type="text" inputMode="decimal" placeholder={t.placeholder} value={remainingDebt} onChange={(e) => setRemainingDebt(e.target.value)} className="mt-1 text-lg" />
+            <Label htmlFor="refinancing-remaining-debt">{t.remainingDebt}</Label>
+            <Input id="refinancing-remaining-debt" type="text" inputMode="decimal" placeholder={t.placeholder} value={remainingDebt} onChange={(e) => setRemainingDebt(e.target.value)} className="mt-1 text-lg" />
           </div>
           <div className="grid grid-cols-2 gap-4">
             <div>
-              <Label>{t.currentRate}</Label>
-              <Input type="number" value={currentRate} onChange={(e) => setCurrentRate(e.target.value)} className="mt-1" min={1} max={50} step={0.5} />
+              <Label htmlFor="refinancing-current-rate">{t.currentRate}</Label>
+              <Input id="refinancing-current-rate" type="number" value={currentRate} onChange={(e) => setCurrentRate(e.target.value)} className="mt-1" min={1} max={50} step={0.5} />
             </div>
             <div>
-              <Label>{t.currentTerm}</Label>
-              <Input type="number" value={currentTerm} onChange={(e) => setCurrentTerm(e.target.value)} className="mt-1" min={1} max={360} />
+              <Label htmlFor="refinancing-current-term">{t.currentTerm}</Label>
+              <Input id="refinancing-current-term" type="number" value={currentTerm} onChange={(e) => setCurrentTerm(e.target.value)} className="mt-1" min={1} max={360} />
             </div>
           </div>
           <div className="grid grid-cols-2 gap-4">
             <div>
-              <Label>{t.newRate}</Label>
-              <Input type="number" value={newRate} onChange={(e) => setNewRate(e.target.value)} className="mt-1" min={1} max={50} step={0.5} />
+              <Label htmlFor="refinancing-new-rate">{t.newRate}</Label>
+              <Input id="refinancing-new-rate" type="number" value={newRate} onChange={(e) => setNewRate(e.target.value)} className="mt-1" min={1} max={50} step={0.5} />
             </div>
             <div>
-              <Label>{t.newTerm}</Label>
-              <Input type="number" value={newTerm} onChange={(e) => setNewTerm(e.target.value)} className="mt-1" min={1} max={360} />
+              <Label htmlFor="refinancing-new-term">{t.newTerm}</Label>
+              <Input id="refinancing-new-term" type="number" value={newTerm} onChange={(e) => setNewTerm(e.target.value)} className="mt-1" min={1} max={360} />
             </div>
           </div>
         </CardContent>

@@ -54,8 +54,8 @@ export default function PercentageCalculator() {
       </Tabs>
       <Card>
         <CardContent className="pt-6 space-y-4">
-          <div><Label>{t.label1}</Label><Input type="number" value={value1} onChange={(e) => setValue1(e.target.value)} className="mt-1 text-lg" /></div>
-          <div><Label>{t.label2}</Label><Input type="number" value={value2} onChange={(e) => setValue2(e.target.value)} className="mt-1 text-lg" /></div>
+          <div><Label htmlFor="percentage-label1">{t.label1}</Label><Input id="percentage-label1" type="number" value={value1} onChange={(e) => setValue1(e.target.value)} className="mt-1 text-lg" /></div>
+          <div><Label htmlFor="percentage-label2">{t.label2}</Label><Input id="percentage-label2" type="number" value={value2} onChange={(e) => setValue2(e.target.value)} className="mt-1 text-lg" /></div>
         </CardContent>
       </Card>
       {result && (

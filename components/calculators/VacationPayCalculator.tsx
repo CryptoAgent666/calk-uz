@@ -53,16 +53,16 @@ export default function VacationPayCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div>
-            <Label>{t.totalEarnings}</Label>
-            <Input type="text" inputMode="decimal" placeholder={t.placeholder} value={totalEarnings} onChange={(e) => setTotalEarnings(e.target.value)} className="mt-1 text-lg" />
+            <Label htmlFor="vacation-pay-total-earnings">{t.totalEarnings}</Label>
+            <Input id="vacation-pay-total-earnings" type="text" inputMode="decimal" placeholder={t.placeholder} value={totalEarnings} onChange={(e) => setTotalEarnings(e.target.value)} className="mt-1 text-lg" />
           </div>
           <div>
-            <Label>{t.vacationDays}</Label>
-            <Input type="number" value={vacationDays} onChange={(e) => setVacationDays(e.target.value)} className="mt-1" min={1} max={56} />
+            <Label htmlFor="vacation-pay-vacation-days">{t.vacationDays}</Label>
+            <Input id="vacation-pay-vacation-days" type="number" value={vacationDays} onChange={(e) => setVacationDays(e.target.value)} className="mt-1" min={1} max={56} />
           </div>
           <div>
-            <Label>{t.sundays}</Label>
-            <Input type="number" value={sundays} onChange={(e) => setSundays(e.target.value)} className="mt-1" min={0} max={9} />
+            <Label htmlFor="vacation-pay-sundays">{t.sundays}</Label>
+            <Input id="vacation-pay-sundays" type="number" value={sundays} onChange={(e) => setSundays(e.target.value)} className="mt-1" min={0} max={9} />
           </div>
         </CardContent>
       </Card>

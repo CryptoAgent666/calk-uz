@@ -6,7 +6,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { calculateRemittance } from '@/lib/calculators/unique'
-import { formatCurrency, formatNumber, formatMoney } from '@/lib/utils'
+import { formatCurrency, formatNumber, formatMoney, formatDateTime } from '@/lib/utils'
 import { useCurrencyRates } from '@/lib/hooks/useCurrencyRates'
 import { USD_UZS_FALLBACK } from '@/lib/constants/fx'
 
@@ -84,16 +84,16 @@ export default function MoneyTransferCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div>
-            <Label>{t.amount}</Label>
-            <Input type="text" inputMode="numeric" placeholder={t.placeholder} value={amount} onChange={(e) => setAmount(e.target.value)} className="mt-1 text-lg" />
+            <Label htmlFor="money-transfer-amount">{t.amount}</Label>
+            <Input id="money-transfer-amount" type="text" inputMode="numeric" placeholder={t.placeholder} value={amount} onChange={(e) => setAmount(e.target.value)} className="mt-1 text-lg" />
           </div>
           <div>
-            <Label>{t.fee}</Label>
-            <Input type="number" value={feePercent} onChange={(e) => setFeePercent(e.target.value)} className="mt-1 w-24" min={0} max={10} step={0.1} />
+            <Label htmlFor="money-transfer-fee">{t.fee}</Label>
+            <Input id="money-transfer-fee" type="number" value={feePercent} onChange={(e) => setFeePercent(e.target.value)} className="mt-1 w-24" min={0} max={10} step={0.1} />
           </div>
           <div>
-            <Label>{t.rate}</Label>
-            <Input type="number" value={exchangeRate} onChange={(e) => setExchangeRate(e.target.value)} className="mt-1" />
+            <Label htmlFor="money-transfer-rate">{t.rate}</Label>
+            <Input id="money-transfer-rate" type="number" value={exchangeRate} onChange={(e) => setExchangeRate(e.target.value)} className="mt-1" />
             <p className="text-xs text-muted-foreground mt-1">{t.rateNote}</p>
           </div>
 
@@ -141,7 +141,7 @@ export default function MoneyTransferCalculator() {
         <p className="text-xs text-muted-foreground">{t.source}</p>
         {lastUpdated && (
           <p className="text-xs text-muted-foreground">
-            {t.updated}: {new Date(lastUpdated).toLocaleString(locale === 'uz' ? 'uz-UZ' : 'ru-RU')}
+            {t.updated}: {formatDateTime(new Date(lastUpdated))}
           </p>
         )}
       </div>

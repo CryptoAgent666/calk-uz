@@ -101,21 +101,21 @@ export default function SickLeaveCalculator() {
         <CardContent className="pt-6 space-y-4">
           <p className="text-xs text-muted-foreground bg-muted/40 rounded-md px-3 py-2">{t.info2026}</p>
           <div>
-            <Label>{t.totalEarnings}</Label>
-            <Input type="text" inputMode="decimal" placeholder={t.placeholder} value={totalEarnings} onChange={(e) => setTotalEarnings(e.target.value)} className="mt-1 text-lg" />
+            <Label htmlFor="sick-leave-total-earnings">{t.totalEarnings}</Label>
+            <Input id="sick-leave-total-earnings" type="text" inputMode="decimal" placeholder={t.placeholder} value={totalEarnings} onChange={(e) => setTotalEarnings(e.target.value)} className="mt-1 text-lg" />
             <p className="mt-1 text-xs text-muted-foreground">{t.earningsHint}</p>
           </div>
           <div>
-            <Label>{t.startDate}</Label>
-            <Input type="date" value={effectiveStart} onChange={(e) => setStartDate(e.target.value)} className="mt-1" />
+            <Label htmlFor="sick-leave-start-date">{t.startDate}</Label>
+            <Input id="sick-leave-start-date" type="date" value={effectiveStart} onChange={(e) => setStartDate(e.target.value)} className="mt-1" />
           </div>
           <div>
-            <Label>{t.sickDays}</Label>
-            <Input type="number" value={sickDays} onChange={(e) => setSickDays(e.target.value)} className="mt-1" min={1} max={365} />
+            <Label htmlFor="sick-leave-sick-days">{t.sickDays}</Label>
+            <Input id="sick-leave-sick-days" type="number" value={sickDays} onChange={(e) => setSickDays(e.target.value)} className="mt-1" min={1} max={365} />
           </div>
           <div>
-            <Label>{t.insurance}</Label>
-            <Input type="number" value={insuranceMonths} onChange={(e) => setInsuranceMonths(e.target.value)} className="mt-1" min={0} max={600} />
+            <Label htmlFor="sick-leave-insurance">{t.insurance}</Label>
+            <Input id="sick-leave-insurance" type="number" value={insuranceMonths} onChange={(e) => setInsuranceMonths(e.target.value)} className="mt-1" min={0} max={600} />
           </div>
           <div className="flex items-center justify-between gap-4">
             <Label htmlFor="sick-privilege" className="cursor-pointer leading-snug">{t.privilege}</Label>

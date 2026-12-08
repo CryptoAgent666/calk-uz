@@ -45,8 +45,8 @@ export default function IncomeTaxCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div>
-            <Label>{t.income}</Label>
-            <Input type="text" inputMode="decimal" placeholder={t.placeholder} value={income} onChange={(e) => setIncome(e.target.value)} className="mt-1 text-lg" />
+            <Label htmlFor="income-tax-income">{t.income}</Label>
+            <Input id="income-tax-income" type="text" inputMode="decimal" placeholder={t.placeholder} value={income} onChange={(e) => setIncome(e.target.value)} className="mt-1 text-lg" />
           </div>
           <div className="flex items-center justify-between">
             <Label htmlFor="itpark" className="cursor-pointer">{t.itPark}</Label>

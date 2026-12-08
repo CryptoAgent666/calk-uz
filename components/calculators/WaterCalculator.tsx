@@ -78,12 +78,12 @@ export default function WaterCalculator() {
             <div className="flex items-center gap-2"><Switch id="water-central-hot" checked={hasSewerage && centralHotWater} onCheckedChange={setCentralHotWater} disabled={!hasSewerage} /><Label htmlFor="water-central-hot" className="cursor-pointer">{t.centralHot}</Label></div>
           </div>
           <div>
-            <Label>{t.coldWater}</Label>
-            <Input type="number" placeholder={t.placeholder} value={coldWater} onChange={(e) => setColdWater(e.target.value)} className="mt-1 text-lg" min={0} step={0.1} />
+            <Label htmlFor="water-cold-water">{t.coldWater}</Label>
+            <Input id="water-cold-water" type="number" placeholder={t.placeholder} value={coldWater} onChange={(e) => setColdWater(e.target.value)} className="mt-1 text-lg" min={0} step={0.1} />
           </div>
           <div>
-            <Label>{t.hotWater}</Label>
-            <Input type="number" placeholder={t.placeholder} value={hotWater} onChange={(e) => setHotWater(e.target.value)} className="mt-1 text-lg" min={0} step={0.1} />
+            <Label htmlFor="water-hot-water">{t.hotWater}</Label>
+            <Input id="water-hot-water" type="number" placeholder={t.placeholder} value={hotWater} onChange={(e) => setHotWater(e.target.value)} className="mt-1 text-lg" min={0} step={0.1} />
           </div>
           <div>
             <Label htmlFor="water-hot-rate">{t.hotRate}</Label>

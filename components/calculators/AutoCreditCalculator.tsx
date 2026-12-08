@@ -58,29 +58,29 @@ export default function AutoCreditCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-5">
           <div>
-            <Label>{t.carPrice}</Label>
-            <Input type="text" inputMode="decimal" value={carPrice} onChange={(e) => setCarPrice(e.target.value)} className="mt-1 text-lg" />
+            <Label htmlFor="auto-credit-car-price">{t.carPrice}</Label>
+            <Input id="auto-credit-car-price" type="text" inputMode="decimal" value={carPrice} onChange={(e) => setCarPrice(e.target.value)} className="mt-1 text-lg" />
           </div>
           <div>
             <div className="flex justify-between mb-2">
-              <Label>{t.downPayment}</Label>
+              <Label id="auto-credit-down-payment">{t.downPayment}</Label>
               <span className="text-sm font-medium text-primary">{downPaymentPercent}%</span>
             </div>
-            <Slider value={[parseFloat(downPaymentPercent) || 0]} onValueChange={(v) => setDownPaymentPercent(String(Array.isArray(v) ? v[0] : v))} min={0} max={90} step={5} />
+            <Slider aria-labelledby="auto-credit-down-payment" value={[parseFloat(downPaymentPercent) || 0]} onValueChange={(v) => setDownPaymentPercent(String(Array.isArray(v) ? v[0] : v))} min={0} max={90} step={5} />
           </div>
           <div>
             <div className="flex justify-between mb-2">
-              <Label>{t.rate}</Label>
+              <Label id="auto-credit-rate">{t.rate}</Label>
               <span className="text-sm font-medium text-primary">{rate}%</span>
             </div>
-            <Slider value={[parseFloat(rate) || 0]} onValueChange={(v) => setRate(String(Array.isArray(v) ? v[0] : v))} min={1} max={50} step={0.5} />
+            <Slider aria-labelledby="auto-credit-rate" value={[parseFloat(rate) || 0]} onValueChange={(v) => setRate(String(Array.isArray(v) ? v[0] : v))} min={1} max={50} step={0.5} />
           </div>
           <div>
             <div className="flex justify-between mb-2">
-              <Label>{t.term}</Label>
+              <Label id="auto-credit-term">{t.term}</Label>
               <span className="text-sm font-medium text-primary">{term} {locale === 'uz' ? 'oy' : 'мес.'}</span>
             </div>
-            <Slider value={[parseInt(term) || 0]} onValueChange={(v) => setTerm(String(Array.isArray(v) ? v[0] : v))} min={6} max={84} step={6} />
+            <Slider aria-labelledby="auto-credit-term" value={[parseInt(term) || 0]} onValueChange={(v) => setTerm(String(Array.isArray(v) ? v[0] : v))} min={6} max={84} step={6} />
           </div>
         </CardContent>
       </Card>

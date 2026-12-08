@@ -43,12 +43,12 @@ export default function TurnoverTaxCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div>
-            <Label>{t.revenue}</Label>
-            <Input type="text" inputMode="decimal" placeholder={t.placeholder} value={revenue} onChange={(e) => setRevenue(e.target.value)} className="mt-1 text-lg" />
+            <Label htmlFor="turnover-tax-revenue">{t.revenue}</Label>
+            <Input id="turnover-tax-revenue" type="text" inputMode="decimal" placeholder={t.placeholder} value={revenue} onChange={(e) => setRevenue(e.target.value)} className="mt-1 text-lg" />
           </div>
           <div>
-            <Label>{t.rate}</Label>
-            <Input type="number" value={rate} onChange={(e) => setRate(e.target.value)} className="mt-1 w-24" min={0} max={100} step={0.5} />
+            <Label htmlFor="turnover-tax-rate">{t.rate}</Label>
+            <Input id="turnover-tax-rate" type="number" value={rate} onChange={(e) => setRate(e.target.value)} className="mt-1 w-24" min={0} max={100} step={0.5} />
           </div>
         </CardContent>
       </Card>

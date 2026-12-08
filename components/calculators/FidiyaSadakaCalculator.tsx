@@ -28,8 +28,8 @@ export default function FidiyaSadakaCalculator() {
     <div className="space-y-6">
       <Card>
         <CardContent className="pt-6 space-y-4">
-          <div><Label>{t.missedDays}</Label><Input type="number" placeholder={t.placeholder} value={missedDays} onChange={(e) => setMissedDays(e.target.value)} className="mt-1 text-lg" min={1} max={30} /></div>
-          <div><Label>{t.costPerDayInput}</Label><Input type="number" value={costPerDay} onChange={(e) => setCostPerDay(e.target.value)} className="mt-1" min={1000} /></div>
+          <div><Label htmlFor="fidiya-sadaka-missed-days">{t.missedDays}</Label><Input id="fidiya-sadaka-missed-days" type="number" placeholder={t.placeholder} value={missedDays} onChange={(e) => setMissedDays(e.target.value)} className="mt-1 text-lg" min={1} max={30} /></div>
+          <div><Label htmlFor="fidiya-sadaka-cost-per-day-input">{t.costPerDayInput}</Label><Input id="fidiya-sadaka-cost-per-day-input" type="number" value={costPerDay} onChange={(e) => setCostPerDay(e.target.value)} className="mt-1" min={1000} /></div>
         </CardContent>
       </Card>
       {result && (

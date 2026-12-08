@@ -22,7 +22,7 @@ export default function AreaCalculator() {
   }, [value, fromUnit])
 
   const unitLabels: Record<string, string> = locale === 'uz'
-    ? { sqm: 'm\u00B2', sqkm: 'km\u00B2', hectare: 'Gektar', sotka: 'Sotka', sqft: 'fut\u00B2', acre: 'Akr' }
+    ? { sqm: 'm\u00B2', sqkm: 'km\u00B2', hectare: 'Gektar', sotka: 'Sotix', sqft: 'fut\u00B2', acre: 'Akr' }
     : { sqm: 'м\u00B2', sqkm: 'км\u00B2', hectare: 'Гектар', sotka: 'Сотка', sqft: 'фут\u00B2', acre: 'Акр' }
 
   const t = locale === 'uz'
@@ -33,8 +33,8 @@ export default function AreaCalculator() {
     <div className="space-y-6">
       <Card>
         <CardContent className="pt-6 space-y-4">
-          <div><Label>{t.value}</Label><Input type="number" value={value} onChange={(e) => setValue(e.target.value)} className="mt-1 text-lg" min={0} step="any" /></div>
-          <div><Label>{t.from}</Label><select value={fromUnit} onChange={(e) => setFromUnit(e.target.value)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">{UNITS.map(u => <option key={u} value={u}>{unitLabels[u]}</option>)}</select></div>
+          <div><Label htmlFor="area-value">{t.value}</Label><Input id="area-value" type="number" value={value} onChange={(e) => setValue(e.target.value)} className="mt-1 text-lg" min={0} step="any" /></div>
+          <div><Label htmlFor="area-from">{t.from}</Label><select id="area-from" value={fromUnit} onChange={(e) => setFromUnit(e.target.value)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">{UNITS.map(u => <option key={u} value={u}>{unitLabels[u]}</option>)}</select></div>
         </CardContent>
       </Card>
       {result && (

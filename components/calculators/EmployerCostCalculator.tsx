@@ -29,7 +29,7 @@ export default function EmployerCostCalculator() {
     <div className="space-y-6">
       <Card>
         <CardContent className="pt-6 space-y-4">
-          <div><Label>{t.salary}</Label><Input type="text" inputMode="decimal" placeholder={t.placeholder} value={salary} onChange={(e) => setSalary(e.target.value)} className="mt-1 text-lg" /></div>
+          <div><Label htmlFor="employer-cost-salary">{t.salary}</Label><Input id="employer-cost-salary" type="text" inputMode="decimal" placeholder={t.placeholder} value={salary} onChange={(e) => setSalary(e.target.value)} className="mt-1 text-lg" /></div>
           <div className="flex items-center justify-between"><Label htmlFor="budget" className="cursor-pointer">{t.budgetOrg}</Label><Switch id="budget" checked={isBudgetOrg} onCheckedChange={setIsBudgetOrg} /></div>
         </CardContent>
       </Card>

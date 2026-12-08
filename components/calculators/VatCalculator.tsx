@@ -38,12 +38,12 @@ export default function VatCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div>
-            <Label>{t.amount}</Label>
-            <Input type="text" inputMode="decimal" placeholder={t.placeholder} value={amount} onChange={(e) => setAmount(e.target.value)} className="mt-1 text-lg" />
+            <Label htmlFor="vat-amount">{t.amount}</Label>
+            <Input id="vat-amount" type="text" inputMode="decimal" placeholder={t.placeholder} value={amount} onChange={(e) => setAmount(e.target.value)} className="mt-1 text-lg" />
           </div>
           <div>
-            <Label>{t.rate}</Label>
-            <Input type="number" value={customRate} onChange={(e) => setCustomRate(e.target.value)} className="mt-1 w-24" min={0} max={100} step={0.5} />
+            <Label htmlFor="vat-rate">{t.rate}</Label>
+            <Input id="vat-rate" type="number" value={customRate} onChange={(e) => setCustomRate(e.target.value)} className="mt-1 w-24" min={0} max={100} step={0.5} />
           </div>
         </CardContent>
       </Card>

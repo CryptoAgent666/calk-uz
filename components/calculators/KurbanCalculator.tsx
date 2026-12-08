@@ -31,10 +31,10 @@ export default function KurbanCalculator() {
     <div className="space-y-6">
       <Card>
         <CardContent className="pt-6 space-y-4">
-          <div><Label>{t.type}</Label><select value={animalType} onChange={(e) => setAnimalType(e.target.value as typeof animalType)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">{Object.entries(animalOptions).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select></div>
-          <div><Label>{t.price}</Label><Input type="text" inputMode="decimal" value={price} onChange={(e) => setPrice(e.target.value)} className="mt-1 text-lg" /></div>
+          <div><Label htmlFor="kurban-type">{t.type}</Label><select id="kurban-type" value={animalType} onChange={(e) => setAnimalType(e.target.value as typeof animalType)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">{Object.entries(animalOptions).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select></div>
+          <div><Label htmlFor="kurban-price">{t.price}</Label><Input id="kurban-price" type="text" inputMode="decimal" value={price} onChange={(e) => setPrice(e.target.value)} className="mt-1 text-lg" /></div>
           {(animalType === 'cow' || animalType === 'camel') && (
-            <div><Label>{t.shares}</Label><Input type="number" value={shares} onChange={(e) => setShares(e.target.value)} className="mt-1" min={1} max={7} /></div>
+            <div><Label htmlFor="kurban-shares">{t.shares}</Label><Input id="kurban-shares" type="number" value={shares} onChange={(e) => setShares(e.target.value)} className="mt-1" min={1} max={7} /></div>
           )}
         </CardContent>
       </Card>

@@ -40,20 +40,25 @@ export default function GpaCalculator() {
     <div className="space-y-6">
       <Card>
         <CardContent className="pt-6 space-y-4">
+          <div className="flex gap-2 text-sm font-medium text-muted-foreground">
+            <span className="flex-1">{t.grade}</span>
+            <span className="w-20">{t.credits}</span>
+            <span className="px-2 invisible" aria-hidden="true">&times;</span>
+          </div>
           {subjects.map((s, i) => (
             <div key={i} className="flex gap-2 items-end">
               <div className="flex-1">
-                <select value={s.grade} onChange={(e) => updateSubject(i, 'grade', e.target.value)} className="w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
+                <select aria-label={`${t.grade} ${i + 1}`} value={s.grade} onChange={(e) => updateSubject(i, 'grade', e.target.value)} className="w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
                   {Object.keys(GRADES).map(g => <option key={g} value={g}>{g} ({GRADES[g].toFixed(1)})</option>)}
                 </select>
               </div>
               <div className="w-20">
-                <Input type="number" value={s.credits} onChange={(e) => updateSubject(i, 'credits', e.target.value)} min={1} max={10} />
+                <Input aria-label={`${t.credits} ${i + 1}`} type="number" value={s.credits} onChange={(e) => updateSubject(i, 'credits', e.target.value)} min={1} max={10} />
               </div>
-              <button onClick={() => removeSubject(i)} className="text-destructive text-sm px-2 py-2 hover:underline">&times;</button>
+              <button type="button" aria-label={`${t.remove} ${i + 1}`} onClick={() => removeSubject(i)} className="text-destructive text-sm px-2 py-2 hover:underline">&times;</button>
             </div>
           ))}
-          <button onClick={addSubject} className="w-full py-2 text-sm text-primary hover:underline">+ {t.addSubject}</button>
+          <button type="button" onClick={addSubject} className="w-full py-2 text-sm text-primary hover:underline">+ {t.addSubject}</button>
         </CardContent>
       </Card>
 

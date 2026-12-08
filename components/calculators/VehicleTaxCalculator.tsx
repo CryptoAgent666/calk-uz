@@ -90,8 +90,8 @@ export default function VehicleTaxCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div>
-            <Label>{t.kind}</Label>
-            <select
+            <Label htmlFor="vehicle-tax-kind">{t.kind}</Label>
+            <select id="vehicle-tax-kind"
               value={kind}
               onChange={(e) => setKind(e.target.value as VehicleKind)}
               className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm"
@@ -102,8 +102,8 @@ export default function VehicleTaxCalculator() {
             </select>
           </div>
           <div>
-            <Label>{t.operation}</Label>
-            <select
+            <Label htmlFor="vehicle-tax-operation">{t.operation}</Label>
+            <select id="vehicle-tax-operation"
               value={operation}
               onChange={(e) => setOperation(e.target.value as RegistrationOperation)}
               className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm"

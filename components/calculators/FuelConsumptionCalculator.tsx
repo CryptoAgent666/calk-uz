@@ -47,23 +47,23 @@ export default function FuelConsumptionCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div>
-            <Label>{t.distance}</Label>
-            <Input type="number" value={distance} onChange={(e) => setDistance(e.target.value)} className="mt-1 text-lg" min={1} />
+            <Label htmlFor="fuel-consumption-distance">{t.distance}</Label>
+            <Input id="fuel-consumption-distance" type="number" value={distance} onChange={(e) => setDistance(e.target.value)} className="mt-1 text-lg" min={1} />
           </div>
           <div>
-            <Label>{t.consumption}</Label>
-            <Input type="number" value={consumption} onChange={(e) => setConsumption(e.target.value)} className="mt-1" min={1} max={50} step={0.1} />
+            <Label htmlFor="fuel-consumption-consumption">{t.consumption}</Label>
+            <Input id="fuel-consumption-consumption" type="number" value={consumption} onChange={(e) => setConsumption(e.target.value)} className="mt-1" min={1} max={50} step={0.1} />
           </div>
           <div>
-            <Label>{t.fuelType}</Label>
-            <select value={fuelType} onChange={(e) => { setFuelType(e.target.value); setCustomPrice('') }} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
+            <Label htmlFor="fuel-consumption-fuel-type">{t.fuelType}</Label>
+            <select id="fuel-consumption-fuel-type" value={fuelType} onChange={(e) => { setFuelType(e.target.value); setCustomPrice('') }} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
               {Object.entries(fuelLabels).map(([k, v]) => <option key={k} value={k}>{v} — {formatNumber(FUEL_PRICES[k], locale)} UZS/l</option>)}
             </select>
             <p className="mt-1 text-xs text-muted-foreground">{t.defaults} {FUEL_PRICES_DATE.split('-').reverse().join('.')}</p>
           </div>
           <div>
-            <Label>{t.ownPrice}</Label>
-            <Input type="number" value={customPrice} onChange={(e) => setCustomPrice(e.target.value)} className="mt-1" min={0} placeholder={String(FUEL_PRICES[fuelType] ?? '')} />
+            <Label htmlFor="fuel-consumption-own-price">{t.ownPrice}</Label>
+            <Input id="fuel-consumption-own-price" type="number" value={customPrice} onChange={(e) => setCustomPrice(e.target.value)} className="mt-1" min={0} placeholder={String(FUEL_PRICES[fuelType] ?? '')} />
           </div>
         </CardContent>
       </Card>

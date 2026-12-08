@@ -86,16 +86,16 @@ export default function UtilitiesTotalCalculator() {
             <p className="mt-1 text-xs text-muted-foreground">{t.regionNote}</p>
           </div>
           <div className="grid grid-cols-2 gap-4">
-            <div><Label>{t.electricity}</Label><Input type="number" value={electricity} onChange={(e) => setElectricity(e.target.value)} className="mt-1" min={0} /></div>
-            <div><Label>{t.gas}</Label><Input type="number" value={gas} onChange={(e) => setGas(e.target.value)} className="mt-1" min={0} /></div>
+            <div><Label htmlFor="utilities-total-electricity">{t.electricity}</Label><Input id="utilities-total-electricity" type="number" value={electricity} onChange={(e) => setElectricity(e.target.value)} className="mt-1" min={0} /></div>
+            <div><Label htmlFor="utilities-total-gas">{t.gas}</Label><Input id="utilities-total-gas" type="number" value={gas} onChange={(e) => setGas(e.target.value)} className="mt-1" min={0} /></div>
           </div>
           <div className="grid grid-cols-2 gap-4">
-            <div><Label>{t.coldWater}</Label><Input type="number" value={coldWater} onChange={(e) => setColdWater(e.target.value)} className="mt-1" min={0} step={0.1} /></div>
-            <div><Label>{t.hotWater}</Label><Input type="number" value={hotWater} onChange={(e) => setHotWater(e.target.value)} className="mt-1" min={0} step={0.1} /></div>
+            <div><Label htmlFor="utilities-total-cold-water">{t.coldWater}</Label><Input id="utilities-total-cold-water" type="number" value={coldWater} onChange={(e) => setColdWater(e.target.value)} className="mt-1" min={0} step={0.1} /></div>
+            <div><Label htmlFor="utilities-total-hot-water">{t.hotWater}</Label><Input id="utilities-total-hot-water" type="number" value={hotWater} onChange={(e) => setHotWater(e.target.value)} className="mt-1" min={0} step={0.1} /></div>
           </div>
           <div className="grid grid-cols-2 gap-4">
-            <div><Label>{t.heatingArea}</Label><Input type="number" value={heatingArea} onChange={(e) => setHeatingArea(e.target.value)} className="mt-1" min={0} /></div>
-            <div><Label>{t.persons}</Label><Input type="number" value={persons} onChange={(e) => setPersons(e.target.value)} className="mt-1" min={1} max={20} /></div>
+            <div><Label htmlFor="utilities-total-heating-area">{t.heatingArea}</Label><Input id="utilities-total-heating-area" type="number" value={heatingArea} onChange={(e) => setHeatingArea(e.target.value)} className="mt-1" min={0} /></div>
+            <div><Label htmlFor="utilities-total-persons">{t.persons}</Label><Input id="utilities-total-persons" type="number" value={persons} onChange={(e) => setPersons(e.target.value)} className="mt-1" min={1} max={20} /></div>
           </div>
           <div className="flex flex-wrap gap-x-6 gap-y-3">
             <div className="flex items-center gap-2"><Switch id="stove" checked={hasStove} onCheckedChange={setHasStove} /><Label htmlFor="stove" className="cursor-pointer">{t.stove}</Label></div>

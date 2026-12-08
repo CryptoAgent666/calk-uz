@@ -242,6 +242,7 @@ export default function HomePageClient({ richIntro }: HomePageClientProps = {}) 
                 <Input
                   type="text"
                   placeholder={t("hero_search_placeholder")}
+                  aria-label={t("hero_search_placeholder").replace(/\.+$/, "")}
                   value={search}
                   onChange={(e) => setSearch(e.target.value)}
                   onKeyDown={onSearchKeyDown}

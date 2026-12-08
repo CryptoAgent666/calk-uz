@@ -36,10 +36,10 @@ export default function TuitionCalculator() {
     <div className="space-y-6">
       <Card>
         <CardContent className="pt-6 space-y-4">
-          <div><Label>{t.tuition}</Label><Input type="text" inputMode="decimal" placeholder={t.placeholder} value={annualTuition} onChange={(e) => setAnnualTuition(e.target.value)} className="mt-1 text-lg" /></div>
+          <div><Label htmlFor="tuition-tuition">{t.tuition}</Label><Input id="tuition-tuition" type="text" inputMode="decimal" placeholder={t.placeholder} value={annualTuition} onChange={(e) => setAnnualTuition(e.target.value)} className="mt-1 text-lg" /></div>
           <div className="grid grid-cols-2 gap-4">
-            <div><Label>{t.years}</Label><Input type="number" value={years} onChange={(e) => setYears(e.target.value)} className="mt-1" min={1} max={8} /></div>
-            <div><Label>{t.increase}</Label><Input type="number" value={annualIncrease} onChange={(e) => setAnnualIncrease(e.target.value)} className="mt-1" min={0} max={50} step={1} /></div>
+            <div><Label htmlFor="tuition-years">{t.years}</Label><Input id="tuition-years" type="number" value={years} onChange={(e) => setYears(e.target.value)} className="mt-1" min={1} max={8} /></div>
+            <div><Label htmlFor="tuition-increase">{t.increase}</Label><Input id="tuition-increase" type="number" value={annualIncrease} onChange={(e) => setAnnualIncrease(e.target.value)} className="mt-1" min={0} max={50} step={1} /></div>
           </div>
         </CardContent>
       </Card>

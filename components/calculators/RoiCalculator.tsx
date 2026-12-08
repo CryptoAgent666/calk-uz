@@ -30,9 +30,9 @@ export default function RoiCalculator() {
     <div className="space-y-6">
       <Card>
         <CardContent className="pt-6 space-y-4">
-          <div><Label>{t.investment}</Label><Input type="text" inputMode="decimal" placeholder={t.placeholder} value={investment} onChange={(e) => setInvestment(e.target.value)} className="mt-1 text-lg" /></div>
-          <div><Label>{t.monthlyReturns}</Label><Input type="text" inputMode="decimal" placeholder={t.placeholder} value={monthlyReturns} onChange={(e) => setMonthlyReturns(e.target.value)} className="mt-1" /></div>
-          <div><Label>{t.period}</Label><Input type="number" value={period} onChange={(e) => setPeriod(e.target.value)} className="mt-1 w-24" min={1} max={120} /></div>
+          <div><Label htmlFor="roi-investment">{t.investment}</Label><Input id="roi-investment" type="text" inputMode="decimal" placeholder={t.placeholder} value={investment} onChange={(e) => setInvestment(e.target.value)} className="mt-1 text-lg" /></div>
+          <div><Label htmlFor="roi-monthly-returns">{t.monthlyReturns}</Label><Input id="roi-monthly-returns" type="text" inputMode="decimal" placeholder={t.placeholder} value={monthlyReturns} onChange={(e) => setMonthlyReturns(e.target.value)} className="mt-1" /></div>
+          <div><Label htmlFor="roi-period">{t.period}</Label><Input id="roi-period" type="number" value={period} onChange={(e) => setPeriod(e.target.value)} className="mt-1 w-24" min={1} max={120} /></div>
         </CardContent>
       </Card>
       {result && (

@@ -76,8 +76,8 @@ export default function CreditCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-5">
           <div>
-            <Label>{t.amount}</Label>
-            <Input
+            <Label htmlFor="credit-amount">{t.amount}</Label>
+            <Input id="credit-amount"
               type="text"
               inputMode="decimal"
               value={amount}
@@ -88,10 +88,10 @@ export default function CreditCalculator() {
 
           <div>
             <div className="flex justify-between mb-2">
-              <Label>{t.rate}</Label>
+              <Label id="credit-rate">{t.rate}</Label>
               <span className="text-sm font-medium text-primary">{rate}%</span>
             </div>
-            <Slider
+            <Slider aria-labelledby="credit-rate"
               value={[parseFloat(rate) || 0]}
               onValueChange={(v) => setRate(String(Array.isArray(v) ? v[0] : v))}
               min={1}
@@ -102,10 +102,10 @@ export default function CreditCalculator() {
 
           <div>
             <div className="flex justify-between mb-2">
-              <Label>{t.term}</Label>
+              <Label id="credit-term">{t.term}</Label>
               <span className="text-sm font-medium text-primary">{term} {locale === 'uz' ? 'oy' : 'мес.'}</span>
             </div>
-            <Slider
+            <Slider aria-labelledby="credit-term"
               value={[parseInt(term) || 0]}
               onValueChange={(v) => setTerm(String(Array.isArray(v) ? v[0] : v))}
               min={1}

@@ -1,4 +1,4 @@
-import { getSeoMeta } from "@/lib/data/calculator-seo"
+import { getSeoMeta, getSeoTitle } from "@/lib/data/calculator-seo"
 import { PartnerOffers } from "@/components/calculator/PartnerOffers"
 import { NextStepTracker } from "@/components/calculator/NextStepTracker"
 import type { Metadata } from "next"
@@ -62,7 +62,7 @@ export async function generateMetadata({
   // Для выдачи — сниппет с ценой и годом из констант (lib/data/calculator-seo.ts),
   // иначе название и описание из интерфейса.
   const seo = getSeoMeta(calc.slug, locale)
-  const title = seo?.title ?? (locale === "uz" ? calc.titleUz : calc.titleRu)
+  const title = seo?.title ?? getSeoTitle(calc.slug, locale) ?? (locale === "uz" ? calc.titleUz : calc.titleRu)
   const description = seo?.description ?? (locale === "uz" ? calc.descriptionUz : calc.descriptionRu)
   const lastUpdated = article?.lastUpdated || "2026-01-01"
 

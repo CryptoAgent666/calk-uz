@@ -7,7 +7,7 @@ import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { calculateVisaCost, visaFeeCurrency } from '@/lib/calculators/unique'
 import { FX_FALLBACK_UZS } from '@/lib/constants/fx'
-import { formatCurrency, formatMoney } from '@/lib/utils'
+import { formatCurrency, formatMoney, formatDateTime } from '@/lib/utils'
 import { useCurrencyRates } from '@/lib/hooks/useCurrencyRates'
 
 export default function VisaCostCalculator() {
@@ -76,16 +76,16 @@ export default function VisaCostCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div>
-            <Label>{t.country}</Label>
-            <select value={country} onChange={(e) => setCountry(e.target.value)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
+            <Label htmlFor="visa-cost-country">{t.country}</Label>
+            <select id="visa-cost-country" value={country} onChange={(e) => setCountry(e.target.value)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
               {Object.entries(countryLabels).map(([k, v]) => (
                 <option key={k} value={k}>{v}</option>
               ))}
             </select>
           </div>
           <div>
-            <Label>{t.insuranceDays}</Label>
-            <Input type="number" value={insuranceDays} onChange={(e) => setInsuranceDays(e.target.value)} className="mt-1 w-24" min={1} max={365} />
+            <Label htmlFor="visa-cost-insurance-days">{t.insuranceDays}</Label>
+            <Input id="visa-cost-insurance-days" type="number" value={insuranceDays} onChange={(e) => setInsuranceDays(e.target.value)} className="mt-1 w-24" min={1} max={365} />
           </div>
 
           {/* Current exchange rate display */}
@@ -131,7 +131,7 @@ export default function VisaCostCalculator() {
         <p className="text-xs text-muted-foreground">{t.source}</p>
         {lastUpdated && (
           <p className="text-xs text-muted-foreground">
-            {t.updated}: {new Date(lastUpdated).toLocaleString(locale === 'uz' ? 'uz-UZ' : 'ru-RU')}
+            {t.updated}: {formatDateTime(new Date(lastUpdated))}
           </p>
         )}
       </div>

@@ -55,12 +55,12 @@ export default function VatThresholdCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div>
-            <Label>{t.monthlyRevenue}</Label>
-            <Input type="text" inputMode="decimal" placeholder={t.placeholder} value={monthlyRevenue} onChange={(e) => setMonthlyRevenue(e.target.value)} className="mt-1 text-lg" />
+            <Label htmlFor="vat-threshold-monthly-revenue">{t.monthlyRevenue}</Label>
+            <Input id="vat-threshold-monthly-revenue" type="text" inputMode="decimal" placeholder={t.placeholder} value={monthlyRevenue} onChange={(e) => setMonthlyRevenue(e.target.value)} className="mt-1 text-lg" />
           </div>
           <div>
-            <Label>{t.months}</Label>
-            <Input type="number" value={months} onChange={(e) => setMonths(e.target.value)} className="mt-1 w-24" min={1} max={24} />
+            <Label htmlFor="vat-threshold-months">{t.months}</Label>
+            <Input id="vat-threshold-months" type="number" value={months} onChange={(e) => setMonths(e.target.value)} className="mt-1 w-24" min={1} max={24} />
           </div>
         </CardContent>
       </Card>

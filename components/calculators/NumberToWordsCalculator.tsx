@@ -25,8 +25,8 @@ export default function NumberToWordsCalculator() {
     <div className="space-y-6">
       <Card>
         <CardContent className="pt-6">
-          <Label>{t.number}</Label>
-          <Input type="text" inputMode="numeric" placeholder={t.placeholder} value={number} onChange={(e) => setNumber(e.target.value)} className="mt-1 text-lg" />
+          <Label htmlFor="number-to-words-number">{t.number}</Label>
+          <Input id="number-to-words-number" type="text" inputMode="numeric" placeholder={t.placeholder} value={number} onChange={(e) => setNumber(e.target.value)} className="mt-1 text-lg" />
         </CardContent>
       </Card>
       {result && (

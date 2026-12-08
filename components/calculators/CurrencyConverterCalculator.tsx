@@ -5,7 +5,7 @@ import { useLocale } from 'next-intl'
 import { Card, CardContent } from '@/components/ui/card'
 import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
-import { formatNumber, parseNumericInput, formatMoney } from '@/lib/utils'
+import { formatNumber, parseNumericInput, formatMoney, formatDateTime } from '@/lib/utils'
 import { useCurrencyRates } from '@/lib/hooks/useCurrencyRates'
 import { FX_FALLBACK_UZS } from '@/lib/constants/fx'
 
@@ -80,8 +80,8 @@ export default function CurrencyConverterCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div>
-            <Label>{t.amount}</Label>
-            <Input
+            <Label htmlFor="currency-converter-amount">{t.amount}</Label>
+            <Input id="currency-converter-amount"
               type="text"
               inputMode="decimal"
               placeholder={t.placeholder}
@@ -91,8 +91,8 @@ export default function CurrencyConverterCalculator() {
             />
           </div>
           <div>
-            <Label>{t.currency}</Label>
-            <select
+            <Label htmlFor="currency-converter-currency">{t.currency}</Label>
+            <select id="currency-converter-currency"
               value={currency}
               onChange={(e) => setCurrency(e.target.value)}
               className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm"
@@ -145,7 +145,7 @@ export default function CurrencyConverterCalculator() {
         <p className="text-xs text-muted-foreground">{t.source}</p>
         {lastUpdated && (
           <p className="text-xs text-muted-foreground">
-            {t.updated}: {new Date(lastUpdated).toLocaleString(locale === 'uz' ? 'uz-UZ' : 'ru-RU')}
+            {t.updated}: {formatDateTime(new Date(lastUpdated))}
           </p>
         )}
       </div>

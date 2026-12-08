@@ -49,16 +49,16 @@ export default function CorporateTaxCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div>
-            <Label>{t.revenue}</Label>
-            <Input type="text" inputMode="decimal" placeholder={t.placeholder} value={revenue} onChange={(e) => setRevenue(e.target.value)} className="mt-1 text-lg" />
+            <Label htmlFor="corporate-tax-revenue">{t.revenue}</Label>
+            <Input id="corporate-tax-revenue" type="text" inputMode="decimal" placeholder={t.placeholder} value={revenue} onChange={(e) => setRevenue(e.target.value)} className="mt-1 text-lg" />
           </div>
           <div>
-            <Label>{t.expenses}</Label>
-            <Input type="text" inputMode="decimal" placeholder={t.placeholder} value={expenses} onChange={(e) => setExpenses(e.target.value)} className="mt-1 text-lg" />
+            <Label htmlFor="corporate-tax-expenses">{t.expenses}</Label>
+            <Input id="corporate-tax-expenses" type="text" inputMode="decimal" placeholder={t.placeholder} value={expenses} onChange={(e) => setExpenses(e.target.value)} className="mt-1 text-lg" />
           </div>
           <div>
-            <Label>{t.taxRate}</Label>
-            <Input type="number" value={taxRate} onChange={(e) => setTaxRate(e.target.value)} className="mt-1 w-24" min={0} max={100} step={0.5} />
+            <Label htmlFor="corporate-tax-tax-rate">{t.taxRate}</Label>
+            <Input id="corporate-tax-tax-rate" type="number" value={taxRate} onChange={(e) => setTaxRate(e.target.value)} className="mt-1 w-24" min={0} max={100} step={0.5} />
           </div>
         </CardContent>
       </Card>

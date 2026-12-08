@@ -63,27 +63,27 @@ export default function EarlyRepaymentCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div>
-            <Label>{t.amount}</Label>
-            <Input type="text" inputMode="decimal" placeholder={t.placeholder} value={amount} onChange={(e) => setAmount(e.target.value)} className="mt-1 text-lg" />
+            <Label htmlFor="early-repayment-amount">{t.amount}</Label>
+            <Input id="early-repayment-amount" type="text" inputMode="decimal" placeholder={t.placeholder} value={amount} onChange={(e) => setAmount(e.target.value)} className="mt-1 text-lg" />
           </div>
           <div className="grid grid-cols-2 gap-4">
             <div>
-              <Label>{t.rate}</Label>
-              <Input type="number" value={rate} onChange={(e) => setRate(e.target.value)} className="mt-1" min={1} max={50} step={0.5} />
+              <Label htmlFor="early-repayment-rate">{t.rate}</Label>
+              <Input id="early-repayment-rate" type="number" value={rate} onChange={(e) => setRate(e.target.value)} className="mt-1" min={1} max={50} step={0.5} />
             </div>
             <div>
-              <Label>{t.term}</Label>
-              <Input type="number" value={term} onChange={(e) => setTerm(e.target.value)} className="mt-1" min={1} max={360} />
+              <Label htmlFor="early-repayment-term">{t.term}</Label>
+              <Input id="early-repayment-term" type="number" value={term} onChange={(e) => setTerm(e.target.value)} className="mt-1" min={1} max={360} />
             </div>
           </div>
           <div className="grid grid-cols-2 gap-4">
             <div>
-              <Label>{t.earlyMonth}</Label>
-              <Input type="number" value={earlyMonth} onChange={(e) => setEarlyMonth(e.target.value)} className="mt-1" min={1} max={parseInt(term) || 360} />
+              <Label htmlFor="early-repayment-early-month">{t.earlyMonth}</Label>
+              <Input id="early-repayment-early-month" type="number" value={earlyMonth} onChange={(e) => setEarlyMonth(e.target.value)} className="mt-1" min={1} max={parseInt(term) || 360} />
             </div>
             <div>
-              <Label>{t.earlyAmount}</Label>
-              <Input type="text" inputMode="decimal" placeholder={t.placeholder} value={earlyAmount} onChange={(e) => setEarlyAmount(e.target.value)} className="mt-1" />
+              <Label htmlFor="early-repayment-early-amount">{t.earlyAmount}</Label>
+              <Input id="early-repayment-early-amount" type="text" inputMode="decimal" placeholder={t.placeholder} value={earlyAmount} onChange={(e) => setEarlyAmount(e.target.value)} className="mt-1" />
             </div>
           </div>
           <Tabs value={reduceType} onValueChange={(v) => setReduceType(v as typeof reduceType)}>

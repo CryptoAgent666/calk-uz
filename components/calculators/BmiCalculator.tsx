@@ -39,8 +39,8 @@ export default function BmiCalculator() {
     <div className="space-y-6">
       <Card>
         <CardContent className="pt-6 space-y-4">
-          <div><Label>{t.weight}</Label><Input type="number" value={weight} onChange={(e) => setWeight(e.target.value)} className="mt-1 text-lg" min={1} max={500} step={0.1} /></div>
-          <div><Label>{t.height}</Label><Input type="number" value={height} onChange={(e) => setHeight(e.target.value)} className="mt-1 text-lg" min={50} max={250} /></div>
+          <div><Label htmlFor="bmi-weight">{t.weight}</Label><Input id="bmi-weight" type="number" value={weight} onChange={(e) => setWeight(e.target.value)} className="mt-1 text-lg" min={1} max={500} step={0.1} /></div>
+          <div><Label htmlFor="bmi-height">{t.height}</Label><Input id="bmi-height" type="number" value={height} onChange={(e) => setHeight(e.target.value)} className="mt-1 text-lg" min={50} max={250} /></div>
         </CardContent>
       </Card>
       {result && (

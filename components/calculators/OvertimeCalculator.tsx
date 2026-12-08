@@ -49,12 +49,12 @@ export default function OvertimeCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div>
-            <Label>{t.salary}</Label>
-            <Input type="text" inputMode="decimal" placeholder={t.placeholder} value={salary} onChange={(e) => setSalary(e.target.value)} className="mt-1 text-lg" />
+            <Label htmlFor="overtime-salary">{t.salary}</Label>
+            <Input id="overtime-salary" type="text" inputMode="decimal" placeholder={t.placeholder} value={salary} onChange={(e) => setSalary(e.target.value)} className="mt-1 text-lg" />
           </div>
           <div>
-            <Label>{t.hours}</Label>
-            <Input type="number" value={hours} onChange={(e) => setHours(e.target.value)} className="mt-1" min={1} step={0.5} />
+            <Label htmlFor="overtime-hours">{t.hours}</Label>
+            <Input id="overtime-hours" type="number" value={hours} onChange={(e) => setHours(e.target.value)} className="mt-1" min={1} step={0.5} />
           </div>
           <div className="flex items-center justify-between">
             <Label htmlFor="holiday" className="cursor-pointer">{t.isHoliday}</Label>

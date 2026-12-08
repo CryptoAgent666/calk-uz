@@ -43,13 +43,13 @@ export default function ZakatCalculator() {
     <div className="space-y-6">
       <Card>
         <CardContent className="pt-6 space-y-4">
-          <div><Label>{t.cash}</Label><Input type="text" inputMode="decimal" placeholder={t.placeholder} value={cash} onChange={(e) => setCash(e.target.value)} className="mt-1 text-lg" /></div>
-          <div><Label>{t.bank}</Label><Input type="text" inputMode="decimal" placeholder={t.placeholder} value={bankDeposits} onChange={(e) => setBankDeposits(e.target.value)} className="mt-1" /></div>
-          <div><Label>{t.gold}</Label><Input type="number" value={goldGrams} onChange={(e) => setGoldGrams(e.target.value)} className="mt-1" min={0} step={0.1} /></div>
-          <div><Label>{t.goldPrice}</Label><Input type="text" inputMode="decimal" value={goldPrice} onChange={(e) => setGoldPrice(e.target.value)} className="mt-1" /></div>
-          <div><Label>{t.investments}</Label><Input type="text" inputMode="decimal" value={investments} onChange={(e) => setInvestments(e.target.value)} className="mt-1" /></div>
-          <div><Label>{t.inventory}</Label><Input type="text" inputMode="decimal" value={businessInventory} onChange={(e) => setBusinessInventory(e.target.value)} className="mt-1" /></div>
-          <div><Label>{t.debts}</Label><Input type="text" inputMode="decimal" value={debtsOwed} onChange={(e) => setDebtsOwed(e.target.value)} className="mt-1" /></div>
+          <div><Label htmlFor="zakat-cash">{t.cash}</Label><Input id="zakat-cash" type="text" inputMode="decimal" placeholder={t.placeholder} value={cash} onChange={(e) => setCash(e.target.value)} className="mt-1 text-lg" /></div>
+          <div><Label htmlFor="zakat-bank">{t.bank}</Label><Input id="zakat-bank" type="text" inputMode="decimal" placeholder={t.placeholder} value={bankDeposits} onChange={(e) => setBankDeposits(e.target.value)} className="mt-1" /></div>
+          <div><Label htmlFor="zakat-gold">{t.gold}</Label><Input id="zakat-gold" type="number" value={goldGrams} onChange={(e) => setGoldGrams(e.target.value)} className="mt-1" min={0} step={0.1} /></div>
+          <div><Label htmlFor="zakat-gold-price">{t.goldPrice}</Label><Input id="zakat-gold-price" type="text" inputMode="decimal" value={goldPrice} onChange={(e) => setGoldPrice(e.target.value)} className="mt-1" /></div>
+          <div><Label htmlFor="zakat-investments">{t.investments}</Label><Input id="zakat-investments" type="text" inputMode="decimal" value={investments} onChange={(e) => setInvestments(e.target.value)} className="mt-1" /></div>
+          <div><Label htmlFor="zakat-inventory">{t.inventory}</Label><Input id="zakat-inventory" type="text" inputMode="decimal" value={businessInventory} onChange={(e) => setBusinessInventory(e.target.value)} className="mt-1" /></div>
+          <div><Label htmlFor="zakat-debts">{t.debts}</Label><Input id="zakat-debts" type="text" inputMode="decimal" value={debtsOwed} onChange={(e) => setDebtsOwed(e.target.value)} className="mt-1" /></div>
         </CardContent>
       </Card>
       {result && (

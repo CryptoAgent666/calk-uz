@@ -66,29 +66,29 @@ export default function MortgageCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-5">
           <div>
-            <Label>{t.propertyPrice}</Label>
-            <Input type="text" inputMode="decimal" value={propertyPrice} onChange={(e) => setPropertyPrice(e.target.value)} className="mt-1 text-lg" />
+            <Label htmlFor="mortgage-property-price">{t.propertyPrice}</Label>
+            <Input id="mortgage-property-price" type="text" inputMode="decimal" value={propertyPrice} onChange={(e) => setPropertyPrice(e.target.value)} className="mt-1 text-lg" />
           </div>
           <div>
             <div className="flex justify-between mb-2">
-              <Label>{t.downPayment}</Label>
+              <Label id="mortgage-down-payment">{t.downPayment}</Label>
               <span className="text-sm font-medium text-primary">{downPaymentPercent}%</span>
             </div>
-            <Slider value={[parseFloat(downPaymentPercent) || 0]} onValueChange={(v) => setDownPaymentPercent(String(Array.isArray(v) ? v[0] : v))} min={0} max={90} step={5} />
+            <Slider aria-labelledby="mortgage-down-payment" value={[parseFloat(downPaymentPercent) || 0]} onValueChange={(v) => setDownPaymentPercent(String(Array.isArray(v) ? v[0] : v))} min={0} max={90} step={5} />
           </div>
           <div>
             <div className="flex justify-between mb-2">
-              <Label>{t.rate}</Label>
+              <Label id="mortgage-rate">{t.rate}</Label>
               <span className="text-sm font-medium text-primary">{rate}%</span>
             </div>
-            <Slider value={[parseFloat(rate) || 0]} onValueChange={(v) => setRate(String(Array.isArray(v) ? v[0] : v))} min={1} max={40} step={0.5} />
+            <Slider aria-labelledby="mortgage-rate" value={[parseFloat(rate) || 0]} onValueChange={(v) => setRate(String(Array.isArray(v) ? v[0] : v))} min={1} max={40} step={0.5} />
           </div>
           <div>
             <div className="flex justify-between mb-2">
-              <Label>{t.term}</Label>
+              <Label id="mortgage-term">{t.term}</Label>
               <span className="text-sm font-medium text-primary">{term} {locale === 'uz' ? 'oy' : 'мес.'}</span>
             </div>
-            <Slider value={[parseInt(term) || 0]} onValueChange={(v) => setTerm(String(Array.isArray(v) ? v[0] : v))} min={12} max={360} step={12} />
+            <Slider aria-labelledby="mortgage-term" value={[parseInt(term) || 0]} onValueChange={(v) => setTerm(String(Array.isArray(v) ? v[0] : v))} min={12} max={360} step={12} />
           </div>
           <Tabs value={type} onValueChange={(v) => setType(v as typeof type)}>
             <TabsList className="grid w-full grid-cols-2">

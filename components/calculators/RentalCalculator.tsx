@@ -94,8 +94,8 @@ export default function RentalCalculator() {
       }
 
   const money = (value: number) => formatCurrency(value, 'UZS', locale)
-  const field = (label: string, value: string, set: (next: string) => void) => (
-    <div><Label>{label}</Label><Input type="text" inputMode="decimal" value={value} onChange={(e) => set(e.target.value)} className="mt-1" /></div>
+  const field = (key: string, label: string, value: string, set: (next: string) => void) => (
+    <div><Label htmlFor={`rental-${key}`}>{label}</Label><Input id={`rental-${key}`} type="text" inputMode="decimal" value={value} onChange={(e) => set(e.target.value)} className="mt-1" /></div>
   )
 
   const t = locale === 'uz'
@@ -106,11 +106,11 @@ export default function RentalCalculator() {
     <div className="space-y-6">
       <Card>
         <CardContent className="pt-6 space-y-4">
-          <div><Label>{t.rent}</Label><Input type="text" inputMode="decimal" placeholder={t.placeholder} value={monthlyRent} onChange={(e) => setMonthlyRent(e.target.value)} className="mt-1 text-lg" /></div>
-          <div><Label>{t.utilities}</Label><Input type="text" inputMode="decimal" value={utilities} onChange={(e) => setUtilities(e.target.value)} className="mt-1" /></div>
+          <div><Label htmlFor="rental-rent">{t.rent}</Label><Input id="rental-rent" type="text" inputMode="decimal" placeholder={t.placeholder} value={monthlyRent} onChange={(e) => setMonthlyRent(e.target.value)} className="mt-1 text-lg" /></div>
+          <div><Label htmlFor="rental-utilities">{t.utilities}</Label><Input id="rental-utilities" type="text" inputMode="decimal" value={utilities} onChange={(e) => setUtilities(e.target.value)} className="mt-1" /></div>
           <div className="grid grid-cols-2 gap-4">
-            <div><Label>{t.deposit}</Label><Input type="number" value={deposit} onChange={(e) => setDeposit(e.target.value)} className="mt-1" min={0} max={6} /></div>
-            <div><Label>{t.months}</Label><Input type="number" value={months} onChange={(e) => setMonths(e.target.value)} className="mt-1" min={1} max={60} /></div>
+            <div><Label htmlFor="rental-deposit">{t.deposit}</Label><Input id="rental-deposit" type="number" value={deposit} onChange={(e) => setDeposit(e.target.value)} className="mt-1" min={0} max={6} /></div>
+            <div><Label htmlFor="rental-months">{t.months}</Label><Input id="rental-months" type="number" value={months} onChange={(e) => setMonths(e.target.value)} className="mt-1" min={1} max={60} /></div>
           </div>
         </CardContent>
       </Card>
@@ -127,16 +127,16 @@ export default function RentalCalculator() {
       <Card>
         <CardHeader><CardTitle className="text-lg">{c.title}</CardTitle></CardHeader>
         <CardContent className="space-y-4">
-          {field(c.price, price, setPrice)}
+          {field('price', c.price, price, setPrice)}
           <div className="grid grid-cols-2 gap-4">
-            {field(c.downPayment, downPayment, setDownPayment)}
-            {field(c.mortgageRate, mortgageRate, setMortgageRate)}
-            {field(c.term, term, setTerm)}
-            {field(c.horizon, horizon, setHorizon)}
-            {field(c.rentGrowth, rentGrowth, setRentGrowth)}
-            {field(c.priceGrowth, priceGrowth, setPriceGrowth)}
-            {field(c.depositRate, depositRate, setDepositRate)}
-            {field(c.ownershipCost, ownershipCost, setOwnershipCost)}
+            {field('downPayment', c.downPayment, downPayment, setDownPayment)}
+            {field('mortgageRate', c.mortgageRate, mortgageRate, setMortgageRate)}
+            {field('term', c.term, term, setTerm)}
+            {field('horizon', c.horizon, horizon, setHorizon)}
+            {field('rentGrowth', c.rentGrowth, rentGrowth, setRentGrowth)}
+            {field('priceGrowth', c.priceGrowth, priceGrowth, setPriceGrowth)}
+            {field('depositRate', c.depositRate, depositRate, setDepositRate)}
+            {field('ownershipCost', c.ownershipCost, ownershipCost, setOwnershipCost)}
           </div>
         </CardContent>
       </Card>

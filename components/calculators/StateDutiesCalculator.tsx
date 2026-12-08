@@ -23,8 +23,8 @@ export default function StateDutiesCalculator() {
     <div className="space-y-6">
       <Card>
         <CardContent className="pt-6">
-          <Label>{t.type}</Label>
-          <select value={selectedType} onChange={(e) => setSelectedType(e.target.value)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
+          <Label htmlFor="state-duties-type">{t.type}</Label>
+          <select id="state-duties-type" value={selectedType} onChange={(e) => setSelectedType(e.target.value)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
             {STATE_DUTIES.map(d => <option key={d.type} value={d.type}>{locale === 'uz' ? d.descriptionUz : d.descriptionRu}</option>)}
           </select>
         </CardContent>

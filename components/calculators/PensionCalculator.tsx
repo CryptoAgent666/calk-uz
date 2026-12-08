@@ -62,20 +62,20 @@ export default function PensionCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div>
-            <Label>{t.age}</Label>
-            <Input type="number" value={age} onChange={(e) => setAge(e.target.value)} className="mt-1" min={16} max={80} />
+            <Label htmlFor="pension-age">{t.age}</Label>
+            <Input id="pension-age" type="number" value={age} onChange={(e) => setAge(e.target.value)} className="mt-1" min={16} max={80} />
           </div>
           <div className="flex items-center justify-between">
             <Label htmlFor="gender" className="cursor-pointer">{t.isMale}</Label>
             <Switch id="gender" checked={isMale} onCheckedChange={setIsMale} />
           </div>
           <div>
-            <Label>{t.salary}</Label>
-            <Input type="text" inputMode="decimal" placeholder={t.placeholder} value={salary} onChange={(e) => setSalary(e.target.value)} className="mt-1 text-lg" />
+            <Label htmlFor="pension-salary">{t.salary}</Label>
+            <Input id="pension-salary" type="text" inputMode="decimal" placeholder={t.placeholder} value={salary} onChange={(e) => setSalary(e.target.value)} className="mt-1 text-lg" />
           </div>
           <div>
-            <Label>{t.experience}</Label>
-            <Input type="number" value={experience} onChange={(e) => setExperience(e.target.value)} className="mt-1" min={0} max={50} />
+            <Label htmlFor="pension-experience">{t.experience}</Label>
+            <Input id="pension-experience" type="number" value={experience} onChange={(e) => setExperience(e.target.value)} className="mt-1" min={0} max={50} />
           </div>
         </CardContent>
       </Card>

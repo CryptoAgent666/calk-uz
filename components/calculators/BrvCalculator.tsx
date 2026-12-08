@@ -29,13 +29,13 @@ export default function BrvCalculator() {
         <CardContent className="pt-6 space-y-5">
           <div>
             <div className="flex justify-between mb-2">
-              <Label>{t.multiplier}</Label>
+              <Label id="brv-multiplier">{t.multiplier}</Label>
               <span className="text-sm font-medium text-primary">{multiplier}x</span>
             </div>
-            <Slider value={[parseFloat(multiplier) || 0]} onValueChange={(v) => setMultiplier(String(Array.isArray(v) ? v[0] : v))} min={0.1} max={100} step={0.1} />
+            <Slider aria-labelledby="brv-multiplier" value={[parseFloat(multiplier) || 0]} onValueChange={(v) => setMultiplier(String(Array.isArray(v) ? v[0] : v))} min={0.1} max={100} step={0.1} />
           </div>
           <div>
-            <Input type="number" value={multiplier} onChange={(e) => setMultiplier(e.target.value)} className="text-lg" min={0.1} step={0.1} />
+            <Input aria-labelledby="brv-multiplier" type="number" value={multiplier} onChange={(e) => setMultiplier(e.target.value)} className="text-lg" min={0.1} step={0.1} />
           </div>
         </CardContent>
       </Card>

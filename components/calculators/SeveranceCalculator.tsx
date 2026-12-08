@@ -49,16 +49,16 @@ export default function SeveranceCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div>
-            <Label>{t.avgSalary}</Label>
-            <Input type="text" inputMode="decimal" placeholder={t.placeholder} value={avgSalary} onChange={(e) => setAvgSalary(e.target.value)} className="mt-1 text-lg" />
+            <Label htmlFor="severance-avg-salary">{t.avgSalary}</Label>
+            <Input id="severance-avg-salary" type="text" inputMode="decimal" placeholder={t.placeholder} value={avgSalary} onChange={(e) => setAvgSalary(e.target.value)} className="mt-1 text-lg" />
           </div>
           <div>
-            <Label>{t.months}</Label>
-            <Input type="number" value={months} onChange={(e) => setMonths(e.target.value)} className="mt-1" min={1} max={12} />
+            <Label htmlFor="severance-months">{t.months}</Label>
+            <Input id="severance-months" type="number" value={months} onChange={(e) => setMonths(e.target.value)} className="mt-1" min={1} max={12} />
           </div>
           <div>
-            <Label>{t.unusedDays}</Label>
-            <Input type="number" value={unusedDays} onChange={(e) => setUnusedDays(e.target.value)} className="mt-1" min={0} max={56} />
+            <Label htmlFor="severance-unused-days">{t.unusedDays}</Label>
+            <Input id="severance-unused-days" type="number" value={unusedDays} onChange={(e) => setUnusedDays(e.target.value)} className="mt-1" min={0} max={56} />
           </div>
         </CardContent>
       </Card>

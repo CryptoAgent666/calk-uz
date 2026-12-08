@@ -46,8 +46,8 @@ export default function ApartmentCostCalculator() {
     <div className="space-y-6">
       <Card>
         <CardContent className="pt-6 space-y-4">
-          <div><Label>{t.area}</Label><Input type="number" placeholder={t.areaPlaceholder} value={area} onChange={(e) => setArea(e.target.value)} className="mt-1 text-lg" min={1} /></div>
-          <div><Label>{t.pricePerM2}</Label><Input type="text" inputMode="decimal" placeholder={t.placeholder} value={pricePerM2} onChange={(e) => setPricePerM2(e.target.value)} className="mt-1 text-lg" /></div>
+          <div><Label htmlFor="apartment-cost-area">{t.area}</Label><Input id="apartment-cost-area" type="number" placeholder={t.areaPlaceholder} value={area} onChange={(e) => setArea(e.target.value)} className="mt-1 text-lg" min={1} /></div>
+          <div><Label htmlFor="apartment-cost-price-per-m2">{t.pricePerM2}</Label><Input id="apartment-cost-price-per-m2" type="text" inputMode="decimal" placeholder={t.placeholder} value={pricePerM2} onChange={(e) => setPricePerM2(e.target.value)} className="mt-1 text-lg" /></div>
         </CardContent>
       </Card>
 

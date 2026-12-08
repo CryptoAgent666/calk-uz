@@ -47,12 +47,12 @@ export default function AlimonyCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div>
-            <Label>{t.income}</Label>
-            <Input type="text" inputMode="decimal" placeholder={t.placeholder} value={income} onChange={(e) => setIncome(e.target.value)} className="mt-1 text-lg" />
+            <Label htmlFor="alimony-income">{t.income}</Label>
+            <Input id="alimony-income" type="text" inputMode="decimal" placeholder={t.placeholder} value={income} onChange={(e) => setIncome(e.target.value)} className="mt-1 text-lg" />
           </div>
           <div>
-            <Label>{t.children}</Label>
-            <Input type="number" value={children} onChange={(e) => setChildren(e.target.value)} className="mt-1 w-24" min={1} max={10} />
+            <Label htmlFor="alimony-children">{t.children}</Label>
+            <Input id="alimony-children" type="number" value={children} onChange={(e) => setChildren(e.target.value)} className="mt-1 w-24" min={1} max={10} />
           </div>
         </CardContent>
       </Card>

@@ -9,7 +9,7 @@ import { Switch } from '@/components/ui/switch'
 import { calculateCustomsClearance, type AgeBand } from '@/lib/calculators/customs'
 import { USD_UZS_FALLBACK } from '@/lib/constants/fx'
 import { useCurrencyRates } from '@/lib/hooks/useCurrencyRates'
-import { formatCurrency } from '@/lib/utils'
+import { formatCurrency, formatNumber } from '@/lib/utils'
 
 export default function CustomsCalculator() {
   const locale = useLocale()
@@ -70,22 +70,22 @@ export default function CustomsCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div>
-            <Label>{tl.price}</Label>
-            <Input type="number" value={price} onChange={(e) => setPrice(e.target.value)} className="mt-1 text-lg" min={100} />
+            <Label htmlFor="customs-price">{tl.price}</Label>
+            <Input id="customs-price" type="number" value={price} onChange={(e) => setPrice(e.target.value)} className="mt-1 text-lg" min={100} />
           </div>
           <div>
-            <Label>{tl.engineVolume}</Label>
-            <Input type="number" value={engineVolume} onChange={(e) => setEngineVolume(e.target.value)} className="mt-1" min={0} max={10000} />
+            <Label htmlFor="customs-engine-volume">{tl.engineVolume}</Label>
+            <Input id="customs-engine-volume" type="number" value={engineVolume} onChange={(e) => setEngineVolume(e.target.value)} className="mt-1" min={0} max={10000} />
           </div>
           <div>
-            <Label>{tl.fuelType}</Label>
-            <select value={fuelType} onChange={(e) => setFuelType(e.target.value as typeof fuelType)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
+            <Label htmlFor="customs-fuel-type">{tl.fuelType}</Label>
+            <select id="customs-fuel-type" value={fuelType} onChange={(e) => setFuelType(e.target.value as typeof fuelType)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
               {Object.entries(fuelOptions).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
             </select>
           </div>
           <div>
-            <Label>{tl.ageBand}</Label>
-            <select value={ageBand} onChange={(e) => setAgeBand(e.target.value as AgeBand)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
+            <Label htmlFor="customs-age-band">{tl.ageBand}</Label>
+            <select id="customs-age-band" value={ageBand} onChange={(e) => setAgeBand(e.target.value as AgeBand)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
               <option value="upTo1">{tl.ageUpTo1}</option>
               <option value="from1to3">{tl.ageFrom1To3}</option>
               <option value="used">{tl.ageUsed}</option>
@@ -115,7 +115,7 @@ export default function CustomsCalculator() {
             </div>
             <p className="border-t pt-3 text-xs text-muted-foreground">
               {isLiveRate ? tl.rateLive : tl.rateFallback}: 1 USD ={' '}
-              {usdToUzs.toLocaleString(locale === 'uz' ? 'uz-UZ' : 'ru-RU', { maximumFractionDigits: 2 })}{' '}
+              {formatNumber(usdToUzs)}{' '}
               {locale === 'uz' ? "so'm" : 'сум'}
               {isLiveRate && usd?.date ? ` (${usd.date})` : null}
             </p>

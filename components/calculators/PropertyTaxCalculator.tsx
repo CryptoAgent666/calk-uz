@@ -57,12 +57,12 @@ export default function PropertyTaxCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div>
-            <Label>{t.cadastralValue}</Label>
-            <Input type="text" inputMode="decimal" placeholder={t.placeholder} value={cadastralValue} onChange={(e) => setCadastralValue(e.target.value)} className="mt-1 text-lg" />
+            <Label htmlFor="property-tax-cadastral-value">{t.cadastralValue}</Label>
+            <Input id="property-tax-cadastral-value" type="text" inputMode="decimal" placeholder={t.placeholder} value={cadastralValue} onChange={(e) => setCadastralValue(e.target.value)} className="mt-1 text-lg" />
           </div>
           <div>
-            <Label>{t.area}</Label>
-            <Input type="number" value={area} onChange={(e) => setArea(e.target.value)} className="mt-1" min={1} />
+            <Label htmlFor="property-tax-area">{t.area}</Label>
+            <Input id="property-tax-area" type="number" value={area} onChange={(e) => setArea(e.target.value)} className="mt-1" min={1} />
           </div>
           <div className="flex items-center justify-between">
             <Label htmlFor="legal" className="cursor-pointer">{t.legalEntity}</Label>

@@ -22,6 +22,7 @@ import {
 } from '@/lib/constants/utility-tariffs'
 import { UTILITY_REGIONS, VAT_RATE } from '@/lib/constants/utility-regions'
 import { PASSPORT_FEE_BRV } from '@/lib/calculators/unique'
+import { TAX_RATES, VAT_MANDATORY_REGISTRATION_THRESHOLD } from '@/lib/constants/tax-rates'
 
 export interface SeoMeta {
   title: string
@@ -234,6 +235,58 @@ const SEO: Record<string, Builder> = {
   }),
 }
 
+const pct = (rate: number) => `${Math.round(rate * 1000) / 10}%`
+const vatThresholdBn = (VAT_MANDATORY_REGISTRATION_THRESHOLD / 1e9).toLocaleString('ru-RU')
+
+/**
+ * Только заголовки — для страниц, где заголовок совпадал с названием в интерфейсе
+ * («Пенсия», «Калькулятор БЖУ») и CTR по Search Console (90 дней на 08.12.2026) был
+ * ниже обычного для позиции: площадь 0,5% на 9,5 месте при 38 тыс. показов, КБЖУ 0,4%,
+ * калории 0,3%, ИМТ 0,2%. Слова — из запросов, по которым страницу уже показывают.
+ * Описание остаётся из calculators.ts. Страницы с CTR выше 6% (декретные и отпускные
+ * на узбекском, конвертер валют, возраст, GPA) не трогаем.
+ */
+const TITLES: Record<string, { ru?: string; uz?: string }> = {
+  area: { ru: 'Калькулятор площади — м², сотки и гектары онлайн', uz: "Maydon kalkulyatori: sotix, gektar va m² hisoblash" },
+  macros: { ru: 'Калькулятор КБЖУ онлайн — белки, жиры, углеводы', uz: "OYU kalkulyatori — oqsil, yog' va uglevod hisoblash" },
+  calories: { ru: 'Калькулятор калорий для похудения — норма в сутки', uz: 'Kaloriya hisoblash kalkulyatori — kunlik norma' },
+  'fuel-consumption': { ru: 'Расход топлива на 100 км и стоимость поездки — калькулятор', uz: "Yoqilg'i sarfi kalkulyatori — 100 km ga litr va narx" },
+  age: { ru: 'Калькулятор возраста по дате рождения — лет, месяцев, дней' },
+  deposit: { ru: 'Калькулятор вкладов Узбекистана — доход по депозиту', uz: 'Omonat (depozit) kalkulyatori — foiz daromadini hisoblash' },
+  alimony: { ru: `Калькулятор алиментов ${YEAR} в Узбекистане`, uz: `Aliment kalkulyatori ${YEAR} — nafaqa hisoblash` },
+  pension: { ru: `Пенсия по возрасту в Узбекистане ${YEAR} — расчёт онлайн`, uz: `Pensiya miqdorini aniqlash ${YEAR} — hisoblash kalkulyatori` },
+  credit: { ru: 'Кредитный калькулятор Узбекистана — платёж и график', uz: "Kredit kalkulyatori — oylik to'lov va jadval hisoblash" },
+  mortgage: { ru: 'Ипотечный калькулятор Узбекистана — платёж и переплата', uz: "Ipoteka kalkulyatori — oylik to'lov jadvali" },
+  'auto-credit': { ru: 'Автокредит в Узбекистане — калькулятор платежа', uz: "Avtokredit kalkulyatori — oylik to'lovni hisoblash" },
+  installment: { ru: 'Калькулятор рассрочки онлайн — ежемесячный платёж' },
+  bmi: { ru: 'Калькулятор ИМТ — индекс массы тела и норма веса', uz: 'Tana massa indeksi (TMI) kalkulyatori — vazn normasi' },
+  'ideal-weight': { ru: 'Идеальный вес по росту — формулы Девайна и Робинсона', uz: "Ideal tana vazni kalkulyatori — bo'y bo'yicha" },
+  vat: { ru: `Калькулятор НДС ${pct(TAX_RATES.VAT)} онлайн — выделить и начислить`, uz: `QQS hisoblash kalkulyatori — ${pct(TAX_RATES.VAT)} ajratish va qo'shish` },
+  'vat-threshold': { ru: `Порог НДС ${YEAR} в Узбекистане — ${vatThresholdBn} млрд сум` },
+  'income-tax': { ru: `НДФЛ в Узбекистане ${YEAR}: ставка ${pct(TAX_RATES.NDFL)} — калькулятор` },
+  'corporate-tax': { ru: `Налог на прибыль в Узбекистане — ставка ${pct(TAX_RATES.CORPORATE_TAX)} и расчёт`, uz: `Foyda solig'i stavkasi ${YEAR} — ${pct(TAX_RATES.CORPORATE_TAX)} va hisoblash` },
+  'property-tax': { ru: `Налог на имущество физлиц в Узбекистане ${YEAR} — расчёт`, uz: `Mol-mulk solig'ini hisoblash ${YEAR} — kalkulyator` },
+  'land-tax': { ru: `Земельный налог в Узбекистане ${YEAR} — калькулятор`, uz: `Yer solig'i ${YEAR}: 1 sotix uchun qancha — kalkulyator` },
+  'self-employed': { ru: `Налог самозанятых в Узбекистане ${YEAR} — ${pct(TAX_RATES.SELF_EMPLOYED_TAX)} и расчёт` },
+  maternity: { ru: `Декретные в Узбекистане ${YEAR} — расчёт выплаты` },
+  'sick-leave': { ru: `Расчёт больничного в Узбекистане ${YEAR} — калькулятор`, uz: `Kasallik varaqasi hisoblash tartibi ${YEAR} — kalkulyator` },
+  'vacation-pay': { ru: 'Как рассчитать отпускные в Узбекистане — калькулятор' },
+  'unit-converter': { ru: 'Конвертер величин онлайн — длина, масса, объём, температура', uz: "O'lchov birliklari konvertori — og'irlik, uzunlik, hajm" },
+  'state-duties': { ru: `Госпошлины в Узбекистане ${YEAR} — брак, развод, суд, нотариус`, uz: `Davlat boji narxi ${YEAR} — nikoh, ajrashish, sud, notarius` },
+  'currency-converter': { ru: 'Конвертер валют по курсу ЦБ Узбекистана — доллар в сумы' },
+  customs: { ru: `Растаможка авто в Узбекистане ${YEAR} — калькулятор`, uz: `Rastamojka narxi ${YEAR} — avto bojxona kalkulyatori` },
+  osago: { ru: 'Калькулятор ОСАГО в Узбекистане — стоимость полиса' },
+  kurban: { ru: 'Калькулятор курбана: баран, корова, верблюд — доли и мясо', uz: "Qurbonlik kalkulyatori: qo'y, sigir, tuya — ulush va go'sht" },
+  zakat: { ru: `Калькулятор закята ${YEAR} — нисаб и сумма к выплате` },
+  'compound-interest': { ru: 'Калькулятор сложных процентов — доход с капитализацией', uz: 'Murakkab foiz kalkulyatori va formulasi' },
+  'visa-cost': { ru: `Сколько стоит виза для граждан Узбекистана в ${YEAR} году`, uz: `Viza olish narxi ${YEAR} — konsullik yig'imi kalkulyatori` },
+}
+
+/** Заголовок для выдачи без своего описания или null. */
+export function getSeoTitle(slug: string, locale: string): string | null {
+  const entry = TITLES[slug]
+  return (locale === 'uz' ? entry?.uz : entry?.ru) ?? null
+}
 
 /** Сниппет для выдачи или null — тогда страница берёт название и описание из calculators.ts. */
 export function getSeoMeta(slug: string, locale: string): SeoMeta | null {

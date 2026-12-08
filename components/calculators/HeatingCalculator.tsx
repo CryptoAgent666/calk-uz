@@ -40,12 +40,12 @@ export default function HeatingCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div>
-            <Label>{t.area}</Label>
-            <Input type="number" placeholder={t.placeholder} value={area} onChange={(e) => setArea(e.target.value)} className="mt-1 text-lg" min={1} />
+            <Label htmlFor="heating-area">{t.area}</Label>
+            <Input id="heating-area" type="number" placeholder={t.placeholder} value={area} onChange={(e) => setArea(e.target.value)} className="mt-1 text-lg" min={1} />
           </div>
           <div>
-            <Label>{t.days}</Label>
-            <Input type="number" value={days} onChange={(e) => setDays(e.target.value)} className="mt-1 w-24" min={1} max={31} />
+            <Label htmlFor="heating-days">{t.days}</Label>
+            <Input id="heating-days" type="number" value={days} onChange={(e) => setDays(e.target.value)} className="mt-1 w-24" min={1} max={31} />
           </div>
           <div>
             <Label htmlFor="heating-rate">{t.rate}</Label>

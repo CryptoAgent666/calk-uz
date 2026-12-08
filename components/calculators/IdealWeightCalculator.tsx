@@ -27,7 +27,7 @@ export default function IdealWeightCalculator() {
     <div className="space-y-6">
       <Card>
         <CardContent className="pt-6 space-y-4">
-          <div><Label>{t.height}</Label><Input type="number" value={height} onChange={(e) => setHeight(e.target.value)} className="mt-1 text-lg" min={100} max={250} /></div>
+          <div><Label htmlFor="ideal-weight-height">{t.height}</Label><Input id="ideal-weight-height" type="number" value={height} onChange={(e) => setHeight(e.target.value)} className="mt-1 text-lg" min={100} max={250} /></div>
           <div className="flex items-center justify-between"><Label htmlFor="gender" className="cursor-pointer">{t.isMale}</Label><Switch id="gender" checked={isMale} onCheckedChange={setIsMale} /></div>
         </CardContent>
       </Card>

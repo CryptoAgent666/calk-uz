@@ -56,12 +56,12 @@ export default function FitrSadakaCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div>
-            <Label>{t.family}</Label>
-            <Input type="number" value={familyMembers} onChange={(e) => setFamilyMembers(e.target.value)} className="mt-1 text-lg" min={1} max={30} />
+            <Label htmlFor="fitr-sadaka-family">{t.family}</Label>
+            <Input id="fitr-sadaka-family" type="number" value={familyMembers} onChange={(e) => setFamilyMembers(e.target.value)} className="mt-1 text-lg" min={1} max={30} />
           </div>
           <div>
-            <Label>{t.product}</Label>
-            <select
+            <Label htmlFor="fitr-sadaka-product">{t.product}</Label>
+            <select id="fitr-sadaka-product"
               value={productType}
               onChange={(e) => handleProductChange(e.target.value as FitrProductType)}
               className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm"
@@ -72,8 +72,8 @@ export default function FitrSadakaCalculator() {
             </select>
           </div>
           <div>
-            <Label>{t.pricePerKg}</Label>
-            <Input type="number" value={pricePerKg} onChange={(e) => setPricePerKg(e.target.value)} className="mt-1" min={1000} />
+            <Label htmlFor="fitr-sadaka-price-per-kg">{t.pricePerKg}</Label>
+            <Input id="fitr-sadaka-price-per-kg" type="number" value={pricePerKg} onChange={(e) => setPricePerKg(e.target.value)} className="mt-1" min={1000} />
             <p className="mt-1 text-xs text-muted-foreground">{t.official}</p>
           </div>
         </CardContent>

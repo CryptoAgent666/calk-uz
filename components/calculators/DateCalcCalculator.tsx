@@ -28,8 +28,8 @@ export default function DateCalcCalculator() {
     <div className="space-y-6">
       <Card>
         <CardContent className="pt-6 space-y-4">
-          <div><Label>{t.startDate}</Label><Input type="date" value={startDate} onChange={(e) => setStartDate(e.target.value)} className="mt-1 text-lg" /></div>
-          <div><Label>{t.endDate}</Label><Input type="date" value={endDate} onChange={(e) => setEndDate(e.target.value)} className="mt-1 text-lg" /></div>
+          <div><Label htmlFor="date-calc-start-date">{t.startDate}</Label><Input id="date-calc-start-date" type="date" value={startDate} onChange={(e) => setStartDate(e.target.value)} className="mt-1 text-lg" /></div>
+          <div><Label htmlFor="date-calc-end-date">{t.endDate}</Label><Input id="date-calc-end-date" type="date" value={endDate} onChange={(e) => setEndDate(e.target.value)} className="mt-1 text-lg" /></div>
         </CardContent>
       </Card>
       {result && (

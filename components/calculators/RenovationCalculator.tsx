@@ -35,10 +35,10 @@ export default function RenovationCalculator() {
     <div className="space-y-6">
       <Card>
         <CardContent className="pt-6 space-y-4">
-          <div><Label>{t.area}</Label><Input type="number" placeholder={t.placeholder} value={area} onChange={(e) => setArea(e.target.value)} className="mt-1 text-lg" min={1} /></div>
+          <div><Label htmlFor="renovation-area">{t.area}</Label><Input id="renovation-area" type="number" placeholder={t.placeholder} value={area} onChange={(e) => setArea(e.target.value)} className="mt-1 text-lg" min={1} /></div>
           <div>
-            <Label>{t.level}</Label>
-            <select value={level} onChange={(e) => setLevel(e.target.value as typeof level)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
+            <Label htmlFor="renovation-level">{t.level}</Label>
+            <select id="renovation-level" value={level} onChange={(e) => setLevel(e.target.value as typeof level)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
               {Object.entries(levelOptions).map(([k, v]) => <option key={k} value={k}>{v} — {formatCurrency(PRICES[k], 'UZS', locale)}/м²</option>)}
             </select>
           </div>

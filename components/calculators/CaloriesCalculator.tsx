@@ -52,20 +52,20 @@ export default function CaloriesCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div className="grid grid-cols-3 gap-4">
-            <div><Label>{t.weight}</Label><Input type="number" value={weight} onChange={(e) => setWeight(e.target.value)} className="mt-1" min={20} max={300} /></div>
-            <div><Label>{t.height}</Label><Input type="number" value={height} onChange={(e) => setHeight(e.target.value)} className="mt-1" min={100} max={250} /></div>
-            <div><Label>{t.age}</Label><Input type="number" value={age} onChange={(e) => setAge(e.target.value)} className="mt-1" min={10} max={100} /></div>
+            <div><Label htmlFor="calories-weight">{t.weight}</Label><Input id="calories-weight" type="number" value={weight} onChange={(e) => setWeight(e.target.value)} className="mt-1" min={20} max={300} /></div>
+            <div><Label htmlFor="calories-height">{t.height}</Label><Input id="calories-height" type="number" value={height} onChange={(e) => setHeight(e.target.value)} className="mt-1" min={100} max={250} /></div>
+            <div><Label htmlFor="calories-age">{t.age}</Label><Input id="calories-age" type="number" value={age} onChange={(e) => setAge(e.target.value)} className="mt-1" min={10} max={100} /></div>
           </div>
           <div className="flex items-center justify-between"><Label htmlFor="gender" className="cursor-pointer">{t.isMale}</Label><Switch id="gender" checked={isMale} onCheckedChange={setIsMale} /></div>
           <div>
-            <Label>{t.activity}</Label>
-            <select value={activity} onChange={(e) => setActivity(e.target.value as ActivityLevel)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
+            <Label htmlFor="calories-activity">{t.activity}</Label>
+            <select id="calories-activity" value={activity} onChange={(e) => setActivity(e.target.value as ActivityLevel)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
               {Object.entries(activityOptions).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
             </select>
           </div>
           <div>
-            <Label>{t.goal}</Label>
-            <select value={goal} onChange={(e) => setGoal(e.target.value as Goal)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
+            <Label htmlFor="calories-goal">{t.goal}</Label>
+            <select id="calories-goal" value={goal} onChange={(e) => setGoal(e.target.value as Goal)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
               {Object.entries(goalOptions).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
             </select>
           </div>

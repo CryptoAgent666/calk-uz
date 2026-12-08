@@ -66,22 +66,22 @@ export default function DepositCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-5">
           <div>
-            <Label>{t.amount}</Label>
-            <Input type="text" inputMode="decimal" placeholder={t.placeholder} value={amount} onChange={(e) => setAmount(e.target.value)} className="mt-1 text-lg" />
+            <Label htmlFor="deposit-amount">{t.amount}</Label>
+            <Input id="deposit-amount" type="text" inputMode="decimal" placeholder={t.placeholder} value={amount} onChange={(e) => setAmount(e.target.value)} className="mt-1 text-lg" />
           </div>
           <div>
             <div className="flex justify-between mb-2">
-              <Label>{t.rate}</Label>
+              <Label id="deposit-rate">{t.rate}</Label>
               <span className="text-sm font-medium text-primary">{rate}%</span>
             </div>
-            <Slider value={[parseFloat(rate) || 0]} onValueChange={(v) => setRate(String(Array.isArray(v) ? v[0] : v))} min={1} max={35} step={0.5} />
+            <Slider aria-labelledby="deposit-rate" value={[parseFloat(rate) || 0]} onValueChange={(v) => setRate(String(Array.isArray(v) ? v[0] : v))} min={1} max={35} step={0.5} />
           </div>
           <div>
             <div className="flex justify-between mb-2">
-              <Label>{t.term}</Label>
+              <Label id="deposit-term">{t.term}</Label>
               <span className="text-sm font-medium text-primary">{term} {locale === 'uz' ? 'oy' : 'мес.'}</span>
             </div>
-            <Slider value={[parseInt(term) || 0]} onValueChange={(v) => setTerm(String(Array.isArray(v) ? v[0] : v))} min={1} max={60} step={1} />
+            <Slider aria-labelledby="deposit-term" value={[parseInt(term) || 0]} onValueChange={(v) => setTerm(String(Array.isArray(v) ? v[0] : v))} min={1} max={60} step={1} />
           </div>
           <div>
             <Label>{t.capitalization}</Label>
@@ -95,8 +95,8 @@ export default function DepositCalculator() {
             </Tabs>
           </div>
           <div>
-            <Label>{t.monthlyTopUp}</Label>
-            <Input type="text" inputMode="decimal" value={monthlyTopUp} onChange={(e) => setMonthlyTopUp(e.target.value)} className="mt-1" />
+            <Label htmlFor="deposit-monthly-top-up">{t.monthlyTopUp}</Label>
+            <Input id="deposit-monthly-top-up" type="text" inputMode="decimal" value={monthlyTopUp} onChange={(e) => setMonthlyTopUp(e.target.value)} className="mt-1" />
           </div>
         </CardContent>
       </Card>

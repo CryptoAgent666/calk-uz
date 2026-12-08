@@ -43,8 +43,8 @@ export default function SelfEmployedCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div>
-            <Label>{t.revenue}</Label>
-            <Input type="text" inputMode="decimal" placeholder={t.placeholder} value={revenue} onChange={(e) => setRevenue(e.target.value)} className="mt-1 text-lg" />
+            <Label htmlFor="self-employed-revenue">{t.revenue}</Label>
+            <Input id="self-employed-revenue" type="text" inputMode="decimal" placeholder={t.placeholder} value={revenue} onChange={(e) => setRevenue(e.target.value)} className="mt-1 text-lg" />
           </div>
         </CardContent>
       </Card>

@@ -46,8 +46,8 @@ export default function OsagoCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div>
-            <Label>{t.region}</Label>
-            <select value={region} onChange={(e) => setRegion(e.target.value as typeof region)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
+            <Label htmlFor="osago-region">{t.region}</Label>
+            <select id="osago-region" value={region} onChange={(e) => setRegion(e.target.value as typeof region)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
               {Object.entries(regionOptions).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
             </select>
           </div>
@@ -59,8 +59,8 @@ export default function OsagoCalculator() {
             <Label>{t.unlimitedDrivers}</Label>
           </div>
           <div>
-            <Label>{t.accidents}</Label>
-            <Input type="number" value={accidents} onChange={(e) => setAccidents(e.target.value)} className="mt-1" min={0} max={10} />
+            <Label htmlFor="osago-accidents">{t.accidents}</Label>
+            <Input id="osago-accidents" type="number" value={accidents} onChange={(e) => setAccidents(e.target.value)} className="mt-1" min={0} max={10} />
           </div>
         </CardContent>
       </Card>

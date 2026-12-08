@@ -30,10 +30,10 @@ export default function IpCalculator() {
     <div className="space-y-6">
       <Card>
         <CardContent className="pt-6 space-y-4">
-          <div><Label>{t.revenue}</Label><Input type="text" inputMode="decimal" placeholder={t.placeholder} value={revenue} onChange={(e) => setRevenue(e.target.value)} className="mt-1 text-lg" /></div>
+          <div><Label htmlFor="ip-revenue">{t.revenue}</Label><Input id="ip-revenue" type="text" inputMode="decimal" placeholder={t.placeholder} value={revenue} onChange={(e) => setRevenue(e.target.value)} className="mt-1 text-lg" /></div>
           <div>
-            <Label>{t.regime}</Label>
-            <select value={regime} onChange={(e) => setRegime(e.target.value as typeof regime)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
+            <Label htmlFor="ip-regime">{t.regime}</Label>
+            <select id="ip-regime" value={regime} onChange={(e) => setRegime(e.target.value as typeof regime)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
               {Object.entries(regimeOptions).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
             </select>
           </div>

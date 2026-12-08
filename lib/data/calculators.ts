@@ -274,9 +274,9 @@ export const CALCULATORS: CalculatorMeta[] = [
     titleRu: 'Пенсия',
     titleUz: 'Pensiya',
     descriptionRu:
-      'Рассчитайте примерный размер пенсии в Узбекистане. Учитывает стаж, средний заработок и накопительную часть.',
+      'Рассчитайте примерный размер пенсии по возрасту в Узбекистане: процент за стаж, средний заработок с учётом потолка и пенсионный возраст.',
     descriptionUz:
-      "O'zbekistonda taxminiy pensiya miqdorini hisoblang. Ish staji, o'rtacha ish haqi va jamg'arma qismini hisobga oladi.",
+      "O'zbekistonda yosh bo'yicha taxminiy pensiya miqdorini hisoblang: ish staji uchun foiz, yuqori chegara bilan o'rtacha ish haqi va pensiya yoshi.",
     category: 'salary',
     icon: 'Armchair',
     keywords: ['пенсия', 'pensiya', 'pension', 'пенсионный возраст', 'стаж'],

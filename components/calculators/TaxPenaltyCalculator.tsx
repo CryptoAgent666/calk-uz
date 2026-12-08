@@ -47,12 +47,12 @@ export default function TaxPenaltyCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div>
-            <Label>{t.debt}</Label>
-            <Input type="text" inputMode="decimal" placeholder={t.placeholder} value={debt} onChange={(e) => setDebt(e.target.value)} className="mt-1 text-lg" />
+            <Label htmlFor="tax-penalty-debt">{t.debt}</Label>
+            <Input id="tax-penalty-debt" type="text" inputMode="decimal" placeholder={t.placeholder} value={debt} onChange={(e) => setDebt(e.target.value)} className="mt-1 text-lg" />
           </div>
           <div>
-            <Label>{t.days}</Label>
-            <Input type="number" placeholder={t.daysPlaceholder} value={days} onChange={(e) => setDays(e.target.value)} className="mt-1 text-lg" min={1} />
+            <Label htmlFor="tax-penalty-days">{t.days}</Label>
+            <Input id="tax-penalty-days" type="number" placeholder={t.daysPlaceholder} value={days} onChange={(e) => setDays(e.target.value)} className="mt-1 text-lg" min={1} />
           </div>
         </CardContent>
       </Card>

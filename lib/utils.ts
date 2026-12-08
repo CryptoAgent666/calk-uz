@@ -45,6 +45,32 @@ export function formatCurrency(amount: number, currency: string = 'UZS', locale:
   }).format(amount)
 }
 
+// Даты форматируем сами: в Chrome нет узбекских данных ICU, и
+// toLocaleDateString('uz-UZ', { month: 'long' }) печатает «M12 8», а Node — «8-dekabr».
+// Это и мусор на экране, и расхождение серверного и клиентского рендера.
+const MONTHS_RU = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря']
+const MONTHS_UZ = ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avgust', 'sentyabr', 'oktabr', 'noyabr', 'dekabr']
+const pad2 = (n: number) => String(n).padStart(2, '0')
+
+/** «8 декабря» / «8-dekabr»; с годом — «8 декабря 2026 г.» / «2026-yil 8-dekabr». */
+export function formatDayMonth(date: Date, locale: string = 'ru', withYear = false): string {
+  const day = date.getDate()
+  const month = date.getMonth()
+  const year = date.getFullYear()
+  if (locale === 'uz') return withYear ? `${year}-yil ${day}-${MONTHS_UZ[month]}` : `${day}-${MONTHS_UZ[month]}`
+  return withYear ? `${day} ${MONTHS_RU[month]} ${year} г.` : `${day} ${MONTHS_RU[month]}`
+}
+
+/** «08.12.2026» для обеих локалей. */
+export function formatDateShort(date: Date): string {
+  return `${pad2(date.getDate())}.${pad2(date.getMonth() + 1)}.${date.getFullYear()}`
+}
+
+/** «08.12.2026, 14:05» для обеих локалей. */
+export function formatDateTime(date: Date): string {
+  return `${formatDateShort(date)}, ${pad2(date.getHours())}:${pad2(date.getMinutes())}`
+}
+
 export function formatPercent(value: number): string {
   return `${value.toFixed(2)}%`
 }

@@ -75,6 +75,7 @@ export function CalculatorGrid({
           value={search}
           onChange={(e) => setSearch(e.target.value)}
           placeholder={t('hero_search_placeholder')}
+          aria-label={t('hero_search_placeholder').replace(/\.+$/, '')}
           className="h-10 pl-9 pr-9 rounded-lg"
         />
         {search && (
@@ -82,7 +83,7 @@ export function CalculatorGrid({
             type="button"
             onClick={() => setSearch('')}
             className="absolute right-3 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground transition-colors"
-            aria-label="Clear search"
+            aria-label={locale === 'uz' ? 'Qidiruvni tozalash' : 'Очистить поиск'}
           >
             <X className="size-4" />
           </button>

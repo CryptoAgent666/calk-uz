@@ -32,9 +32,9 @@ export default function LlcCalculator() {
     <div className="space-y-6">
       <Card>
         <CardContent className="pt-6 space-y-4">
-          <div><Label>{t.revenue}</Label><Input type="text" inputMode="decimal" placeholder={t.placeholder} value={revenue} onChange={(e) => setRevenue(e.target.value)} className="mt-1 text-lg" /></div>
-          <div><Label>{t.expenses}</Label><Input type="text" inputMode="decimal" placeholder={t.placeholder} value={expenses} onChange={(e) => setExpenses(e.target.value)} className="mt-1" /></div>
-          <div><Label>{t.payroll}</Label><Input type="text" inputMode="decimal" placeholder={t.placeholder} value={payroll} onChange={(e) => setPayroll(e.target.value)} className="mt-1" /></div>
+          <div><Label htmlFor="llc-revenue">{t.revenue}</Label><Input id="llc-revenue" type="text" inputMode="decimal" placeholder={t.placeholder} value={revenue} onChange={(e) => setRevenue(e.target.value)} className="mt-1 text-lg" /></div>
+          <div><Label htmlFor="llc-expenses">{t.expenses}</Label><Input id="llc-expenses" type="text" inputMode="decimal" placeholder={t.placeholder} value={expenses} onChange={(e) => setExpenses(e.target.value)} className="mt-1" /></div>
+          <div><Label htmlFor="llc-payroll">{t.payroll}</Label><Input id="llc-payroll" type="text" inputMode="decimal" placeholder={t.placeholder} value={payroll} onChange={(e) => setPayroll(e.target.value)} className="mt-1" /></div>
           <div className="flex items-center justify-between"><Label htmlFor="vat" className="cursor-pointer">{t.vatPayer}</Label><Switch id="vat" checked={isVatPayer} onCheckedChange={setIsVatPayer} /></div>
         </CardContent>
       </Card>

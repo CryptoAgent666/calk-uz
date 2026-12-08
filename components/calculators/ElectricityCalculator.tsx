@@ -44,8 +44,8 @@ export default function ElectricityCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div>
-            <Label>{t.consumption}</Label>
-            <Input type="number" placeholder={t.placeholder} value={consumption} onChange={(e) => setConsumption(e.target.value)} className="mt-1 text-lg" min={0} />
+            <Label htmlFor="electricity-consumption">{t.consumption}</Label>
+            <Input id="electricity-consumption" type="number" placeholder={t.placeholder} value={consumption} onChange={(e) => setConsumption(e.target.value)} className="mt-1 text-lg" min={0} />
           </div>
           <div className="flex items-center justify-between">
             <Label htmlFor="stove" className="cursor-pointer">{t.electricStove}</Label>

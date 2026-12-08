@@ -7,6 +7,7 @@ import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { calculateOvulation, parseIsoDate } from '@/lib/calculators/ovulation'
 import { useTodayIso } from '@/lib/hooks/useTodayIso'
+import { formatDayMonth } from '@/lib/utils'
 
 export default function OvulationCalculator() {
   const locale = useLocale()
@@ -40,8 +41,8 @@ export default function OvulationCalculator() {
         from: '', note: 'Календарный метод даёт ориентир: при нерегулярном цикле ошибка велика. Как способ контрацепции он ненадёжен.',
       }
 
-  const fmt = (d: Date) => d.toLocaleDateString(uz ? 'uz-UZ' : 'ru-RU', { day: 'numeric', month: 'long' })
-  const fmtFull = (d: Date) => d.toLocaleDateString(uz ? 'uz-UZ' : 'ru-RU', { day: 'numeric', month: 'long', year: 'numeric' })
+  const fmt = (d: Date) => formatDayMonth(d, locale)
+  const fmtFull = (d: Date) => formatDayMonth(d, locale, true)
 
   return (
     <div className="space-y-6">

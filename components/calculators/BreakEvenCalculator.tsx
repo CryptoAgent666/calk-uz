@@ -30,9 +30,9 @@ export default function BreakEvenCalculator() {
     <div className="space-y-6">
       <Card>
         <CardContent className="pt-6 space-y-4">
-          <div><Label>{t.fixedCosts}</Label><Input type="text" inputMode="decimal" placeholder={t.placeholder} value={fixedCosts} onChange={(e) => setFixedCosts(e.target.value)} className="mt-1 text-lg" /></div>
-          <div><Label>{t.variableCost}</Label><Input type="text" inputMode="decimal" placeholder={t.placeholder} value={variableCost} onChange={(e) => setVariableCost(e.target.value)} className="mt-1" /></div>
-          <div><Label>{t.price}</Label><Input type="text" inputMode="decimal" placeholder={t.placeholder} value={price} onChange={(e) => setPrice(e.target.value)} className="mt-1" /></div>
+          <div><Label htmlFor="break-even-fixed-costs">{t.fixedCosts}</Label><Input id="break-even-fixed-costs" type="text" inputMode="decimal" placeholder={t.placeholder} value={fixedCosts} onChange={(e) => setFixedCosts(e.target.value)} className="mt-1 text-lg" /></div>
+          <div><Label htmlFor="break-even-variable-cost">{t.variableCost}</Label><Input id="break-even-variable-cost" type="text" inputMode="decimal" placeholder={t.placeholder} value={variableCost} onChange={(e) => setVariableCost(e.target.value)} className="mt-1" /></div>
+          <div><Label htmlFor="break-even-price">{t.price}</Label><Input id="break-even-price" type="text" inputMode="decimal" placeholder={t.placeholder} value={price} onChange={(e) => setPrice(e.target.value)} className="mt-1" /></div>
         </CardContent>
       </Card>
       {result && (

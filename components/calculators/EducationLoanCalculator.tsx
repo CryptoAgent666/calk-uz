@@ -31,14 +31,14 @@ export default function EducationLoanCalculator() {
     <div className="space-y-6">
       <Card>
         <CardContent className="pt-6 space-y-5">
-          <div><Label>{t.amount}</Label><Input type="text" inputMode="decimal" placeholder={t.placeholder} value={amount} onChange={(e) => setAmount(e.target.value)} className="mt-1 text-lg" /></div>
+          <div><Label htmlFor="education-loan-amount">{t.amount}</Label><Input id="education-loan-amount" type="text" inputMode="decimal" placeholder={t.placeholder} value={amount} onChange={(e) => setAmount(e.target.value)} className="mt-1 text-lg" /></div>
           <div>
-            <div className="flex justify-between mb-2"><Label>{t.rate}</Label><span className="text-sm font-medium text-primary">{rate}%</span></div>
-            <Slider value={[parseFloat(rate) || 0]} onValueChange={(v) => setRate(String(Array.isArray(v) ? v[0] : v))} min={1} max={30} step={0.5} />
+            <div className="flex justify-between mb-2"><Label id="education-loan-rate">{t.rate}</Label><span className="text-sm font-medium text-primary">{rate}%</span></div>
+            <Slider aria-labelledby="education-loan-rate" value={[parseFloat(rate) || 0]} onValueChange={(v) => setRate(String(Array.isArray(v) ? v[0] : v))} min={1} max={30} step={0.5} />
           </div>
           <div>
-            <div className="flex justify-between mb-2"><Label>{t.term}</Label><span className="text-sm font-medium text-primary">{term} {locale === 'uz' ? 'oy' : 'мес.'}</span></div>
-            <Slider value={[parseInt(term) || 0]} onValueChange={(v) => setTerm(String(Array.isArray(v) ? v[0] : v))} min={6} max={120} step={6} />
+            <div className="flex justify-between mb-2"><Label id="education-loan-term">{t.term}</Label><span className="text-sm font-medium text-primary">{term} {locale === 'uz' ? 'oy' : 'мес.'}</span></div>
+            <Slider aria-labelledby="education-loan-term" value={[parseInt(term) || 0]} onValueChange={(v) => setTerm(String(Array.isArray(v) ? v[0] : v))} min={6} max={120} step={6} />
           </div>
         </CardContent>
       </Card>

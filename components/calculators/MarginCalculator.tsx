@@ -28,8 +28,8 @@ export default function MarginCalculator() {
     <div className="space-y-6">
       <Card>
         <CardContent className="pt-6 space-y-4">
-          <div><Label>{t.costPrice}</Label><Input type="text" inputMode="decimal" placeholder={t.placeholder} value={costPrice} onChange={(e) => setCostPrice(e.target.value)} className="mt-1 text-lg" /></div>
-          <div><Label>{t.sellingPrice}</Label><Input type="text" inputMode="decimal" placeholder={t.placeholder} value={sellingPrice} onChange={(e) => setSellingPrice(e.target.value)} className="mt-1 text-lg" /></div>
+          <div><Label htmlFor="margin-cost-price">{t.costPrice}</Label><Input id="margin-cost-price" type="text" inputMode="decimal" placeholder={t.placeholder} value={costPrice} onChange={(e) => setCostPrice(e.target.value)} className="mt-1 text-lg" /></div>
+          <div><Label htmlFor="margin-selling-price">{t.sellingPrice}</Label><Input id="margin-selling-price" type="text" inputMode="decimal" placeholder={t.placeholder} value={sellingPrice} onChange={(e) => setSellingPrice(e.target.value)} className="mt-1 text-lg" /></div>
         </CardContent>
       </Card>
       {result && (

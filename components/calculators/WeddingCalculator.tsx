@@ -45,9 +45,9 @@ export default function WeddingCalculator() {
     <div className="space-y-6">
       <Card>
         <CardContent className="pt-6 space-y-4">
-          <div><Label>{t.guests}</Label><Input type="number" value={guests} onChange={(e) => setGuests(e.target.value)} className="mt-1 text-lg" min={10} max={1000} /></div>
-          <div><Label>{t.venue}</Label><select value={venue} onChange={(e) => setVenue(e.target.value as typeof venue)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">{Object.entries(venueOptions).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select></div>
-          <div><Label>{t.costPerPlate}</Label><Input type="number" value={costPerPlate} onChange={(e) => setCostPerPlate(e.target.value)} className="mt-1" min={10000} /></div>
+          <div><Label htmlFor="wedding-guests">{t.guests}</Label><Input id="wedding-guests" type="number" value={guests} onChange={(e) => setGuests(e.target.value)} className="mt-1 text-lg" min={10} max={1000} /></div>
+          <div><Label htmlFor="wedding-venue">{t.venue}</Label><select id="wedding-venue" value={venue} onChange={(e) => setVenue(e.target.value as typeof venue)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">{Object.entries(venueOptions).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select></div>
+          <div><Label htmlFor="wedding-cost-per-plate">{t.costPerPlate}</Label><Input id="wedding-cost-per-plate" type="number" value={costPerPlate} onChange={(e) => setCostPerPlate(e.target.value)} className="mt-1" min={10000} /></div>
         </CardContent>
       </Card>
       {result && (
