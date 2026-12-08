@@ -20,6 +20,21 @@ export interface UpdateBlock {
 
 export const UPDATES: UpdateBlock[] = [
   {
+    date: "2026-12-08",
+    dateLabelRu: "8 декабря 2026",
+    dateLabelUz: "2026-yil 8-dekabr",
+    items: [
+      {
+        titleRu: "Декретные: убран завышенный итог «~76 млн»",
+        titleUz: "Dekret nafaqasi: oshirib ko'rsatilgan «~76 mln» jami olib tashlandi",
+        descRu:
+          "В примере расчёта к декретным прибавлялись 24 полных месяца пособия по уходу за ребёнком (19 584 000 сум), и получался итог около 76 млн сум. Но по постановлению Кабмина № 314 пособие по уходу назначают после окончания декретного отпуска и прекращают ко второму дню рождения ребёнка, поэтому полных 24 месяцев не набирается. Итог убран, сам расчёт декретных не менялся. Добавили, что с 1 января 2027 года (Указ УП-193) пособие по уходу с конца декрета до года ребёнка работающим по трудовому договору будет платить Фонд госсоцстрахования — размер указ пока не устанавливает. В узбекском тексте исправлено «больше 61 месяца» на «61 месяц и больше»: 100% положено уже с 61-го месяца стажа.",
+        descUz:
+          "Hisoblash misolida dekret nafaqasiga bolani parvarishlash nafaqasining to'liq 24 oyi (19 584 000 so'm) qo'shilib, taxminan 76 mln so'm jami chiqardi. Ammo Vazirlar Mahkamasining 314-son qaroriga ko'ra parvarishlash nafaqasi dekret ta'tili tugagandan keyin tayinlanadi va bola ikki yoshga to'lganda to'xtatiladi, shuning uchun to'liq 24 oy yig'ilmaydi. Jami olib tashlandi, dekret nafaqasi hisobi o'zgarmadi. 2027-yil 1-yanvardan (PF-193) mehnat shartnomasi asosida ishlayotganlarga dekret tugagandan bola bir yoshga to'lgunga qadar parvarishlash nafaqasini Davlat ijtimoiy sug'urta jamg'armasi to'lashi qo'shildi — miqdorini farmon hozircha belgilamagan. «61 oydan ortiq» «61 oy va undan ko'p» ga tuzatildi: 100% stajning 61-oyidan to'lanadi.",
+      },
+    ],
+  },
+  {
     date: "2026-12-04",
     dateLabelRu: "4 декабря 2026",
     dateLabelUz: "2026-yil 4-dekabr",

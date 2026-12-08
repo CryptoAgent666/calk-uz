@@ -146,7 +146,7 @@ const QUICK_ANSWERS: QuickAnswer[] = [
     textRu:
       'Декретное пособие в Узбекистане с 2026 года выплачивает Фонд госсоцстрахования. Минимум 10 месяцев страхового стажа. Размер: 75% при стаже 10–24 мес, 85% при 25–60 мес, 100% при стаже от 61 мес. Длительность: 70 дней до родов + 56 после (70 при осложнениях или двойне). Расчёт: среднемесячный заработок (не выше 10 МРОТ) ÷ 25,3 × процент × дни отпуска без воскресений и праздников. НДФЛ не удерживается.',
     textUz:
-      "2026-yildan O'zbekistonda dekret nafaqasini Davlat ijtimoiy sug'urta jamg'armasi to'laydi. Minimum 10 oy sug'urta staji. Miqdori: 10–24 oy stajda 75%, 25–60 oyda 85%, 61 oydan ortiqda 100%. Davomiyligi: tug'ruq oldidan 70 kun + tug'ruqdan keyin 56 (asoratlar yoki egizaklarda 70). Hisob: o'rtacha oylik ish haqi (10 MROT dan oshmagan) ÷ 25,3 × foiz × yakshanba va bayramlarsiz ta'til kunlari. JShShS ushlab qolinmaydi.",
+      "2026-yildan O'zbekistonda dekret nafaqasini Davlat ijtimoiy sug'urta jamg'armasi to'laydi. Minimum 10 oy sug'urta staji. Miqdori: 10–24 oy stajda 75%, 25–60 oyda 85%, 61 oy va undan ko'p bo'lsa 100%. Davomiyligi: tug'ruq oldidan 70 kun + tug'ruqdan keyin 56 (asoratlar yoki egizaklarda 70). Hisob: o'rtacha oylik ish haqi (10 MROT dan oshmagan) ÷ 25,3 × foiz × yakshanba va bayramlarsiz ta'til kunlari. JShShS ushlab qolinmaydi.",
   },
   {
     slug: 'sick-leave',

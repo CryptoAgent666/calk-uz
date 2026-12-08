@@ -3322,15 +3322,15 @@
       "source_hint": "lex.uz — пособие по уходу за ребёнком до 2 лет 50%",
       "conflict": false,
       "status": "current",
-      "notes": "Childcare allowance (child up to 2 years) = 50% of average earnings, minimum 50% of min wage = 635,500 UZS. Not in ledger. [completeness pass 2026-06-25] || 2026-07-03 phase4-reconcile: fix applied in code/content (commits d916670, 3e2b6b1, defcff0, d69b5ec, 6e874ed + 2026-07-03 UZ/prose pass), status -> current. || 2026-09-01 rollover: Указ УП-115 от 23.06.2026 — МРОТ 1 271 000→1 360 000 (+7%); производная сумма пересчитана (при ролловере заменили только базу).",
+      "notes": "Childcare allowance (child up to 2 years) = 50% of average earnings, minimum 50% of min wage = 635,500 UZS. Not in ledger. [completeness pass 2026-06-25] || 2026-07-03 phase4-reconcile: fix applied in code/content (commits d916670, 3e2b6b1, defcff0, d69b5ec, 6e874ed + 2026-07-03 UZ/prose pass), status -> current. || 2026-09-01 rollover: Указ УП-115 от 23.06.2026 — МРОТ 1 271 000→1 360 000 (+7%); производная сумма пересчитана (при ролловере заменили только базу).  ||  2026-12-08: по тексту ПКМ-314 (lex.uz/docs/-6978570), прил. 2: назначается не раньше окончания декретного отпуска (п. 7), прекращается при достижении ребёнком 2 лет (п. 16 «а»), 60% МРОТ (п. 10). Пример «24 месяца = 19 584 000, итого ~76 млн» убран RU+UZ. С 01.01.2027 УП-193 (lex.uz/uz/docs/-8472526, п. 15 «а») — пособие по уходу с конца декрета до 1 года работающим по трудовому договору платит ГССФ; размер в указе не установлен — ждать постановления.",
       "official_value": "Flat 60% of the minimum wage (МРОТ) per month, regardless of number of children or service (= 816,000 UZS at МРОТ 1,360,000). Regulation No.314 of 31.05.2024, amended by Decree No.796 (eff. 1 Jul 2026).",
       "source_url": "https://buxgalter.uz/publish/doc/text213706_kak_vyplachivat_posobie_v_period_otpuska_po_uhodu_za_rebenkom",
       "source_title": "Buxgalter.uz — Пособие в период отпуска по уходу за ребёнком",
       "verify_note": "Childcare-under-2 allowance is a flat 60% of МРОТ, NOT '50% of average earnings, min 50% of min wage (635,500)'; ledger value is wrong on both the base and the floor.",
       "verify_confidence": "high",
-      "verified_date": "2026-06-27",
+      "verified_date": "2026-12-08",
       "verify_method": "tier2-web-2026-06-27",
-      "last_verified": "2026-09-01",
+      "last_verified": "2026-12-08",
       "source_url_rollover": "https://www.lex.uz/ru/docs/8283680"
     },
     {

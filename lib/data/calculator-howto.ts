@@ -285,7 +285,7 @@ export const CALCULATOR_HOWTOS: CalculatorHowTo[] = [
     ],
     stepsUz: [
       { name: "12 oylik daromadni kiriting", text: "Oxirgi 12 oydagi umumiy daromad summasini kiriting — o'rtacha oylik ish haqini emas." },
-      { name: "Sug'urta stajini ko'rsating", text: "Staj oylarda — foiz shunga bog'liq: 10-24 oy 75%, 25-60 oy 85%, 61 oydan ortiq 100%." },
+      { name: "Sug'urta stajini ko'rsating", text: "Staj oylarda — foiz shunga bog'liq: 10-24 oy 75%, 25-60 oy 85%, 61 oy va undan ko'p — 100%." },
       { name: "Ta'til boshlanish sanasini ko'rsating", text: "Sanaga qarab 126 yoki 140 kunlik ta'tilga nechta yakshanba va bayram tushishi aniqlanadi — ular to'lanmaydi." },
       { name: 'Maxsus hollarni belgilang', text: "Murakkab tug'ruq yoki ko'p homilalik ta'tilni 126 kundan 140 kunga uzaytiradi." },
       { name: 'Hisobni oling', text: "Natija darhol chiqadi — homiladorlik va tug'ruq nafaqasi miqdorini bilib oling." },
