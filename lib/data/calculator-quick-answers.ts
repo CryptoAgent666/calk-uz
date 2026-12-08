@@ -76,9 +76,9 @@ const QUICK_ANSWERS: QuickAnswer[] = [
   {
     slug: 'utilities-total',
     textRu:
-      'Коммунальные услуги в Узбекистане для семьи из 4 человек в Ташкенте (квартира 70 м²) в 2026 году: зимой около 640 000 сум/мес (с учётом горячей воды по тарифу с 10 декабря), летом примерно 400 000. Точная сумма сильно зависит от расхода — посчитайте в калькуляторе. Электричество — 650–2 200 сум/кВт·ч (по тарифным ступеням), газ — 1 100–3 300 сум/м³, холодная вода с канализацией — 3 808 сум/м³ в Ташкенте, в областях от 4 175 до 12 992 сум/м³.',
+      'Коммунальные услуги в Узбекистане для семьи из 4 человек в Ташкенте (квартира 70 м²) в 2026 году: зимой около 640 000 сум/мес (с учётом горячей воды по тарифу с 15 декабря), летом примерно 400 000. Точная сумма сильно зависит от расхода — посчитайте в калькуляторе. Электричество — 650–2 200 сум/кВт·ч (по тарифным ступеням), газ — 1 100–3 300 сум/м³, холодная вода с канализацией — 3 808 сум/м³ в Ташкенте, в областях от 4 175 до 12 992 сум/м³.',
     textUz:
-      "2026-yilda O'zbekistonda Toshkentdagi 4 kishilik oila uchun (70 m² kvartira) kommunal xizmatlar 2026-yilda: qishda taxminan 640 000 so'm/oy (10-dekabrdagi issiq suv tarifini hisobga olganda), yozda 400 000 atrofida. Aniq summa sarfga juda bog'liq — kalkulyatorda hisoblang. Elektr — 650–2 200 so'm/kVt·s (tarif bosqichlari bo'yicha), gaz — 1 100–3 300 so'm/m³, kanalizatsiya bilan sovuq suv — Toshkentda 3 808 so'm/m³, viloyatlarda 4 175 dan 12 992 so'm/m³ gacha.",
+      "2026-yilda O'zbekistonda Toshkentdagi 4 kishilik oila uchun (70 m² kvartira) kommunal xizmatlar 2026-yilda: qishda taxminan 640 000 so'm/oy (15-dekabrdagi issiq suv tarifini hisobga olganda), yozda 400 000 atrofida. Aniq summa sarfga juda bog'liq — kalkulyatorda hisoblang. Elektr — 650–2 200 so'm/kVt·s (tarif bosqichlari bo'yicha), gaz — 1 100–3 300 so'm/m³, kanalizatsiya bilan sovuq suv — Toshkentda 3 808 so'm/m³, viloyatlarda 4 175 dan 12 992 so'm/m³ gacha.",
   },
   {
     slug: 'customs',
@@ -172,9 +172,9 @@ const QUICK_ANSWERS: QuickAnswer[] = [
   {
     slug: 'utility-tariffs',
     textRu:
-      "Тарифы ЖКХ в Узбекистане на декабрь 2026 года: свет 650–2 200 сум за кВт·ч, газ 1 100 сум за м³ в пределах нормы, питьевая вода от 1 568 сум за м³ в Ташкенте до 7 616 сум в Сурхандарье, отопление в Ташкенте 314 сум за м² в сутки с 10 декабря. Все цены с НДС.",
+      "Тарифы ЖКХ в Узбекистане на декабрь 2026 года: свет 650–2 200 сум за кВт·ч, газ 1 100 сум за м³ в пределах нормы, питьевая вода от 1 568 сум за м³ в Ташкенте до 7 616 сум в Сурхандарье, отопление в Ташкенте 314 сум за м² в сутки с 15 декабря. Все цены с НДС.",
     textUz:
-      "O'zbekistonda 2026-yil dekabr holatiga kommunal tariflar: elektr kVt·soati 650–2 200 so'm, gaz me'yor doirasida kubi 1 100 so'm, ichimlik suvi Toshkentda kubi 1 568 so'mdan Surxondaryoda 7 616 so'mgacha, Toshkentda isitish 10-dekabrdan kuniga m² uchun 314 so'm. Barcha narxlar QQS bilan.",
+      "O'zbekistonda 2026-yil dekabr holatiga kommunal tariflar: elektr kVt·soati 650–2 200 so'm, gaz me'yor doirasida kubi 1 100 so'm, ichimlik suvi Toshkentda kubi 1 568 so'mdan Surxondaryoda 7 616 so'mgacha, Toshkentda isitish 15-dekabrdan kuniga m² uchun 314 so'm. Barcha narxlar QQS bilan.",
   },
   {
     slug: 'ovulation',
