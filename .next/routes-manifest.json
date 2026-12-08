@@ -1,0 +1,2569 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    },
+    {
+      "source": "/ru/calculator/perevody-iz-za-rubezha",
+      "destination": "/ru/calculator/denezhnye-perevody",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/perevody-iz-za-rubezha(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/xorijdan-pul-otkazmalari",
+      "destination": "/uz/calculator/pul-otkazmalari",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/xorijdan-pul-otkazmalari(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/remittances",
+      "destination": "/ru/calculator/denezhnye-perevody",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/remittances(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/remittances",
+      "destination": "/uz/calculator/pul-otkazmalari",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/remittances(?:/)?$"
+    },
+    {
+      "source": "/calculator/perevody-iz-za-rubezha",
+      "destination": "/ru/calculator/denezhnye-perevody",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/perevody-iz-za-rubezha(?:/)?$"
+    },
+    {
+      "source": "/calculator/xorijdan-pul-otkazmalari",
+      "destination": "/uz/calculator/pul-otkazmalari",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/xorijdan-pul-otkazmalari(?:/)?$"
+    },
+    {
+      "source": "/calculator/remittances",
+      "destination": "/ru/calculator/denezhnye-perevody",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/remittances(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/sravnenie-depozitov",
+      "destination": "/ru/calculator/depozit",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/sravnenie-depozitov(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/depozitlarni-solishtirish",
+      "destination": "/uz/calculator/depozit",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/depozitlarni-solishtirish(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/deposit-comparison",
+      "destination": "/ru/calculator/depozit",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/deposit-comparison(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/deposit-comparison",
+      "destination": "/uz/calculator/depozit",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/deposit-comparison(?:/)?$"
+    },
+    {
+      "source": "/calculator/sravnenie-depozitov",
+      "destination": "/ru/calculator/depozit",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/sravnenie-depozitov(?:/)?$"
+    },
+    {
+      "source": "/calculator/depozitlarni-solishtirish",
+      "destination": "/uz/calculator/depozit",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/depozitlarni-solishtirish(?:/)?$"
+    },
+    {
+      "source": "/calculator/deposit-comparison",
+      "destination": "/ru/calculator/depozit",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/deposit-comparison(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/kursy-bankov",
+      "destination": "/ru/calculator/valyuta",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/kursy-bankov(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/bank-kurslari",
+      "destination": "/uz/calculator/valyuta-konvertori",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/bank-kurslari(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/bank-rates",
+      "destination": "/ru/calculator/valyuta",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/bank-rates(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/bank-rates",
+      "destination": "/uz/calculator/valyuta-konvertori",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/bank-rates(?:/)?$"
+    },
+    {
+      "source": "/calculator/kursy-bankov",
+      "destination": "/ru/calculator/valyuta",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/kursy-bankov(?:/)?$"
+    },
+    {
+      "source": "/calculator/bank-kurslari",
+      "destination": "/uz/calculator/valyuta-konvertori",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/bank-kurslari(?:/)?$"
+    },
+    {
+      "source": "/calculator/bank-rates",
+      "destination": "/ru/calculator/valyuta",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/bank-rates(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/stoimost-poezdki",
+      "destination": "/ru/calculator/rashod-topliva",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/stoimost-poezdki(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/sayohat-narxi",
+      "destination": "/uz/calculator/yoqilgi-sarfi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/sayohat-narxi(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/trip-cost",
+      "destination": "/ru/calculator/rashod-topliva",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/trip-cost(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/trip-cost",
+      "destination": "/uz/calculator/yoqilgi-sarfi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/trip-cost(?:/)?$"
+    },
+    {
+      "source": "/calculator/stoimost-poezdki",
+      "destination": "/ru/calculator/rashod-topliva",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/stoimost-poezdki(?:/)?$"
+    },
+    {
+      "source": "/calculator/sayohat-narxi",
+      "destination": "/uz/calculator/yoqilgi-sarfi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/sayohat-narxi(?:/)?$"
+    },
+    {
+      "source": "/calculator/trip-cost",
+      "destination": "/ru/calculator/rashod-topliva",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/trip-cost(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/internet",
+      "destination": "/ru/calculator/tarify-zhkh",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/internet(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/internet",
+      "destination": "/uz/calculator/kommunal-tariflar",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/internet(?:/)?$"
+    },
+    {
+      "source": "/calculator/internet",
+      "destination": "/ru/calculator/tarify-zhkh",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/internet(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/stoimost-pereezda",
+      "destination": "/ru/calculator/stoimost-kvartiry",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/stoimost-pereezda(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/kochish-narxi",
+      "destination": "/uz/calculator/kvartira-narxi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/kochish-narxi(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/moving",
+      "destination": "/ru/calculator/stoimost-kvartiry",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/moving(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/moving",
+      "destination": "/uz/calculator/kvartira-narxi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/moving(?:/)?$"
+    },
+    {
+      "source": "/calculator/stoimost-pereezda",
+      "destination": "/ru/calculator/stoimost-kvartiry",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/stoimost-pereezda(?:/)?$"
+    },
+    {
+      "source": "/calculator/kochish-narxi",
+      "destination": "/uz/calculator/kvartira-narxi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/kochish-narxi(?:/)?$"
+    },
+    {
+      "source": "/calculator/moving",
+      "destination": "/ru/calculator/stoimost-kvartiry",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/moving(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/urozhaynost-khlopka",
+      "destination": "/ru/category/unique",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/urozhaynost-khlopka(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/paxta-hosildorligi",
+      "destination": "/uz/category/unique",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/paxta-hosildorligi(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/cotton-yield",
+      "destination": "/ru/category/unique",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/cotton-yield(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/cotton-yield",
+      "destination": "/uz/category/unique",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/cotton-yield(?:/)?$"
+    },
+    {
+      "source": "/calculator/urozhaynost-khlopka",
+      "destination": "/ru/category/unique",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/urozhaynost-khlopka(?:/)?$"
+    },
+    {
+      "source": "/calculator/paxta-hosildorligi",
+      "destination": "/uz/category/unique",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/paxta-hosildorligi(?:/)?$"
+    },
+    {
+      "source": "/calculator/cotton-yield",
+      "destination": "/ru/category/unique",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/cotton-yield(?:/)?$"
+    },
+    {
+      "source": "/calculator/ndfl",
+      "destination": "/ru/calculator/ndfl",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/ndfl(?:/)?$"
+    },
+    {
+      "source": "/calculator/jshshs",
+      "destination": "/uz/calculator/jshshs",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/jshshs(?:/)?$"
+    },
+    {
+      "source": "/calculator/income-tax",
+      "destination": "/ru/calculator/ndfl",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/income-tax(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/ndfl",
+      "destination": "/uz/calculator/jshshs",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/ndfl(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/jshshs",
+      "destination": "/ru/calculator/ndfl",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/jshshs(?:/)?$"
+    },
+    {
+      "source": "/calculator/nds",
+      "destination": "/ru/calculator/nds",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/nds(?:/)?$"
+    },
+    {
+      "source": "/calculator/qqs",
+      "destination": "/uz/calculator/qqs",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/qqs(?:/)?$"
+    },
+    {
+      "source": "/calculator/vat",
+      "destination": "/ru/calculator/nds",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/vat(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/nds",
+      "destination": "/uz/calculator/qqs",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/nds(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/qqs",
+      "destination": "/ru/calculator/nds",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/qqs(?:/)?$"
+    },
+    {
+      "source": "/calculator/porog-nds",
+      "destination": "/ru/calculator/porog-nds",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/porog-nds(?:/)?$"
+    },
+    {
+      "source": "/calculator/qqs-chegarasi",
+      "destination": "/uz/calculator/qqs-chegarasi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/qqs-chegarasi(?:/)?$"
+    },
+    {
+      "source": "/calculator/vat-threshold",
+      "destination": "/ru/calculator/porog-nds",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/vat-threshold(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/porog-nds",
+      "destination": "/uz/calculator/qqs-chegarasi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/porog-nds(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/qqs-chegarasi",
+      "destination": "/ru/calculator/porog-nds",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/qqs-chegarasi(?:/)?$"
+    },
+    {
+      "source": "/calculator/nalog-na-imushchestvo",
+      "destination": "/ru/calculator/nalog-na-imushchestvo",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/nalog-na-imushchestvo(?:/)?$"
+    },
+    {
+      "source": "/calculator/mol-mulk-soligi",
+      "destination": "/uz/calculator/mol-mulk-soligi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/mol-mulk-soligi(?:/)?$"
+    },
+    {
+      "source": "/calculator/property-tax",
+      "destination": "/ru/calculator/nalog-na-imushchestvo",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/property-tax(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/nalog-na-imushchestvo",
+      "destination": "/uz/calculator/mol-mulk-soligi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/nalog-na-imushchestvo(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/mol-mulk-soligi",
+      "destination": "/ru/calculator/nalog-na-imushchestvo",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/mol-mulk-soligi(?:/)?$"
+    },
+    {
+      "source": "/calculator/zemelnyy-nalog",
+      "destination": "/ru/calculator/zemelnyy-nalog",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/zemelnyy-nalog(?:/)?$"
+    },
+    {
+      "source": "/calculator/yer-soligi",
+      "destination": "/uz/calculator/yer-soligi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/yer-soligi(?:/)?$"
+    },
+    {
+      "source": "/calculator/land-tax",
+      "destination": "/ru/calculator/zemelnyy-nalog",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/land-tax(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/zemelnyy-nalog",
+      "destination": "/uz/calculator/yer-soligi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/zemelnyy-nalog(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/yer-soligi",
+      "destination": "/ru/calculator/zemelnyy-nalog",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/yer-soligi(?:/)?$"
+    },
+    {
+      "source": "/calculator/transportnyy-nalog",
+      "destination": "/ru/calculator/transportnyy-nalog",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/transportnyy-nalog(?:/)?$"
+    },
+    {
+      "source": "/calculator/transport-soligi",
+      "destination": "/uz/calculator/transport-soligi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/transport-soligi(?:/)?$"
+    },
+    {
+      "source": "/calculator/vehicle-tax",
+      "destination": "/ru/calculator/transportnyy-nalog",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/vehicle-tax(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/transportnyy-nalog",
+      "destination": "/uz/calculator/transport-soligi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/transportnyy-nalog(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/transport-soligi",
+      "destination": "/ru/calculator/transportnyy-nalog",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/transport-soligi(?:/)?$"
+    },
+    {
+      "source": "/calculator/nalog-na-pribyl",
+      "destination": "/ru/calculator/nalog-na-pribyl",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/nalog-na-pribyl(?:/)?$"
+    },
+    {
+      "source": "/calculator/foyda-soligi",
+      "destination": "/uz/calculator/foyda-soligi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/foyda-soligi(?:/)?$"
+    },
+    {
+      "source": "/calculator/corporate-tax",
+      "destination": "/ru/calculator/nalog-na-pribyl",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/corporate-tax(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/nalog-na-pribyl",
+      "destination": "/uz/calculator/foyda-soligi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/nalog-na-pribyl(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/foyda-soligi",
+      "destination": "/ru/calculator/nalog-na-pribyl",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/foyda-soligi(?:/)?$"
+    },
+    {
+      "source": "/calculator/peni-po-nalogam",
+      "destination": "/ru/calculator/peni-po-nalogam",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/peni-po-nalogam(?:/)?$"
+    },
+    {
+      "source": "/calculator/soliq-peniyasi",
+      "destination": "/uz/calculator/soliq-peniyasi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/soliq-peniyasi(?:/)?$"
+    },
+    {
+      "source": "/calculator/tax-penalty",
+      "destination": "/ru/calculator/peni-po-nalogam",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/tax-penalty(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/peni-po-nalogam",
+      "destination": "/uz/calculator/soliq-peniyasi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/peni-po-nalogam(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/soliq-peniyasi",
+      "destination": "/ru/calculator/peni-po-nalogam",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/soliq-peniyasi(?:/)?$"
+    },
+    {
+      "source": "/calculator/nalog-samozanyatyh",
+      "destination": "/ru/calculator/nalog-samozanyatyh",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/nalog-samozanyatyh(?:/)?$"
+    },
+    {
+      "source": "/calculator/oz-ozini-band-qilganlar-soligi",
+      "destination": "/uz/calculator/oz-ozini-band-qilganlar-soligi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/oz-ozini-band-qilganlar-soligi(?:/)?$"
+    },
+    {
+      "source": "/calculator/self-employed",
+      "destination": "/ru/calculator/nalog-samozanyatyh",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/self-employed(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/nalog-samozanyatyh",
+      "destination": "/uz/calculator/oz-ozini-band-qilganlar-soligi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/nalog-samozanyatyh(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/oz-ozini-band-qilganlar-soligi",
+      "destination": "/ru/calculator/nalog-samozanyatyh",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/oz-ozini-band-qilganlar-soligi(?:/)?$"
+    },
+    {
+      "source": "/calculator/nalog-s-oborota",
+      "destination": "/ru/calculator/nalog-s-oborota",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/nalog-s-oborota(?:/)?$"
+    },
+    {
+      "source": "/calculator/aylanma-soligi",
+      "destination": "/uz/calculator/aylanma-soligi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/aylanma-soligi(?:/)?$"
+    },
+    {
+      "source": "/calculator/turnover-tax",
+      "destination": "/ru/calculator/nalog-s-oborota",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/turnover-tax(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/nalog-s-oborota",
+      "destination": "/uz/calculator/aylanma-soligi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/nalog-s-oborota(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/aylanma-soligi",
+      "destination": "/ru/calculator/nalog-s-oborota",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/aylanma-soligi(?:/)?$"
+    },
+    {
+      "source": "/calculator/zarplata",
+      "destination": "/ru/calculator/zarplata",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/zarplata(?:/)?$"
+    },
+    {
+      "source": "/calculator/ish-haqi",
+      "destination": "/uz/calculator/ish-haqi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/ish-haqi(?:/)?$"
+    },
+    {
+      "source": "/calculator/salary",
+      "destination": "/ru/calculator/zarplata",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/salary(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/zarplata",
+      "destination": "/uz/calculator/ish-haqi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/zarplata(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/ish-haqi",
+      "destination": "/ru/calculator/zarplata",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/ish-haqi(?:/)?$"
+    },
+    {
+      "source": "/calculator/otpusknye",
+      "destination": "/ru/calculator/otpusknye",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/otpusknye(?:/)?$"
+    },
+    {
+      "source": "/calculator/tatil-puli",
+      "destination": "/uz/calculator/tatil-puli",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/tatil-puli(?:/)?$"
+    },
+    {
+      "source": "/calculator/vacation-pay",
+      "destination": "/ru/calculator/otpusknye",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/vacation-pay(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/otpusknye",
+      "destination": "/uz/calculator/tatil-puli",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/otpusknye(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/tatil-puli",
+      "destination": "/ru/calculator/otpusknye",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/tatil-puli(?:/)?$"
+    },
+    {
+      "source": "/calculator/bolnichnyy",
+      "destination": "/ru/calculator/bolnichnyy",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/bolnichnyy(?:/)?$"
+    },
+    {
+      "source": "/calculator/kasallik-varaqasi",
+      "destination": "/uz/calculator/kasallik-varaqasi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/kasallik-varaqasi(?:/)?$"
+    },
+    {
+      "source": "/calculator/sick-leave",
+      "destination": "/ru/calculator/bolnichnyy",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/sick-leave(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/bolnichnyy",
+      "destination": "/uz/calculator/kasallik-varaqasi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/bolnichnyy(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/kasallik-varaqasi",
+      "destination": "/ru/calculator/bolnichnyy",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/kasallik-varaqasi(?:/)?$"
+    },
+    {
+      "source": "/calculator/dekretnye",
+      "destination": "/ru/calculator/dekretnye",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/dekretnye(?:/)?$"
+    },
+    {
+      "source": "/calculator/tugruq-tatili",
+      "destination": "/uz/calculator/tugruq-tatili",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/tugruq-tatili(?:/)?$"
+    },
+    {
+      "source": "/calculator/maternity",
+      "destination": "/ru/calculator/dekretnye",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/maternity(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/dekretnye",
+      "destination": "/uz/calculator/tugruq-tatili",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/dekretnye(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/tugruq-tatili",
+      "destination": "/ru/calculator/dekretnye",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/tugruq-tatili(?:/)?$"
+    },
+    {
+      "source": "/calculator/kompensatsiya-pri-uvolnenii",
+      "destination": "/ru/calculator/kompensatsiya-pri-uvolnenii",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/kompensatsiya-pri-uvolnenii(?:/)?$"
+    },
+    {
+      "source": "/calculator/ishdan-boshatish-kompensatsiyasi",
+      "destination": "/uz/calculator/ishdan-boshatish-kompensatsiyasi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/ishdan-boshatish-kompensatsiyasi(?:/)?$"
+    },
+    {
+      "source": "/calculator/severance",
+      "destination": "/ru/calculator/kompensatsiya-pri-uvolnenii",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/severance(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/kompensatsiya-pri-uvolnenii",
+      "destination": "/uz/calculator/ishdan-boshatish-kompensatsiyasi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/kompensatsiya-pri-uvolnenii(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/ishdan-boshatish-kompensatsiyasi",
+      "destination": "/ru/calculator/kompensatsiya-pri-uvolnenii",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/ishdan-boshatish-kompensatsiyasi(?:/)?$"
+    },
+    {
+      "source": "/calculator/alimenty",
+      "destination": "/ru/calculator/alimenty",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/alimenty(?:/)?$"
+    },
+    {
+      "source": "/calculator/nafaqa",
+      "destination": "/uz/calculator/nafaqa",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/nafaqa(?:/)?$"
+    },
+    {
+      "source": "/calculator/alimony",
+      "destination": "/ru/calculator/alimenty",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/alimony(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/alimenty",
+      "destination": "/uz/calculator/nafaqa",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/alimenty(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/nafaqa",
+      "destination": "/ru/calculator/alimenty",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/nafaqa(?:/)?$"
+    },
+    {
+      "source": "/calculator/sverhuroochnye",
+      "destination": "/ru/calculator/sverhuroochnye",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/sverhuroochnye(?:/)?$"
+    },
+    {
+      "source": "/calculator/ortiqcha-ish-vaqti",
+      "destination": "/uz/calculator/ortiqcha-ish-vaqti",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/ortiqcha-ish-vaqti(?:/)?$"
+    },
+    {
+      "source": "/calculator/overtime",
+      "destination": "/ru/calculator/sverhuroochnye",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/overtime(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/sverhuroochnye",
+      "destination": "/uz/calculator/ortiqcha-ish-vaqti",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/sverhuroochnye(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/ortiqcha-ish-vaqti",
+      "destination": "/ru/calculator/sverhuroochnye",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/ortiqcha-ish-vaqti(?:/)?$"
+    },
+    {
+      "source": "/calculator/pensiya",
+      "destination": "/ru/calculator/pensiya",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/pensiya(?:/)?$"
+    },
+    {
+      "source": "/calculator/pension",
+      "destination": "/ru/calculator/pensiya",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/pension(?:/)?$"
+    },
+    {
+      "source": "/calculator/kredit",
+      "destination": "/ru/calculator/kredit",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/kredit(?:/)?$"
+    },
+    {
+      "source": "/calculator/credit",
+      "destination": "/ru/calculator/kredit",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/credit(?:/)?$"
+    },
+    {
+      "source": "/calculator/ipoteka",
+      "destination": "/ru/calculator/ipoteka",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/ipoteka(?:/)?$"
+    },
+    {
+      "source": "/calculator/mortgage",
+      "destination": "/ru/calculator/ipoteka",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/mortgage(?:/)?$"
+    },
+    {
+      "source": "/calculator/avtokredit",
+      "destination": "/ru/calculator/avtokredit",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/avtokredit(?:/)?$"
+    },
+    {
+      "source": "/calculator/auto-credit",
+      "destination": "/ru/calculator/avtokredit",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/auto-credit(?:/)?$"
+    },
+    {
+      "source": "/calculator/rassrochka",
+      "destination": "/ru/calculator/rassrochka",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/rassrochka(?:/)?$"
+    },
+    {
+      "source": "/calculator/bolib-tolash",
+      "destination": "/uz/calculator/bolib-tolash",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/bolib-tolash(?:/)?$"
+    },
+    {
+      "source": "/calculator/installment",
+      "destination": "/ru/calculator/rassrochka",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/installment(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/rassrochka",
+      "destination": "/uz/calculator/bolib-tolash",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/rassrochka(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/bolib-tolash",
+      "destination": "/ru/calculator/rassrochka",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/bolib-tolash(?:/)?$"
+    },
+    {
+      "source": "/calculator/dosrochnoe-pogashenie",
+      "destination": "/ru/calculator/dosrochnoe-pogashenie",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/dosrochnoe-pogashenie(?:/)?$"
+    },
+    {
+      "source": "/calculator/muddatidan-oldin-tolash",
+      "destination": "/uz/calculator/muddatidan-oldin-tolash",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/muddatidan-oldin-tolash(?:/)?$"
+    },
+    {
+      "source": "/calculator/early-repayment",
+      "destination": "/ru/calculator/dosrochnoe-pogashenie",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/early-repayment(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/dosrochnoe-pogashenie",
+      "destination": "/uz/calculator/muddatidan-oldin-tolash",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/dosrochnoe-pogashenie(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/muddatidan-oldin-tolash",
+      "destination": "/ru/calculator/dosrochnoe-pogashenie",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/muddatidan-oldin-tolash(?:/)?$"
+    },
+    {
+      "source": "/calculator/refinansirovanie",
+      "destination": "/ru/calculator/refinansirovanie",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/refinansirovanie(?:/)?$"
+    },
+    {
+      "source": "/calculator/qayta-moliyalashtirish",
+      "destination": "/uz/calculator/qayta-moliyalashtirish",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/qayta-moliyalashtirish(?:/)?$"
+    },
+    {
+      "source": "/calculator/refinancing",
+      "destination": "/ru/calculator/refinansirovanie",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/refinancing(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/refinansirovanie",
+      "destination": "/uz/calculator/qayta-moliyalashtirish",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/refinansirovanie(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/qayta-moliyalashtirish",
+      "destination": "/ru/calculator/refinansirovanie",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/qayta-moliyalashtirish(?:/)?$"
+    },
+    {
+      "source": "/calculator/depozit",
+      "destination": "/ru/calculator/depozit",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/depozit(?:/)?$"
+    },
+    {
+      "source": "/calculator/deposit",
+      "destination": "/ru/calculator/depozit",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/deposit(?:/)?$"
+    },
+    {
+      "source": "/calculator/slozhnyy-protsent",
+      "destination": "/ru/calculator/slozhnyy-protsent",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/slozhnyy-protsent(?:/)?$"
+    },
+    {
+      "source": "/calculator/murakkab-foiz",
+      "destination": "/uz/calculator/murakkab-foiz",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/murakkab-foiz(?:/)?$"
+    },
+    {
+      "source": "/calculator/compound-interest",
+      "destination": "/ru/calculator/slozhnyy-protsent",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/compound-interest(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/slozhnyy-protsent",
+      "destination": "/uz/calculator/murakkab-foiz",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/slozhnyy-protsent(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/murakkab-foiz",
+      "destination": "/ru/calculator/slozhnyy-protsent",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/murakkab-foiz(?:/)?$"
+    },
+    {
+      "source": "/calculator/valyuta",
+      "destination": "/ru/calculator/valyuta",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/valyuta(?:/)?$"
+    },
+    {
+      "source": "/calculator/valyuta-konvertori",
+      "destination": "/uz/calculator/valyuta-konvertori",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/valyuta-konvertori(?:/)?$"
+    },
+    {
+      "source": "/calculator/currency-converter",
+      "destination": "/ru/calculator/valyuta",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/currency-converter(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/valyuta",
+      "destination": "/uz/calculator/valyuta-konvertori",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/valyuta(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/valyuta-konvertori",
+      "destination": "/ru/calculator/valyuta",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/valyuta-konvertori(?:/)?$"
+    },
+    {
+      "source": "/calculator/denezhnye-perevody",
+      "destination": "/ru/calculator/denezhnye-perevody",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/denezhnye-perevody(?:/)?$"
+    },
+    {
+      "source": "/calculator/pul-otkazmalari",
+      "destination": "/uz/calculator/pul-otkazmalari",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/pul-otkazmalari(?:/)?$"
+    },
+    {
+      "source": "/calculator/money-transfer",
+      "destination": "/ru/calculator/denezhnye-perevody",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/money-transfer(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/denezhnye-perevody",
+      "destination": "/uz/calculator/pul-otkazmalari",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/denezhnye-perevody(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/pul-otkazmalari",
+      "destination": "/ru/calculator/denezhnye-perevody",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/pul-otkazmalari(?:/)?$"
+    },
+    {
+      "source": "/calculator/rastamozhka",
+      "destination": "/ru/calculator/rastamozhka",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/rastamozhka(?:/)?$"
+    },
+    {
+      "source": "/calculator/customs",
+      "destination": "/ru/calculator/rastamozhka",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/customs(?:/)?$"
+    },
+    {
+      "source": "/calculator/osago",
+      "destination": "/ru/calculator/osago",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/osago(?:/)?$"
+    },
+    {
+      "source": "/calculator/rashod-topliva",
+      "destination": "/ru/calculator/rashod-topliva",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/rashod-topliva(?:/)?$"
+    },
+    {
+      "source": "/calculator/yoqilgi-sarfi",
+      "destination": "/uz/calculator/yoqilgi-sarfi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/yoqilgi-sarfi(?:/)?$"
+    },
+    {
+      "source": "/calculator/fuel-consumption",
+      "destination": "/ru/calculator/rashod-topliva",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/fuel-consumption(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/rashod-topliva",
+      "destination": "/uz/calculator/yoqilgi-sarfi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/rashod-topliva(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/yoqilgi-sarfi",
+      "destination": "/ru/calculator/rashod-topliva",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/yoqilgi-sarfi(?:/)?$"
+    },
+    {
+      "source": "/calculator/lizing-avto",
+      "destination": "/ru/calculator/lizing-avto",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/lizing-avto(?:/)?$"
+    },
+    {
+      "source": "/calculator/avto-lizing",
+      "destination": "/uz/calculator/avto-lizing",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/avto-lizing(?:/)?$"
+    },
+    {
+      "source": "/calculator/car-leasing",
+      "destination": "/ru/calculator/lizing-avto",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/car-leasing(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/lizing-avto",
+      "destination": "/uz/calculator/avto-lizing",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/lizing-avto(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/avto-lizing",
+      "destination": "/ru/calculator/lizing-avto",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/avto-lizing(?:/)?$"
+    },
+    {
+      "source": "/calculator/elektrichestvo",
+      "destination": "/ru/calculator/elektrichestvo",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/elektrichestvo(?:/)?$"
+    },
+    {
+      "source": "/calculator/elektr-energiya",
+      "destination": "/uz/calculator/elektr-energiya",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/elektr-energiya(?:/)?$"
+    },
+    {
+      "source": "/calculator/electricity",
+      "destination": "/ru/calculator/elektrichestvo",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/electricity(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/elektrichestvo",
+      "destination": "/uz/calculator/elektr-energiya",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/elektrichestvo(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/elektr-energiya",
+      "destination": "/ru/calculator/elektrichestvo",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/elektr-energiya(?:/)?$"
+    },
+    {
+      "source": "/calculator/gaz",
+      "destination": "/ru/calculator/gaz",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/gaz(?:/)?$"
+    },
+    {
+      "source": "/calculator/gas",
+      "destination": "/ru/calculator/gaz",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/gas(?:/)?$"
+    },
+    {
+      "source": "/calculator/voda",
+      "destination": "/ru/calculator/voda",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/voda(?:/)?$"
+    },
+    {
+      "source": "/calculator/suv",
+      "destination": "/uz/calculator/suv",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/suv(?:/)?$"
+    },
+    {
+      "source": "/calculator/water",
+      "destination": "/ru/calculator/voda",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/water(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/voda",
+      "destination": "/uz/calculator/suv",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/voda(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/suv",
+      "destination": "/ru/calculator/voda",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/suv(?:/)?$"
+    },
+    {
+      "source": "/calculator/otoplenie",
+      "destination": "/ru/calculator/otoplenie",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/otoplenie(?:/)?$"
+    },
+    {
+      "source": "/calculator/isitish",
+      "destination": "/uz/calculator/isitish",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/isitish(?:/)?$"
+    },
+    {
+      "source": "/calculator/heating",
+      "destination": "/ru/calculator/otoplenie",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/heating(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/otoplenie",
+      "destination": "/uz/calculator/isitish",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/otoplenie(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/isitish",
+      "destination": "/ru/calculator/otoplenie",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/isitish(?:/)?$"
+    },
+    {
+      "source": "/calculator/obshchaya-kommunalka",
+      "destination": "/ru/calculator/obshchaya-kommunalka",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/obshchaya-kommunalka(?:/)?$"
+    },
+    {
+      "source": "/calculator/umumiy-kommunal",
+      "destination": "/uz/calculator/umumiy-kommunal",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/umumiy-kommunal(?:/)?$"
+    },
+    {
+      "source": "/calculator/utilities-total",
+      "destination": "/ru/calculator/obshchaya-kommunalka",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/utilities-total(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/obshchaya-kommunalka",
+      "destination": "/uz/calculator/umumiy-kommunal",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/obshchaya-kommunalka(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/umumiy-kommunal",
+      "destination": "/ru/calculator/obshchaya-kommunalka",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/umumiy-kommunal(?:/)?$"
+    },
+    {
+      "source": "/calculator/tarify-zhkh",
+      "destination": "/ru/calculator/tarify-zhkh",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/tarify-zhkh(?:/)?$"
+    },
+    {
+      "source": "/calculator/kommunal-tariflar",
+      "destination": "/uz/calculator/kommunal-tariflar",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/kommunal-tariflar(?:/)?$"
+    },
+    {
+      "source": "/calculator/utility-tariffs",
+      "destination": "/ru/calculator/tarify-zhkh",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/utility-tariffs(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/tarify-zhkh",
+      "destination": "/uz/calculator/kommunal-tariflar",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/tarify-zhkh(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/kommunal-tariflar",
+      "destination": "/ru/calculator/tarify-zhkh",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/kommunal-tariflar(?:/)?$"
+    },
+    {
+      "source": "/calculator/stoimost-kvartiry",
+      "destination": "/ru/calculator/stoimost-kvartiry",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/stoimost-kvartiry(?:/)?$"
+    },
+    {
+      "source": "/calculator/kvartira-narxi",
+      "destination": "/uz/calculator/kvartira-narxi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/kvartira-narxi(?:/)?$"
+    },
+    {
+      "source": "/calculator/apartment-cost",
+      "destination": "/ru/calculator/stoimost-kvartiry",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/apartment-cost(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/stoimost-kvartiry",
+      "destination": "/uz/calculator/kvartira-narxi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/stoimost-kvartiry(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/kvartira-narxi",
+      "destination": "/ru/calculator/stoimost-kvartiry",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/kvartira-narxi(?:/)?$"
+    },
+    {
+      "source": "/calculator/arenda-vs-pokupka",
+      "destination": "/ru/calculator/arenda-vs-pokupka",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/arenda-vs-pokupka(?:/)?$"
+    },
+    {
+      "source": "/calculator/ijara-vs-sotib-olish",
+      "destination": "/uz/calculator/ijara-vs-sotib-olish",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/ijara-vs-sotib-olish(?:/)?$"
+    },
+    {
+      "source": "/calculator/rental",
+      "destination": "/ru/calculator/arenda-vs-pokupka",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/rental(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/arenda-vs-pokupka",
+      "destination": "/uz/calculator/ijara-vs-sotib-olish",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/arenda-vs-pokupka(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/ijara-vs-sotib-olish",
+      "destination": "/ru/calculator/arenda-vs-pokupka",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/ijara-vs-sotib-olish(?:/)?$"
+    },
+    {
+      "source": "/calculator/stoimost-remonta",
+      "destination": "/ru/calculator/stoimost-remonta",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/stoimost-remonta(?:/)?$"
+    },
+    {
+      "source": "/calculator/tamirlash-narxi",
+      "destination": "/uz/calculator/tamirlash-narxi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/tamirlash-narxi(?:/)?$"
+    },
+    {
+      "source": "/calculator/renovation",
+      "destination": "/ru/calculator/stoimost-remonta",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/renovation(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/stoimost-remonta",
+      "destination": "/uz/calculator/tamirlash-narxi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/stoimost-remonta(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/tamirlash-narxi",
+      "destination": "/ru/calculator/stoimost-remonta",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/tamirlash-narxi(?:/)?$"
+    },
+    {
+      "source": "/calculator/kalkulyator-ip",
+      "destination": "/ru/calculator/kalkulyator-ip",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/kalkulyator-ip(?:/)?$"
+    },
+    {
+      "source": "/calculator/yatt-kalkulyatori",
+      "destination": "/uz/calculator/yatt-kalkulyatori",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/yatt-kalkulyatori(?:/)?$"
+    },
+    {
+      "source": "/calculator/ip-calculator",
+      "destination": "/ru/calculator/kalkulyator-ip",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/ip-calculator(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/kalkulyator-ip",
+      "destination": "/uz/calculator/yatt-kalkulyatori",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/kalkulyator-ip(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/yatt-kalkulyatori",
+      "destination": "/ru/calculator/kalkulyator-ip",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/yatt-kalkulyatori(?:/)?$"
+    },
+    {
+      "source": "/calculator/kalkulyator-ooo",
+      "destination": "/ru/calculator/kalkulyator-ooo",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/kalkulyator-ooo(?:/)?$"
+    },
+    {
+      "source": "/calculator/mchj-kalkulyatori",
+      "destination": "/uz/calculator/mchj-kalkulyatori",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/mchj-kalkulyatori(?:/)?$"
+    },
+    {
+      "source": "/calculator/llc-calculator",
+      "destination": "/ru/calculator/kalkulyator-ooo",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/llc-calculator(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/kalkulyator-ooo",
+      "destination": "/uz/calculator/mchj-kalkulyatori",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/kalkulyator-ooo(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/mchj-kalkulyatori",
+      "destination": "/ru/calculator/kalkulyator-ooo",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/mchj-kalkulyatori(?:/)?$"
+    },
+    {
+      "source": "/calculator/marzhinalnost",
+      "destination": "/ru/calculator/marzhinalnost",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/marzhinalnost(?:/)?$"
+    },
+    {
+      "source": "/calculator/marjinallik",
+      "destination": "/uz/calculator/marjinallik",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/marjinallik(?:/)?$"
+    },
+    {
+      "source": "/calculator/margin",
+      "destination": "/ru/calculator/marzhinalnost",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/margin(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/marzhinalnost",
+      "destination": "/uz/calculator/marjinallik",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/marzhinalnost(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/marjinallik",
+      "destination": "/ru/calculator/marzhinalnost",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/marjinallik(?:/)?$"
+    },
+    {
+      "source": "/calculator/tochka-bezubytochnosti",
+      "destination": "/ru/calculator/tochka-bezubytochnosti",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/tochka-bezubytochnosti(?:/)?$"
+    },
+    {
+      "source": "/calculator/zararsizlik-nuqtasi",
+      "destination": "/uz/calculator/zararsizlik-nuqtasi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/zararsizlik-nuqtasi(?:/)?$"
+    },
+    {
+      "source": "/calculator/break-even",
+      "destination": "/ru/calculator/tochka-bezubytochnosti",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/break-even(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/tochka-bezubytochnosti",
+      "destination": "/uz/calculator/zararsizlik-nuqtasi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/tochka-bezubytochnosti(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/zararsizlik-nuqtasi",
+      "destination": "/ru/calculator/tochka-bezubytochnosti",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/zararsizlik-nuqtasi(?:/)?$"
+    },
+    {
+      "source": "/calculator/vozvrat-investitsiy",
+      "destination": "/ru/calculator/vozvrat-investitsiy",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/vozvrat-investitsiy(?:/)?$"
+    },
+    {
+      "source": "/calculator/investitsiya-qaytimi",
+      "destination": "/uz/calculator/investitsiya-qaytimi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/investitsiya-qaytimi(?:/)?$"
+    },
+    {
+      "source": "/calculator/roi",
+      "destination": "/ru/calculator/vozvrat-investitsiy",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/roi(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/vozvrat-investitsiy",
+      "destination": "/uz/calculator/investitsiya-qaytimi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/vozvrat-investitsiy(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/investitsiya-qaytimi",
+      "destination": "/ru/calculator/vozvrat-investitsiy",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/investitsiya-qaytimi(?:/)?$"
+    },
+    {
+      "source": "/calculator/stoimost-sotrudnika",
+      "destination": "/ru/calculator/stoimost-sotrudnika",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/stoimost-sotrudnika(?:/)?$"
+    },
+    {
+      "source": "/calculator/xodim-narxi",
+      "destination": "/uz/calculator/xodim-narxi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/xodim-narxi(?:/)?$"
+    },
+    {
+      "source": "/calculator/employer-cost",
+      "destination": "/ru/calculator/stoimost-sotrudnika",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/employer-cost(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/stoimost-sotrudnika",
+      "destination": "/uz/calculator/xodim-narxi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/stoimost-sotrudnika(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/xodim-narxi",
+      "destination": "/ru/calculator/stoimost-sotrudnika",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/xodim-narxi(?:/)?$"
+    },
+    {
+      "source": "/calculator/kaloriy",
+      "destination": "/ru/calculator/kaloriy",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/kaloriy(?:/)?$"
+    },
+    {
+      "source": "/calculator/kaloriya",
+      "destination": "/uz/calculator/kaloriya",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/kaloriya(?:/)?$"
+    },
+    {
+      "source": "/calculator/calories",
+      "destination": "/ru/calculator/kaloriy",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/calories(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/kaloriy",
+      "destination": "/uz/calculator/kaloriya",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/kaloriy(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/kaloriya",
+      "destination": "/ru/calculator/kaloriy",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/kaloriya(?:/)?$"
+    },
+    {
+      "source": "/calculator/indeks-massy-tela",
+      "destination": "/ru/calculator/indeks-massy-tela",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/indeks-massy-tela(?:/)?$"
+    },
+    {
+      "source": "/calculator/tana-massa-indeksi",
+      "destination": "/uz/calculator/tana-massa-indeksi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/tana-massa-indeksi(?:/)?$"
+    },
+    {
+      "source": "/calculator/bmi",
+      "destination": "/ru/calculator/indeks-massy-tela",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/bmi(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/indeks-massy-tela",
+      "destination": "/uz/calculator/tana-massa-indeksi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/indeks-massy-tela(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/tana-massa-indeksi",
+      "destination": "/ru/calculator/indeks-massy-tela",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/tana-massa-indeksi(?:/)?$"
+    },
+    {
+      "source": "/calculator/idealnyy-ves",
+      "destination": "/ru/calculator/idealnyy-ves",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/idealnyy-ves(?:/)?$"
+    },
+    {
+      "source": "/calculator/ideal-vazn",
+      "destination": "/uz/calculator/ideal-vazn",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/ideal-vazn(?:/)?$"
+    },
+    {
+      "source": "/calculator/ideal-weight",
+      "destination": "/ru/calculator/idealnyy-ves",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/ideal-weight(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/idealnyy-ves",
+      "destination": "/uz/calculator/ideal-vazn",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/idealnyy-ves(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/ideal-vazn",
+      "destination": "/ru/calculator/idealnyy-ves",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/ideal-vazn(?:/)?$"
+    },
+    {
+      "source": "/calculator/bzhu",
+      "destination": "/ru/calculator/bzhu",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/bzhu(?:/)?$"
+    },
+    {
+      "source": "/calculator/oyu",
+      "destination": "/uz/calculator/oyu",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/oyu(?:/)?$"
+    },
+    {
+      "source": "/calculator/macros",
+      "destination": "/ru/calculator/bzhu",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/macros(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/bzhu",
+      "destination": "/uz/calculator/oyu",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/bzhu(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/oyu",
+      "destination": "/ru/calculator/bzhu",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/oyu(?:/)?$"
+    },
+    {
+      "source": "/calculator/beremennost",
+      "destination": "/ru/calculator/beremennost",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/beremennost(?:/)?$"
+    },
+    {
+      "source": "/calculator/homiladorlik",
+      "destination": "/uz/calculator/homiladorlik",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/homiladorlik(?:/)?$"
+    },
+    {
+      "source": "/calculator/pregnancy",
+      "destination": "/ru/calculator/beremennost",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/pregnancy(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/beremennost",
+      "destination": "/uz/calculator/homiladorlik",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/beremennost(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/homiladorlik",
+      "destination": "/ru/calculator/beremennost",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/homiladorlik(?:/)?$"
+    },
+    {
+      "source": "/calculator/ovulyatsiya",
+      "destination": "/ru/calculator/ovulyatsiya",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/ovulyatsiya(?:/)?$"
+    },
+    {
+      "source": "/calculator/ovulyatsiya-kalkulyatori",
+      "destination": "/uz/calculator/ovulyatsiya-kalkulyatori",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/ovulyatsiya-kalkulyatori(?:/)?$"
+    },
+    {
+      "source": "/calculator/ovulation",
+      "destination": "/ru/calculator/ovulyatsiya",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/ovulation(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/ovulyatsiya",
+      "destination": "/uz/calculator/ovulyatsiya-kalkulyatori",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/ovulyatsiya(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/ovulyatsiya-kalkulyatori",
+      "destination": "/ru/calculator/ovulyatsiya",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/ovulyatsiya-kalkulyatori(?:/)?$"
+    },
+    {
+      "source": "/calculator/stoimost-obucheniya",
+      "destination": "/ru/calculator/stoimost-obucheniya",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/stoimost-obucheniya(?:/)?$"
+    },
+    {
+      "source": "/calculator/oqish-narxi",
+      "destination": "/uz/calculator/oqish-narxi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/oqish-narxi(?:/)?$"
+    },
+    {
+      "source": "/calculator/tuition",
+      "destination": "/ru/calculator/stoimost-obucheniya",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/tuition(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/stoimost-obucheniya",
+      "destination": "/uz/calculator/oqish-narxi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/stoimost-obucheniya(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/oqish-narxi",
+      "destination": "/ru/calculator/stoimost-obucheniya",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/oqish-narxi(?:/)?$"
+    },
+    {
+      "source": "/calculator/obrazovatelnyy-kredit",
+      "destination": "/ru/calculator/obrazovatelnyy-kredit",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/obrazovatelnyy-kredit(?:/)?$"
+    },
+    {
+      "source": "/calculator/talim-krediti",
+      "destination": "/uz/calculator/talim-krediti",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/talim-krediti(?:/)?$"
+    },
+    {
+      "source": "/calculator/education-loan",
+      "destination": "/ru/calculator/obrazovatelnyy-kredit",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/education-loan(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/obrazovatelnyy-kredit",
+      "destination": "/uz/calculator/talim-krediti",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/obrazovatelnyy-kredit(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/talim-krediti",
+      "destination": "/ru/calculator/obrazovatelnyy-kredit",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/talim-krediti(?:/)?$"
+    },
+    {
+      "source": "/calculator/gpa",
+      "destination": "/ru/calculator/gpa",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/gpa(?:/)?$"
+    },
+    {
+      "source": "/calculator/zakat",
+      "destination": "/ru/calculator/zakat",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/zakat(?:/)?$"
+    },
+    {
+      "source": "/calculator/zakot",
+      "destination": "/uz/calculator/zakot",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/zakot(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/zakat",
+      "destination": "/uz/calculator/zakot",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/zakat(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/zakot",
+      "destination": "/ru/calculator/zakat",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/zakot(?:/)?$"
+    },
+    {
+      "source": "/calculator/fitr-sadaka",
+      "destination": "/ru/calculator/fitr-sadaka",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/fitr-sadaka(?:/)?$"
+    },
+    {
+      "source": "/calculator/fitr-sadaqa",
+      "destination": "/uz/calculator/fitr-sadaqa",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/fitr-sadaqa(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/fitr-sadaka",
+      "destination": "/uz/calculator/fitr-sadaqa",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/fitr-sadaka(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/fitr-sadaqa",
+      "destination": "/ru/calculator/fitr-sadaka",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/fitr-sadaqa(?:/)?$"
+    },
+    {
+      "source": "/calculator/fidiya-sadaka",
+      "destination": "/ru/calculator/fidiya-sadaka",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/fidiya-sadaka(?:/)?$"
+    },
+    {
+      "source": "/calculator/fidiya-sadaqa",
+      "destination": "/uz/calculator/fidiya-sadaqa",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/fidiya-sadaqa(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/fidiya-sadaka",
+      "destination": "/uz/calculator/fidiya-sadaqa",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/fidiya-sadaka(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/fidiya-sadaqa",
+      "destination": "/ru/calculator/fidiya-sadaka",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/fidiya-sadaqa(?:/)?$"
+    },
+    {
+      "source": "/calculator/kurban",
+      "destination": "/ru/calculator/kurban",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/kurban(?:/)?$"
+    },
+    {
+      "source": "/calculator/qurbon",
+      "destination": "/uz/calculator/qurbon",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/qurbon(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/kurban",
+      "destination": "/uz/calculator/qurbon",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/kurban(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/qurbon",
+      "destination": "/ru/calculator/kurban",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/qurbon(?:/)?$"
+    },
+    {
+      "source": "/calculator/protsenty",
+      "destination": "/ru/calculator/protsenty",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/protsenty(?:/)?$"
+    },
+    {
+      "source": "/calculator/foiz",
+      "destination": "/uz/calculator/foiz",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/foiz(?:/)?$"
+    },
+    {
+      "source": "/calculator/percentage",
+      "destination": "/ru/calculator/protsenty",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/percentage(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/protsenty",
+      "destination": "/uz/calculator/foiz",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/protsenty(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/foiz",
+      "destination": "/ru/calculator/protsenty",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/foiz(?:/)?$"
+    },
+    {
+      "source": "/calculator/skidki",
+      "destination": "/ru/calculator/skidki",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/skidki(?:/)?$"
+    },
+    {
+      "source": "/calculator/chegirma",
+      "destination": "/uz/calculator/chegirma",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/chegirma(?:/)?$"
+    },
+    {
+      "source": "/calculator/discount",
+      "destination": "/ru/calculator/skidki",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/discount(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/skidki",
+      "destination": "/uz/calculator/chegirma",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/skidki(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/chegirma",
+      "destination": "/ru/calculator/skidki",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/chegirma(?:/)?$"
+    },
+    {
+      "source": "/calculator/kalkulyator-dat",
+      "destination": "/ru/calculator/kalkulyator-dat",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/kalkulyator-dat(?:/)?$"
+    },
+    {
+      "source": "/calculator/sana-kalkulyatori",
+      "destination": "/uz/calculator/sana-kalkulyatori",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/sana-kalkulyatori(?:/)?$"
+    },
+    {
+      "source": "/calculator/date-calc",
+      "destination": "/ru/calculator/kalkulyator-dat",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/date-calc(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/kalkulyator-dat",
+      "destination": "/uz/calculator/sana-kalkulyatori",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/kalkulyator-dat(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/sana-kalkulyatori",
+      "destination": "/ru/calculator/kalkulyator-dat",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/sana-kalkulyatori(?:/)?$"
+    },
+    {
+      "source": "/calculator/ploshchad",
+      "destination": "/ru/calculator/ploshchad",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/ploshchad(?:/)?$"
+    },
+    {
+      "source": "/calculator/maydon",
+      "destination": "/uz/calculator/maydon",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/maydon(?:/)?$"
+    },
+    {
+      "source": "/calculator/area",
+      "destination": "/ru/calculator/ploshchad",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/area(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/ploshchad",
+      "destination": "/uz/calculator/maydon",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/ploshchad(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/maydon",
+      "destination": "/ru/calculator/ploshchad",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/maydon(?:/)?$"
+    },
+    {
+      "source": "/calculator/konverter-edinits",
+      "destination": "/ru/calculator/konverter-edinits",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/konverter-edinits(?:/)?$"
+    },
+    {
+      "source": "/calculator/birlik-konvertori",
+      "destination": "/uz/calculator/birlik-konvertori",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/birlik-konvertori(?:/)?$"
+    },
+    {
+      "source": "/calculator/unit-converter",
+      "destination": "/ru/calculator/konverter-edinits",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/unit-converter(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/konverter-edinits",
+      "destination": "/uz/calculator/birlik-konvertori",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/konverter-edinits(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/birlik-konvertori",
+      "destination": "/ru/calculator/konverter-edinits",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/birlik-konvertori(?:/)?$"
+    },
+    {
+      "source": "/calculator/chislo-propisyu",
+      "destination": "/ru/calculator/chislo-propisyu",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/chislo-propisyu(?:/)?$"
+    },
+    {
+      "source": "/calculator/sonni-soz-bilan",
+      "destination": "/uz/calculator/sonni-soz-bilan",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/sonni-soz-bilan(?:/)?$"
+    },
+    {
+      "source": "/calculator/number-to-words",
+      "destination": "/ru/calculator/chislo-propisyu",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/number-to-words(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/chislo-propisyu",
+      "destination": "/uz/calculator/sonni-soz-bilan",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/chislo-propisyu(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/sonni-soz-bilan",
+      "destination": "/ru/calculator/chislo-propisyu",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/sonni-soz-bilan(?:/)?$"
+    },
+    {
+      "source": "/calculator/vozrast",
+      "destination": "/ru/calculator/vozrast",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/vozrast(?:/)?$"
+    },
+    {
+      "source": "/calculator/yosh",
+      "destination": "/uz/calculator/yosh",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/yosh(?:/)?$"
+    },
+    {
+      "source": "/calculator/age",
+      "destination": "/ru/calculator/vozrast",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/age(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/vozrast",
+      "destination": "/uz/calculator/yosh",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/vozrast(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/yosh",
+      "destination": "/ru/calculator/vozrast",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/yosh(?:/)?$"
+    },
+    {
+      "source": "/calculator/generator-chisel",
+      "destination": "/ru/calculator/generator-chisel",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/generator-chisel(?:/)?$"
+    },
+    {
+      "source": "/calculator/son-generatori",
+      "destination": "/uz/calculator/son-generatori",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/son-generatori(?:/)?$"
+    },
+    {
+      "source": "/calculator/random",
+      "destination": "/ru/calculator/generator-chisel",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/random(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/generator-chisel",
+      "destination": "/uz/calculator/son-generatori",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/generator-chisel(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/son-generatori",
+      "destination": "/ru/calculator/generator-chisel",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/son-generatori(?:/)?$"
+    },
+    {
+      "source": "/calculator/kalkulyator-onlayn",
+      "destination": "/ru/calculator/kalkulyator-onlayn",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/kalkulyator-onlayn(?:/)?$"
+    },
+    {
+      "source": "/calculator/onlayn-kalkulyator",
+      "destination": "/uz/calculator/onlayn-kalkulyator",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/onlayn-kalkulyator(?:/)?$"
+    },
+    {
+      "source": "/calculator/basic-calculator",
+      "destination": "/ru/calculator/kalkulyator-onlayn",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/basic-calculator(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/kalkulyator-onlayn",
+      "destination": "/uz/calculator/onlayn-kalkulyator",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/kalkulyator-onlayn(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/onlayn-kalkulyator",
+      "destination": "/ru/calculator/kalkulyator-onlayn",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/onlayn-kalkulyator(?:/)?$"
+    },
+    {
+      "source": "/calculator/pasportnye-sbory",
+      "destination": "/ru/calculator/pasportnye-sbory",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/pasportnye-sbory(?:/)?$"
+    },
+    {
+      "source": "/calculator/pasport-yigimlari",
+      "destination": "/uz/calculator/pasport-yigimlari",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/pasport-yigimlari(?:/)?$"
+    },
+    {
+      "source": "/calculator/passport-fees",
+      "destination": "/ru/calculator/pasportnye-sbory",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/passport-fees(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/pasportnye-sbory",
+      "destination": "/uz/calculator/pasport-yigimlari",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/pasportnye-sbory(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/pasport-yigimlari",
+      "destination": "/ru/calculator/pasportnye-sbory",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/pasport-yigimlari(?:/)?$"
+    },
+    {
+      "source": "/calculator/gosposhliny",
+      "destination": "/ru/calculator/gosposhliny",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/gosposhliny(?:/)?$"
+    },
+    {
+      "source": "/calculator/davlat-boji",
+      "destination": "/uz/calculator/davlat-boji",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/davlat-boji(?:/)?$"
+    },
+    {
+      "source": "/calculator/state-duties",
+      "destination": "/ru/calculator/gosposhliny",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/state-duties(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/gosposhliny",
+      "destination": "/uz/calculator/davlat-boji",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/gosposhliny(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/davlat-boji",
+      "destination": "/ru/calculator/gosposhliny",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/davlat-boji(?:/)?$"
+    },
+    {
+      "source": "/calculator/svadba",
+      "destination": "/ru/calculator/svadba",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/svadba(?:/)?$"
+    },
+    {
+      "source": "/calculator/toy",
+      "destination": "/uz/calculator/toy",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/toy(?:/)?$"
+    },
+    {
+      "source": "/calculator/wedding",
+      "destination": "/ru/calculator/svadba",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/wedding(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/svadba",
+      "destination": "/uz/calculator/toy",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/svadba(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/toy",
+      "destination": "/ru/calculator/svadba",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/toy(?:/)?$"
+    },
+    {
+      "source": "/calculator/stoimost-vizy",
+      "destination": "/ru/calculator/stoimost-vizy",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/stoimost-vizy(?:/)?$"
+    },
+    {
+      "source": "/calculator/viza-narxi",
+      "destination": "/uz/calculator/viza-narxi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/viza-narxi(?:/)?$"
+    },
+    {
+      "source": "/calculator/visa-cost",
+      "destination": "/ru/calculator/stoimost-vizy",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/visa-cost(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/stoimost-vizy",
+      "destination": "/uz/calculator/viza-narxi",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/stoimost-vizy(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/viza-narxi",
+      "destination": "/ru/calculator/stoimost-vizy",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/viza-narxi(?:/)?$"
+    },
+    {
+      "source": "/calculator/brv",
+      "destination": "/ru/calculator/brv",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/brv(?:/)?$"
+    },
+    {
+      "source": "/calculator/bhm",
+      "destination": "/uz/calculator/bhm",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/calculator/bhm(?:/)?$"
+    },
+    {
+      "source": "/uz/calculator/brv",
+      "destination": "/uz/calculator/bhm",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/uz/calculator/brv(?:/)?$"
+    },
+    {
+      "source": "/ru/calculator/bhm",
+      "destination": "/ru/calculator/brv",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/ru/calculator/bhm(?:/)?$"
+    },
+    {
+      "source": "/about",
+      "destination": "/ru/about",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/about(?:/)?$"
+    },
+    {
+      "source": "/contact",
+      "destination": "/ru/contact",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/contact(?:/)?$"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/ru/privacy",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/privacy(?:/)?$"
+    },
+    {
+      "source": "/terms",
+      "destination": "/ru/terms",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/terms(?:/)?$"
+    },
+    {
+      "source": "/updates",
+      "destination": "/ru/updates",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/updates(?:/)?$"
+    },
+    {
+      "source": "/methodology",
+      "destination": "/ru/methodology",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/methodology(?:/)?$"
+    },
+    {
+      "source": "/category/:id",
+      "destination": "/ru/category/:id",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/category(?:/([^/]+?))(?:/)?$"
+    },
+    {
+      "source": "/author/:id",
+      "destination": "/ru/author/:id",
+      "statusCode": 301,
+      "regex": "^(?!/_next)/author(?:/([^/]+?))(?:/)?$"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000; includeSubDomains"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-XSS-Protection",
+          "value": "1; mode=block"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com https://pagead2.googlesyndication.com https://tpc.googlesyndication.com https://googleads.g.doubleclick.net https://adservice.google.com https://www.googletagservices.com https://securepubads.g.doubleclick.net https://fundingchoicesmessages.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://cbu.uz https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com https://stats.g.doubleclick.net https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://securepubads.g.doubleclick.net https://adservice.google.com https://csi.gstatic.com https://www.google.com https://fundingchoicesmessages.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google; font-src 'self' data:; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com https://fundingchoicesmessages.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google; worker-src 'self' blob:"
+        }
+      ],
+      "regex": "^(?:/(.*))(?:/)?$"
+    }
+  ],
+  "onMatchHeaders": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/[locale]",
+      "regex": "^/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPlocale": "nxtPlocale"
+      },
+      "namedRegex": "^/(?<nxtPlocale>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/[locale]/about",
+      "regex": "^/([^/]+?)/about(?:/)?$",
+      "routeKeys": {
+        "nxtPlocale": "nxtPlocale"
+      },
+      "namedRegex": "^/(?<nxtPlocale>[^/]+?)/about(?:/)?$"
+    },
+    {
+      "page": "/[locale]/author/[slug]",
+      "regex": "^/([^/]+?)/author/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPlocale": "nxtPlocale",
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/(?<nxtPlocale>[^/]+?)/author/(?<nxtPslug>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/[locale]/calculator/[slug]",
+      "regex": "^/([^/]+?)/calculator/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPlocale": "nxtPlocale",
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/(?<nxtPlocale>[^/]+?)/calculator/(?<nxtPslug>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/[locale]/calculator/[slug]/opengraph-image",
+      "regex": "^/([^/]+?)/calculator/([^/]+?)/opengraph\\-image(?:/)?$",
+      "routeKeys": {
+        "nxtPlocale": "nxtPlocale",
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/(?<nxtPlocale>[^/]+?)/calculator/(?<nxtPslug>[^/]+?)/opengraph\\-image(?:/)?$"
+    },
+    {
+      "page": "/[locale]/category/[id]",
+      "regex": "^/([^/]+?)/category/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPlocale": "nxtPlocale",
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/(?<nxtPlocale>[^/]+?)/category/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/[locale]/contact",
+      "regex": "^/([^/]+?)/contact(?:/)?$",
+      "routeKeys": {
+        "nxtPlocale": "nxtPlocale"
+      },
+      "namedRegex": "^/(?<nxtPlocale>[^/]+?)/contact(?:/)?$"
+    },
+    {
+      "page": "/[locale]/methodology",
+      "regex": "^/([^/]+?)/methodology(?:/)?$",
+      "routeKeys": {
+        "nxtPlocale": "nxtPlocale"
+      },
+      "namedRegex": "^/(?<nxtPlocale>[^/]+?)/methodology(?:/)?$"
+    },
+    {
+      "page": "/[locale]/opengraph-image",
+      "regex": "^/([^/]+?)/opengraph\\-image(?:/)?$",
+      "routeKeys": {
+        "nxtPlocale": "nxtPlocale"
+      },
+      "namedRegex": "^/(?<nxtPlocale>[^/]+?)/opengraph\\-image(?:/)?$"
+    },
+    {
+      "page": "/[locale]/privacy",
+      "regex": "^/([^/]+?)/privacy(?:/)?$",
+      "routeKeys": {
+        "nxtPlocale": "nxtPlocale"
+      },
+      "namedRegex": "^/(?<nxtPlocale>[^/]+?)/privacy(?:/)?$"
+    },
+    {
+      "page": "/[locale]/terms",
+      "regex": "^/([^/]+?)/terms(?:/)?$",
+      "routeKeys": {
+        "nxtPlocale": "nxtPlocale"
+      },
+      "namedRegex": "^/(?<nxtPlocale>[^/]+?)/terms(?:/)?$"
+    },
+    {
+      "page": "/[locale]/updates",
+      "regex": "^/([^/]+?)/updates(?:/)?$",
+      "routeKeys": {
+        "nxtPlocale": "nxtPlocale"
+      },
+      "namedRegex": "^/(?<nxtPlocale>[^/]+?)/updates(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/api/exchange-rates",
+      "regex": "^/api/exchange\\-rates(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/exchange\\-rates(?:/)?$"
+    },
+    {
+      "page": "/api/iap-telemetry",
+      "regex": "^/api/iap\\-telemetry(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/iap\\-telemetry(?:/)?$"
+    },
+    {
+      "page": "/api/indexnow",
+      "regex": "^/api/indexnow(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/indexnow(?:/)?$"
+    },
+    {
+      "page": "/api/telegram/webhook",
+      "regex": "^/api/telegram/webhook(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/telegram/webhook(?:/)?$"
+    },
+    {
+      "page": "/favicon.ico",
+      "regex": "^/favicon\\.ico(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/favicon\\.ico(?:/)?$"
+    },
+    {
+      "page": "/robots.txt",
+      "regex": "^/robots\\.txt(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/robots\\.txt(?:/)?$"
+    },
+    {
+      "page": "/sitemap.xml",
+      "regex": "^/sitemap\\.xml(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/sitemap\\.xml(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}
