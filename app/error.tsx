@@ -30,7 +30,7 @@ export default function GlobalError({
           </p>
           <button
             onClick={reset}
-            className="rounded-lg bg-emerald-600 px-6 py-3 font-medium text-white transition-colors hover:bg-emerald-700"
+            className="rounded-lg bg-emerald-700 px-6 py-3 font-medium text-white transition-colors hover:bg-emerald-800"
           >
             Попробовать снова
           </button>

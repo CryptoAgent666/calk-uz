@@ -37,7 +37,7 @@ export default function FidiyaSadakaCalculator() {
           <CardHeader><CardTitle className="text-lg">{t.results}</CardTitle></CardHeader>
           <CardContent className="space-y-3">
             <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.costPerDay}</span><span>{formatCurrency(result.costPerDay, 'UZS', locale)}</span></div>
-            <div className="border-t pt-3 flex justify-between font-bold text-lg"><span>{t.totalAmount}</span><span className="text-primary">{formatCurrency(result.totalAmount, 'UZS', locale)}</span></div>
+            <div className="border-t pt-3 flex flex-wrap justify-between gap-x-3 font-bold text-lg [&>:last-child]:ml-auto"><span>{t.totalAmount}</span><span className="text-primary">{formatCurrency(result.totalAmount, 'UZS', locale)}</span></div>
           </CardContent>
         </Card>
       )}

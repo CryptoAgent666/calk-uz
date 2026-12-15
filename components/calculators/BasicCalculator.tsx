@@ -122,7 +122,7 @@ export default function BasicCalculator() {
   }, [press])
 
   return (
-    <div ref={rootRef} tabIndex={0} className="mx-auto max-w-sm outline-none" aria-label={uz ? 'Kalkulyator' : 'Калькулятор'}>
+    <div ref={rootRef} tabIndex={0} className="mx-auto max-w-sm rounded-2xl outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50" aria-label={uz ? 'Kalkulyator' : 'Калькулятор'}>
       <div className="rounded-2xl bg-muted/40 border border-border p-4 mb-3 min-h-[96px] flex flex-col items-end justify-end">
         <div className="text-sm text-muted-foreground min-h-[20px] break-all text-right" aria-live="polite">
           {error ? (uz ? 'Xato ifoda' : 'Ошибка в выражении') : preview && `= ${preview}`}
@@ -137,7 +137,7 @@ export default function BasicCalculator() {
             key={k.label}
             type="button"
             onClick={() => press(k.value)}
-            className={`h-14 rounded-xl text-xl font-medium transition-colors active:scale-95 ${
+            className={`h-14 rounded-xl text-xl transition-colors active:scale-95 ${k.kind === 'op' ? 'font-bold' : 'font-medium'} ${
               k.kind === 'eq'
                 ? 'bg-primary text-primary-foreground hover:bg-primary/90'
                 : k.kind === 'op'

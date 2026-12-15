@@ -79,7 +79,7 @@ export default function SeveranceCalculator() {
                 <span>{formatCurrency(result.vacationCompensation, 'UZS', locale)}</span>
               </div>
             )}
-            <div className="border-t pt-3 flex justify-between font-bold text-lg">
+            <div className="border-t pt-3 flex flex-wrap justify-between gap-x-3 font-bold text-lg [&>:last-child]:ml-auto">
               <span>{t.totalPayout}</span>
               <span className="text-primary">{formatCurrency(result.totalPayout, 'UZS', locale)}</span>
             </div>

@@ -36,7 +36,7 @@ export default function PregnancyCalculator() {
         <Card className="border-primary/20">
           <CardHeader><CardTitle className="text-lg">{t.results}</CardTitle></CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between gap-3 font-bold text-lg"><span>{t.dueDate}</span><span className="text-primary">{formatDate(result.dueDate)}</span></div>
+            <div className="flex flex-wrap justify-between gap-x-3 font-bold text-lg [&>:last-child]:ml-auto"><span>{t.dueDate}</span><span className="text-primary">{formatDate(result.dueDate)}</span></div>
             <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.conception}</span><span>{formatDate(result.conceptionDate)}</span></div>
             <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.currentWeek}</span><span>{result.currentWeek} {locale === 'uz' ? 'hafta' : 'нед.'} {result.currentDay} {locale === 'uz' ? 'kun' : 'дн.'}</span></div>
             <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.trimester}</span><Badge variant="secondary">{result.trimester}</Badge></div>

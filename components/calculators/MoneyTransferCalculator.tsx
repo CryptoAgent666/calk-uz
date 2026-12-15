@@ -111,7 +111,7 @@ export default function MoneyTransferCalculator() {
             <p className="text-xs text-destructive">{t.error}</p>
           )}
           {usingFallback && !loading && (
-            <p className="text-xs text-amber-600">{t.fallbackWarning}</p>
+            <p className="text-xs text-amber-700 dark:text-amber-400">{t.fallbackWarning}</p>
           )}
         </CardContent>
       </Card>
@@ -130,7 +130,7 @@ export default function MoneyTransferCalculator() {
               <span className="text-muted-foreground">{t.feeAmount} ({formatDecimal(result.feePercent, 2, 0)}%)</span>
               <span className="text-destructive">−{usd(result.fee)}</span>
             </div>
-            <div className="border-t pt-3 flex justify-between font-bold text-lg">
+            <div className="border-t pt-3 flex flex-wrap justify-between gap-x-3 font-bold text-lg [&>:last-child]:ml-auto">
               <span>{t.receiveAmount}</span>
               <span className="text-primary">{formatCurrency(result.receiveAmount, 'UZS', locale)}</span>
             </div>

@@ -234,7 +234,7 @@ export default function LandTaxCalculator() {
             )}
             {row(t.coefLabel, `× ${fmt(result.coefficient)}`)}
             {!result.coefficientInRange && <p className="text-xs text-destructive">{t.outOfRange}</p>}
-            <div className="border-t pt-3 flex justify-between font-bold text-lg">
+            <div className="border-t pt-3 flex flex-wrap justify-between gap-x-3 font-bold text-lg [&>:last-child]:ml-auto">
               <span>{t.annualTax}</span>
               <span className="text-primary">{money(result.annualTax)}</span>
             </div>

@@ -67,7 +67,7 @@ export default function SelfEmployedCalculator() {
               <span className="text-muted-foreground">{t.monthly}</span>
               <span>{formatCurrency(result.taxAmount / 12, 'UZS', locale)}</span>
             </div>
-            <div className="border-t pt-3 flex justify-between font-bold text-lg">
+            <div className="border-t pt-3 flex flex-wrap justify-between gap-x-3 font-bold text-lg [&>:last-child]:ml-auto">
               <span>{t.netIncome}</span>
               <span className="text-primary">{formatCurrency(result.netIncome, 'UZS', locale)}</span>
             </div>

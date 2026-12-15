@@ -52,7 +52,7 @@ export default function RenovationCalculator() {
             <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.perM2}</span><span>{formatCurrency(result.pricePerM2, 'UZS', locale)}</span></div>
             <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.materials}</span><span>{formatCurrency(result.materialsCost, 'UZS', locale)}</span></div>
             <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.labor}</span><span>{formatCurrency(result.laborCost, 'UZS', locale)}</span></div>
-            <div className="border-t pt-3 flex justify-between font-bold text-lg"><span>{t.total}</span><span className="text-primary">{formatCurrency(result.totalCost, 'UZS', locale)}</span></div>
+            <div className="border-t pt-3 flex flex-wrap justify-between gap-x-3 font-bold text-lg [&>:last-child]:ml-auto"><span>{t.total}</span><span className="text-primary">{formatCurrency(result.totalCost, 'UZS', locale)}</span></div>
           </CardContent>
         </Card>
       )}

@@ -132,7 +132,7 @@ export default function CurrencyConverterCalculator() {
               {t.rate}: 1 {currency} = {formatNumber(result.rate, locale)} UZS
             </p>
             {result.diff && result.diff !== '0' && (
-              <p className={`text-xs mt-1 ${parseFloat(result.diff) > 0 ? 'text-green-600' : 'text-destructive'}`}>
+              <p className={`text-xs mt-1 ${parseFloat(result.diff) > 0 ? 'text-green-700 dark:text-green-400' : 'text-destructive'}`}>
                 {t.change}: {parseFloat(result.diff) > 0 ? '+' : ''}{formatNumber(parseFloat(result.diff) || 0, locale)} UZS
               </p>
             )}

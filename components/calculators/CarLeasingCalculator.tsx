@@ -69,7 +69,7 @@ export default function CarLeasingCalculator() {
       </Card>
 
       {result && (
-        <div className="grid grid-cols-2 gap-4">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">
           <Card className="border-primary/30">
             <CardContent className="pt-4 text-center">
               <p className="text-sm text-muted-foreground">{t.monthlyPayment}</p>

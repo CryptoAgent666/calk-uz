@@ -102,9 +102,9 @@ export default function EarlyRepaymentCalculator() {
             <CardTitle className="text-lg">{t.results}</CardTitle>
           </CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between gap-3 font-bold text-lg">
+            <div className="flex flex-wrap justify-between gap-x-3 font-bold text-lg [&>:last-child]:ml-auto">
               <span className="text-muted-foreground">{t.savedInterest}</span>
-              <span className="text-green-600">{formatCurrency(result.savedInterest, 'UZS', locale)}</span>
+              <span className="text-green-700 dark:text-green-400">{formatCurrency(result.savedInterest, 'UZS', locale)}</span>
             </div>
             <div className="flex justify-between gap-3">
               <span className="text-muted-foreground">{t.newTerm}</span>

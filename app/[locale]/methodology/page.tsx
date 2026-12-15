@@ -299,7 +299,7 @@ export default async function MethodologyPage({
                     : "Многоэтапная проверка перед публикацией"}
                 </li>
               </ol>
-              <p className="text-sm font-medium text-emerald-600 dark:text-emerald-400">
+              <p className="text-sm font-medium text-emerald-700 dark:text-emerald-400">
                 {t("methodology_verification_date")}
               </p>
             </div>

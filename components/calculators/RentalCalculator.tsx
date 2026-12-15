@@ -128,7 +128,7 @@ export default function RentalCalculator() {
           <CardContent className="space-y-3">
             <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.monthlyTotal}</span><span>{formatCurrency(result.monthlyTotal, 'UZS', locale)}</span></div>
             <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.depositAmount}</span><span>{formatCurrency(result.depositAmount, 'UZS', locale)}</span></div>
-            <div className="border-t pt-3 flex justify-between font-bold text-lg"><span>{t.annualTotal}</span><span className="text-primary">{formatCurrency(result.annualTotal, 'UZS', locale)}</span></div>
+            <div className="border-t pt-3 flex flex-wrap justify-between gap-x-3 font-bold text-lg [&>:last-child]:ml-auto"><span>{t.annualTotal}</span><span className="text-primary">{formatCurrency(result.annualTotal, 'UZS', locale)}</span></div>
           </CardContent>
         </Card>
       )}

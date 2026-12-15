@@ -88,7 +88,7 @@ export default function CompoundInterestCalculator() {
           <Card>
             <CardContent className="pt-4 text-center">
               <p className="text-sm text-muted-foreground">{t.totalInterest}</p>
-              <p className="text-xl font-bold text-green-600 mt-1">{formatCurrency(result.totalInterest, 'UZS', locale)}</p>
+              <p className="text-xl font-bold text-green-700 dark:text-green-400 mt-1">{formatCurrency(result.totalInterest, 'UZS', locale)}</p>
             </CardContent>
           </Card>
           <Card>

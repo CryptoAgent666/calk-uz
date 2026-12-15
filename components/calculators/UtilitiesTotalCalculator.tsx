@@ -123,7 +123,7 @@ export default function UtilitiesTotalCalculator() {
             <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.waterCost}</span><span>{formatCurrency(result.water.total, 'UZS', locale)}</span></div>
             <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.heatingCost}</span><span>{formatCurrency(result.heating.total, 'UZS', locale)}</span></div>
             <div className="flex justify-between gap-4"><span className="text-muted-foreground">{t.wasteCost} · {result.wastePerPerson.toLocaleString('ru-RU')} {t.perPerson}</span><span>{formatCurrency(result.waste, 'UZS', locale)}</span></div>
-            <div className="border-t pt-3 flex justify-between font-bold text-lg">
+            <div className="border-t pt-3 flex flex-wrap justify-between gap-x-3 font-bold text-lg [&>:last-child]:ml-auto">
               <span>{t.grandTotal}</span><span className="text-primary">{formatCurrency(result.grandTotal, 'UZS', locale)}</span>
             </div>
           </CardContent>

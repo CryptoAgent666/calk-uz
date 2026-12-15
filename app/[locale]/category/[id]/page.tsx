@@ -271,7 +271,7 @@ export default async function CategoryPage({
                         />
                       </div>
                       <div className="min-w-0 flex-1">
-                        <p className="text-sm font-medium truncate group-hover:text-primary transition-colors">
+                        <p className="text-sm font-medium line-clamp-2 group-hover:text-primary transition-colors">
                           {otherName}
                         </p>
                       </div>

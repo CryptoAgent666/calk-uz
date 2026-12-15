@@ -79,7 +79,7 @@ export default function FuelConsumptionCalculator() {
             <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.totalFuel}</span><span>{formatDecimal(result.totalFuelLiters, 1)} {unit}</span></div>
             <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.fuelPrice}</span><span>{formatCurrency(result.fuelPricePerLiter, 'UZS', locale)}/{unit}</span></div>
             <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.costPerKm}</span><span>{formatCurrency(result.costPerKm, 'UZS', locale)}</span></div>
-            <div className="border-t pt-3 flex justify-between font-bold text-lg">
+            <div className="border-t pt-3 flex flex-wrap justify-between gap-x-3 font-bold text-lg [&>:last-child]:ml-auto">
               <span>{t.totalCost}</span>
               <span className="text-primary">{formatCurrency(result.totalCost, 'UZS', locale)}</span>
             </div>

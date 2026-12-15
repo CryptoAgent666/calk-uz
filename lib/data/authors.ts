@@ -43,6 +43,8 @@ export interface Author {
   projects: { name: string; url: string; descriptionRu: string; descriptionUz: string }[]
   timeline: AuthorTimelineItem[]
   imagePath: string
+  /** Квадратная миниатюра 128×128 для плашек 48–64 px (полное фото весит 25 КБ). */
+  avatarPath?: string
 }
 
 export const AUTHORS: Author[] = [
@@ -219,6 +221,7 @@ export const AUTHORS: Author[] = [
       },
     ],
     imagePath: '/og/author-konstantin.jpg',
+    avatarPath: '/og/author-konstantin-128.webp',
   },
 ]
 

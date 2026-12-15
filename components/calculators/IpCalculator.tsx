@@ -47,7 +47,7 @@ export default function IpCalculator() {
             <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.socialTax}</span><span>{formatCurrency(result.socialTax, 'UZS', locale)}</span></div>
             <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.inps}</span><span>{formatCurrency(result.inps, 'UZS', locale)}</span></div>
             <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.totalBurden}</span><span className="text-destructive">{formatCurrency(result.totalTaxBurden, 'UZS', locale)}</span></div>
-            <div className="border-t pt-3 flex justify-between font-bold text-lg"><span>{t.netIncome}</span><span className="text-primary">{formatCurrency(result.netIncome, 'UZS', locale)}</span></div>
+            <div className="border-t pt-3 flex flex-wrap justify-between gap-x-3 font-bold text-lg [&>:last-child]:ml-auto"><span>{t.netIncome}</span><span className="text-primary">{formatCurrency(result.netIncome, 'UZS', locale)}</span></div>
             <div className="text-center pt-2"><Badge variant="secondary">{t.effectiveRate}: {formatDecimal(result.effectiveTaxRate, 1)}%</Badge></div>
           </CardContent>
         </Card>

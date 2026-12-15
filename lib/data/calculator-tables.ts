@@ -11,7 +11,8 @@ import { BANKS } from "@/lib/constants/banks"
  */
 const pct = (rate: number): string => {
   const value = Math.round(rate * 10000) / 100
-  return `${value % 1 === 0 ? value.toFixed(0) : value.toString()}%`
+  // Десятичная запятая и в RU, и в UZ: «0,95%», не «0.95%».
+  return `${value % 1 === 0 ? value.toFixed(0) : value.toString().replace('.', ',')}%`
 }
 
 export interface CalculatorTable {
@@ -105,8 +106,8 @@ const CREDIT_TABLES: CalculatorTable[] = [
       { ru: "Тип", uz: "Turi" },
     ],
     rows: topBanksByLoan.map((b) => ({
-      ru: [b.name, `${(b.loanRateUzs * 100).toFixed(0)}%`, `${(b.mortgageRate * 100).toFixed(0)}%`, b.stateOwned ? "Гос." : "Частный"],
-      uz: [b.nameUz, `${(b.loanRateUzs * 100).toFixed(0)}%`, `${(b.mortgageRate * 100).toFixed(0)}%`, b.stateOwned ? "Davlat" : "Xususiy"],
+      ru: [b.name, pct(b.loanRateUzs), pct(b.mortgageRate), b.stateOwned ? "Гос." : "Частный"],
+      uz: [b.nameUz, pct(b.loanRateUzs), pct(b.mortgageRate), b.stateOwned ? "Davlat" : "Xususiy"],
     })),
   },
 ]
@@ -122,8 +123,8 @@ const DEPOSIT_TABLES: CalculatorTable[] = [
       { ru: "Тип", uz: "Turi" },
     ],
     rows: topBanksByDeposit.map((b) => ({
-      ru: [b.name, `${(b.depositRateUzs * 100).toFixed(0)}%`, `${(b.depositRateUsd * 100).toFixed(1)}%`, b.stateOwned ? "Гос." : "Частный"],
-      uz: [b.nameUz, `${(b.depositRateUzs * 100).toFixed(0)}%`, `${(b.depositRateUsd * 100).toFixed(1)}%`, b.stateOwned ? "Davlat" : "Xususiy"],
+      ru: [b.name, pct(b.depositRateUzs), pct(b.depositRateUsd), b.stateOwned ? "Гос." : "Частный"],
+      uz: [b.nameUz, pct(b.depositRateUzs), pct(b.depositRateUsd), b.stateOwned ? "Davlat" : "Xususiy"],
     })),
   },
 ]

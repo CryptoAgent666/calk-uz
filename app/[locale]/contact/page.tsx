@@ -193,7 +193,7 @@ export default async function ContactPage({
             <p className="text-sm text-muted-foreground group-hover:text-primary transition-colors">
               info@calk.uz
             </p>
-            <p className="text-xs text-muted-foreground/70 mt-1">
+            <p className="text-xs text-muted-foreground mt-1">
               {isUz ? "Ish kunlari, 1 kun ichida" : "В будни, в течение 1 рабочего дня"}
             </p>
           </div>
@@ -216,7 +216,7 @@ export default async function ContactPage({
             <p className="text-sm text-muted-foreground group-hover:text-primary transition-colors">
               @calkuz_bot
             </p>
-            <p className="text-xs text-muted-foreground/70 mt-1">
+            <p className="text-xs text-muted-foreground mt-1">
               {isUz ? "Tezkor savollar, 9:00–21:00 (UZT)" : "Быстрые вопросы, 9:00–21:00 (UZT)"}
             </p>
           </div>

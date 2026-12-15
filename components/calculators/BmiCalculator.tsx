@@ -31,8 +31,8 @@ export default function BmiCalculator() {
     : { weight: 'Вес (кг)', height: 'Рост (см)', results: 'Результаты', bmi: 'ИМТ', category: 'Категория', healthyRange: 'Здоровый диапазон веса', kg: 'кг' }
 
   const getBmiColor = (key: string) => {
-    if (key === 'normal') return 'text-green-600'
-    if (key === 'underweight' || key === 'overweight') return 'text-yellow-600'
+    if (key === 'normal') return 'text-green-700 dark:text-green-400'
+    if (key === 'underweight' || key === 'overweight') return 'text-yellow-700 dark:text-yellow-400'
     return 'text-destructive'
   }
 

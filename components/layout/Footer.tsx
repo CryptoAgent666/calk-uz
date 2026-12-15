@@ -1,6 +1,6 @@
 import { getTranslations, getLocale } from "next-intl/server"
 import { Link } from "@/i18n/navigation"
-import { Calculator, Mail, Send, Smartphone } from "lucide-react"
+import { Calculator, Mail, Send } from "lucide-react"
 import { CATEGORIES } from "@/lib/data/categories"
 import type { CategoryId } from "@/lib/types/calculator"
 import { PrivacySettings } from "@/components/PrivacySettings"
@@ -229,10 +229,10 @@ export async function Footer() {
                   (на сайте — null). См. комментарий в самом компоненте. */}
               <RemoveAdsFooterLink />
             </ul>
-            <p className="text-xs text-muted-foreground/70 leading-relaxed pt-2">
+            <p className="text-xs text-muted-foreground leading-relaxed pt-2">
               {t("footer_disclaimer")}
             </p>
-            <p className="text-xs text-muted-foreground/50 leading-relaxed pt-1 font-medium">
+            <p className="text-xs text-muted-foreground leading-relaxed pt-1 font-medium">
               {t("footer_not_government")}
             </p>
           </div>
@@ -243,7 +243,7 @@ export async function Footer() {
           <p className="text-sm text-muted-foreground">
             {t("footer_copyright", { year: `2025-${currentYear}` })}
           </p>
-          <div className="flex flex-col sm:flex-row items-center gap-2 text-xs text-muted-foreground/60">
+          <div className="flex flex-col sm:flex-row items-center gap-2 text-xs text-muted-foreground">
             <p>{t("footer_data_verified")}</p>
             <span className="hidden sm:inline">|</span>
             <p>

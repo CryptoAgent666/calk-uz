@@ -63,7 +63,7 @@ export default function WeddingCalculator() {
             <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.transportCost}</span><span>{formatCurrency(result.transportCost, 'UZS', locale)}</span></div>
             <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.invitationsCost}</span><span>{formatCurrency(result.invitationsCost, 'UZS', locale)}</span></div>
             <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.otherCost}</span><span>{formatCurrency(result.otherCost, 'UZS', locale)}</span></div>
-            <div className="border-t pt-3 flex justify-between font-bold text-lg"><span>{t.totalCost}</span><span className="text-primary">{formatCurrency(result.totalCost, 'UZS', locale)}</span></div>
+            <div className="border-t pt-3 flex flex-wrap justify-between gap-x-3 font-bold text-lg [&>:last-child]:ml-auto"><span>{t.totalCost}</span><span className="text-primary">{formatCurrency(result.totalCost, 'UZS', locale)}</span></div>
             <div className="flex justify-between gap-3 text-sm"><span className="text-muted-foreground">{t.costPerGuest}</span><span>{formatCurrency(result.costPerGuest, 'UZS', locale)}</span></div>
           </CardContent>
         </Card>

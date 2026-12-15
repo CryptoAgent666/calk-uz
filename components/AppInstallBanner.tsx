@@ -99,7 +99,7 @@ export function AppInstallBanner() {
           target="_blank"
           rel="noopener noreferrer"
           onClick={dismiss}
-          className="shrink-0 rounded-lg bg-emerald-600 px-3.5 py-2 text-xs font-semibold text-white transition-colors hover:bg-emerald-700"
+          className="shrink-0 rounded-lg bg-emerald-700 px-3.5 py-2 text-xs font-semibold text-white transition-colors hover:bg-emerald-800"
         >
           {uz ? "O'rnatish" : "Установить"}
         </a>

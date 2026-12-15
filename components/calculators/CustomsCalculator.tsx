@@ -5,7 +5,6 @@ import { useLocale } from 'next-intl'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
-import { Switch } from '@/components/ui/switch'
 import { calculateCustomsClearance, type AgeBand } from '@/lib/calculators/customs'
 import { USD_UZS_FALLBACK } from '@/lib/constants/fx'
 import { useCurrencyRates } from '@/lib/hooks/useCurrencyRates'
@@ -109,9 +108,9 @@ export default function CustomsCalculator() {
               <span>{tl.totalCustoms}</span>
               <span className="text-destructive">{formatCurrency(result.totalCustomsCost, 'UZS', locale)}</span>
             </div>
-            <div className="flex justify-between gap-3 font-bold text-lg">
+            <div className="flex flex-wrap justify-between gap-x-3 font-bold text-lg">
               <span>{tl.totalWithCar}</span>
-              <span className="text-primary">{formatCurrency(result.totalWithCarPrice, 'UZS', locale)}</span>
+              <span className="ml-auto text-primary">{formatCurrency(result.totalWithCarPrice, 'UZS', locale)}</span>
             </div>
             <p className="border-t pt-3 text-xs text-muted-foreground">
               {isLiveRate ? tl.rateLive : tl.rateFallback}: 1 USD ={' '}

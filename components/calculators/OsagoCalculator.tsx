@@ -71,7 +71,7 @@ export default function OsagoCalculator() {
           <CardContent className="space-y-3">
             <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.baseTariff}</span><span>{formatCurrency(result.baseTariff, 'UZS', locale)}</span></div>
             <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.historyCoeff}</span><span>{result.historyCoeff}</span></div>
-            <div className="border-t pt-3 flex justify-between font-bold text-lg">
+            <div className="border-t pt-3 flex flex-wrap justify-between gap-x-3 font-bold text-lg [&>:last-child]:ml-auto">
               <span>{t.annualPremium}</span>
               <span className="text-primary">{formatCurrency(result.annualPremium, 'UZS', locale)}</span>
             </div>

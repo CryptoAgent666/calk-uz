@@ -112,7 +112,7 @@ export default function SalaryCalculator() {
             <div className="border-t pt-3">
               <ResultRow label={t.net} value={result.netSalary} locale={locale} highlight />
             </div>
-            <div className="border-t pt-3 opacity-70">
+            <div className="border-t pt-3">
               <ResultRow label={`${t.socialTax} (${formatDecimal(result.socialTaxRate, 2, 0)}%)`} value={result.socialTaxAmount} locale={locale} />
               <ResultRow label={t.totalCost} value={result.totalEmployerCost} locale={locale} />
             </div>

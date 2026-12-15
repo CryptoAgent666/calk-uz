@@ -33,25 +33,6 @@ import { LazyCalculatorCard } from "@/components/calculator/LazyCalculatorCard"
 import BasicCalculator from "@/components/calculators/BasicCalculator"
 import type { CategoryId, CalculatorMeta } from "@/lib/types/calculator"
 
-const ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
-  Receipt,
-  Banknote,
-  CreditCard,
-  PiggyBank,
-  ArrowLeftRight,
-  Car,
-  Zap,
-  Home,
-  Briefcase,
-  Heart,
-  GraduationCap,
-  Moon,
-  Wrench,
-  Star,
-  Calculator,
-  Sparkles,
-}
-
 const CATEGORY_ICONS: Record<CategoryId, React.ComponentType<{ className?: string }>> = {
   tax: Receipt,
   salary: Banknote,
@@ -363,7 +344,7 @@ export default function HomePageClient({ richIntro }: HomePageClientProps = {}) 
             >
               <Calculator className="h-4 w-4" />
               {t("category_all")}
-              <span className="ml-1 text-xs opacity-70">{CALCULATORS.length}</span>
+              <span className="ml-1 text-xs">{CALCULATORS.length}</span>
             </button>
 
             {(Object.keys(CATEGORIES) as CategoryId[]).map((catId) => {
@@ -381,7 +362,7 @@ export default function HomePageClient({ richIntro }: HomePageClientProps = {}) 
                 >
                   <Icon className="h-4 w-4" />
                   {getCategoryName(catId)}
-                  <span className="ml-1 text-xs opacity-70">{count}</span>
+                  <span className="ml-1 text-xs">{count}</span>
                 </button>
               )
             })}

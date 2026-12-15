@@ -101,7 +101,7 @@ export default function VisaCostCalculator() {
             <p className="text-xs text-destructive">{t.error}</p>
           )}
           {usingFallback && !loading && (
-            <p className="text-xs text-amber-600">{t.fallbackWarning}</p>
+            <p className="text-xs text-amber-700 dark:text-amber-400">{t.fallbackWarning}</p>
           )}
         </CardContent>
       </Card>
@@ -122,7 +122,7 @@ export default function VisaCostCalculator() {
           )}
           <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.insurance}</span><span>{formatCurrency(result.insuranceCost, 'UZS', locale)}</span></div>
           <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.photo}</span><span>{formatCurrency(result.photoCost, 'UZS', locale)}</span></div>
-          <div className="border-t pt-3 flex justify-between font-bold text-lg"><span>{t.totalCost}</span><span className="text-primary">{formatCurrency(result.totalCost, 'UZS', locale)}</span></div>
+          <div className="border-t pt-3 flex flex-wrap justify-between gap-x-3 font-bold text-lg [&>:last-child]:ml-auto"><span>{t.totalCost}</span><span className="text-primary">{formatCurrency(result.totalCost, 'UZS', locale)}</span></div>
         </CardContent>
       </Card>
 

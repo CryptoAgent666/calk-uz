@@ -1,7 +1,6 @@
 import { getTranslations, getLocale } from "next-intl/server"
 import { Link } from "@/i18n/navigation"
 import {
-  Calculator,
   Receipt,
   Banknote,
   CreditCard,
@@ -147,8 +146,12 @@ export async function HomeRichIntro() {
                 <div className="relative h-14 w-14 shrink-0 rounded-xl overflow-hidden ring-2 ring-emerald-500/20">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
-                    src={author.imagePath}
+                    src={author.avatarPath ?? author.imagePath}
                     alt={author.alternateName}
+                    width={56}
+                    height={56}
+                    loading="lazy"
+                    decoding="async"
                     className="h-full w-full object-cover"
                   />
                 </div>
@@ -211,7 +214,7 @@ export async function HomeRichIntro() {
                   {title}
                 </h3>
                 {article?.lastUpdated && (
-                  <span className="text-[10px] text-muted-foreground/80 mt-auto pt-2 inline-flex items-center gap-1">
+                  <span className="text-[11px] text-muted-foreground mt-auto pt-2 inline-flex items-center gap-1">
                     <Calendar className="h-2.5 w-2.5" />
                     {article.lastUpdated}
                   </span>
@@ -318,7 +321,7 @@ export async function HomeRichIntro() {
                 {isUz ? "Misol: " : "Пример: "}
                 {isUz ? card.exampleUz : card.exampleRu}
               </p>
-              <p className="text-[10px] text-muted-foreground/70 inline-flex items-center gap-1">
+              <p className="text-[11px] text-muted-foreground inline-flex items-center gap-1">
                 <BookOpen className="h-2.5 w-2.5" />
                 {isUz ? card.sourceUz : card.sourceRu}
               </p>

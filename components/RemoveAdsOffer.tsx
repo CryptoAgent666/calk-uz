@@ -247,7 +247,7 @@ export function RemoveAdsOffer() {
                   <button
                     onClick={buy}
                     disabled={busy !== null}
-                    className="mt-5 flex w-full items-center justify-center gap-2 rounded-xl bg-emerald-600 px-4 py-3.5 text-base font-semibold text-white transition-colors hover:bg-emerald-700 disabled:opacity-60"
+                    className="mt-5 flex w-full items-center justify-center gap-2 rounded-xl bg-emerald-700 px-4 py-3.5 text-base font-semibold text-white transition-colors hover:bg-emerald-800 disabled:opacity-60"
                   >
                     {busy === "buy" ? t.processing : t.buy(price.label)}
                   </button>

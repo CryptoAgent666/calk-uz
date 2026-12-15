@@ -37,10 +37,10 @@ export default function MacrosCalculator() {
         </CardContent>
       </Card>
       {result && (
-        <div className="grid grid-cols-3 gap-4">
-          <Card className="border-primary/30"><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.protein}</p><p className="text-2xl font-bold text-primary mt-1">{Math.round(result.protein)}</p></CardContent></Card>
-          <Card><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.fat}</p><p className="text-2xl font-bold mt-1">{Math.round(result.fat)}</p></CardContent></Card>
-          <Card><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.carbs} ({result.carbsPct}%)</p><p className="text-2xl font-bold mt-1">{Math.round(result.carbs)}</p></CardContent></Card>
+        <div className="grid grid-cols-3 gap-2 sm:gap-4">
+          <Card className="border-primary/30"><CardContent className="px-2 pt-4 text-center sm:px-4"><p className="text-xs text-muted-foreground sm:text-sm">{t.protein}</p><p className="text-2xl font-bold text-primary mt-1">{Math.round(result.protein)}</p></CardContent></Card>
+          <Card><CardContent className="px-2 pt-4 text-center sm:px-4"><p className="text-xs text-muted-foreground sm:text-sm">{t.fat}</p><p className="text-2xl font-bold mt-1">{Math.round(result.fat)}</p></CardContent></Card>
+          <Card><CardContent className="px-2 pt-4 text-center sm:px-4"><p className="text-xs text-muted-foreground sm:text-sm">{t.carbs} ({result.carbsPct}%)</p><p className="text-2xl font-bold mt-1">{Math.round(result.carbs)}</p></CardContent></Card>
         </div>
       )}
     </div>

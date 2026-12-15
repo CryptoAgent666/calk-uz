@@ -125,7 +125,7 @@ export function RemoveAdsButton() {
           <button
             onClick={buy}
             disabled={busy !== null}
-            className="flex w-full items-center justify-center gap-2 rounded-lg bg-emerald-600 px-4 py-3 font-semibold text-white transition-colors hover:bg-emerald-700 disabled:opacity-60"
+            className="flex w-full items-center justify-center gap-2 rounded-lg bg-emerald-700 px-4 py-3 font-semibold text-white transition-colors hover:bg-emerald-800 disabled:opacity-60"
           >
             <Sparkles className="h-4 w-4" />
             {busy === "buy" ? t.processing : `${t.removeForever} — ${price.label}`}

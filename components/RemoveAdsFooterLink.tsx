@@ -82,7 +82,7 @@ export function RemoveAdsFooterLink() {
       <button
         onClick={restore}
         disabled={busy !== null}
-        className="text-xs text-muted-foreground/70 hover:text-foreground transition-colors disabled:opacity-60"
+        className="text-xs text-muted-foreground hover:text-foreground transition-colors disabled:opacity-60"
       >
         {busy === "restore" ? t.busy : t.restore}
       </button>

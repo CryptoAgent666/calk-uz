@@ -71,7 +71,7 @@ export default function TaxPenaltyCalculator() {
               <span className="text-muted-foreground">{t.totalPenalty}</span>
               <span className="text-destructive">{formatCurrency(result.totalPenalty, 'UZS', locale)}</span>
             </div>
-            <div className="border-t pt-3 flex justify-between font-bold text-lg">
+            <div className="border-t pt-3 flex flex-wrap justify-between gap-x-3 font-bold text-lg [&>:last-child]:ml-auto">
               <span>{t.totalWithDebt}</span>
               <span className="text-primary">{formatCurrency(result.totalWithDebt, 'UZS', locale)}</span>
             </div>

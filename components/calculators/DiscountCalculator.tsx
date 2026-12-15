@@ -37,9 +37,9 @@ export default function DiscountCalculator() {
         </CardContent>
       </Card>
       {result && (
-        <div className="grid grid-cols-2 gap-4">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">
           <Card className="border-primary/30"><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.finalPrice}</p><p className="text-xl font-bold text-primary mt-1">{formatCurrency(result.finalPrice, 'UZS', locale)}</p></CardContent></Card>
-          <Card><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.saved}</p><p className="text-xl font-bold text-green-600 mt-1">{formatCurrency(result.savedAmount, 'UZS', locale)}</p></CardContent></Card>
+          <Card><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.saved}</p><p className="text-xl font-bold text-green-700 dark:text-green-400 mt-1">{formatCurrency(result.savedAmount, 'UZS', locale)}</p></CardContent></Card>
         </div>
       )}
     </div>

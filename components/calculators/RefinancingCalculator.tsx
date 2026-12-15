@@ -113,13 +113,13 @@ export default function RefinancingCalculator() {
             </div>
             <div className="border-t pt-3 flex justify-between font-bold">
               <span>{t.monthlySaving}</span>
-              <span className={result.monthlySaving > 0 ? 'text-green-600' : 'text-destructive'}>
+              <span className={result.monthlySaving > 0 ? 'text-green-700 dark:text-green-400' : 'text-destructive'}>
                 {formatCurrency(result.monthlySaving, 'UZS', locale)}
               </span>
             </div>
-            <div className="flex justify-between gap-3 font-bold text-lg">
+            <div className="flex flex-wrap justify-between gap-x-3 font-bold text-lg [&>:last-child]:ml-auto">
               <span>{t.totalSaving}</span>
-              <span className={result.totalSaving > 0 ? 'text-green-600' : 'text-destructive'}>
+              <span className={result.totalSaving > 0 ? 'text-green-700 dark:text-green-400' : 'text-destructive'}>
                 {formatCurrency(result.totalSaving, 'UZS', locale)}
               </span>
             </div>

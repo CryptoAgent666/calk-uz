@@ -20,6 +20,21 @@ export interface UpdateBlock {
 
 export const UPDATES: UpdateBlock[] = [
   {
+    date: "2026-12-16",
+    dateLabelRu: "16 декабря 2026",
+    dateLabelUz: "2026-yil 16-dekabr",
+    items: [
+      {
+        titleRu: "Текст читается легче, суммы на телефоне не обрезаются",
+        titleUz: "Matn osonroq o'qiladi, telefonda summalar kesilmaydi",
+        descRu:
+          "Зелёный цвет сайта стал немного темнее: светлый зелёный на белом фоне был слишком бледным для мелкого текста и кнопок. Мелкие приписки в подвале и на главной больше не полупрозрачные, а в тёмной теме на золотых метках текст тёмный вместо белого. На телефоне в кредитном, ипотечном, автокредитном, лизинговом калькуляторах, а также в калькуляторах скидок и окупаемости суммы в плитках результатов обрезались («11 347 152 су»). Теперь плитки на узком экране идут в один столбец, а итоговые строки переносят сумму на следующую строку, если она не помещается. В таблицах ставок банков и земельного налога проценты теперь с запятой: «0,95%», а не «0.95%».",
+        descUz:
+          "Saytning yashil rangi biroz to'qroq bo'ldi: oq fondagi och yashil mayda matn va tugmalar uchun juda xira edi. Pastki qism va bosh sahifadagi mayda yozuvlar endi yarim shaffof emas, qorong'i mavzuda esa oltin rangli belgilarda matn oq emas, to'q rangda. Telefonda kredit, ipoteka, avtokredit, lizing, chegirma va investitsiya qaytimi kalkulyatorlarida natija plitkalaridagi summalar kesilib qolardi («11 347 152 so'…»). Endi tor ekranda plitkalar bitta ustunda joylashadi, yakuniy qatorlar esa summa sig'masa, uni keyingi qatorga o'tkazadi. Bank stavkalari va yer solig'i jadvallarida foizlar endi vergul bilan: «0.95%» emas, «0,95%».",
+      },
+    ],
+  },
+  {
     date: "2026-12-15",
     dateLabelRu: "15 декабря 2026",
     dateLabelUz: "2026-yil 15-dekabr",

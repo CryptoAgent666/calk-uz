@@ -168,7 +168,7 @@ export default function MaternityCalculator() {
                 {!result.holidayDatesComplete && (
                   <p className="text-sm text-muted-foreground bg-muted/40 rounded-md px-3 py-2">{t.holidaysUnknown}</p>
                 )}
-                <div className="border-t pt-3 flex justify-between font-bold text-lg">
+                <div className="border-t pt-3 flex flex-wrap justify-between gap-x-3 font-bold text-lg [&>:last-child]:ml-auto">
                   <span>{t.benefit}</span>
                   <span className="text-primary">{formatCurrency(result.netBenefit, 'UZS', locale)}</span>
                 </div>

@@ -18,7 +18,6 @@ import { getCaseStudies } from "@/lib/data/calculator-case-studies"
 import { getUzExtraFaq } from "@/lib/data/calculator-faq-uz-extras"
 import { getQuickAnswer } from "@/lib/data/calculator-quick-answers"
 import { localizedSourceName } from "@/lib/data/source-names-uz"
-import type { CategoryId } from "@/lib/types/calculator"
 import { ChevronRight, Home, ArrowRight, Calendar, ExternalLink, ShieldCheck, FlaskConical } from "lucide-react"
 import { Badge } from "@/components/ui/badge"
 import { DynamicIcon } from "@/components/calculator/DynamicIcon"
@@ -360,18 +359,18 @@ export default async function CalculatorPage({
               href="/"
               className="flex items-center gap-1 hover:text-foreground transition-colors"
             >
-              <Home className="h-3.5 w-3.5" />
+              <Home className="h-3.5 w-3.5 shrink-0" />
               {t("breadcrumb_home")}
             </Link>
-            <ChevronRight className="h-3.5 w-3.5" />
+            <ChevronRight className="h-3.5 w-3.5 shrink-0" />
             <Link
               href={`/category/${calc.category}`}
-              className="hover:text-foreground transition-colors"
+              className="shrink-0 hover:text-foreground transition-colors"
             >
               {categoryName}
             </Link>
-            <ChevronRight className="h-3.5 w-3.5" />
-            <span className="text-foreground font-medium truncate max-w-[200px]">
+            <ChevronRight className="h-3.5 w-3.5 shrink-0" />
+            <span className="min-w-0 truncate text-foreground font-medium">
               {title}
             </span>
           </nav>
@@ -542,7 +541,7 @@ export default async function CalculatorPage({
                 <ol className="space-y-3">
                   {howToSteps.map((step, index) => (
                     <li key={index} className="flex gap-3">
-                      <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary text-sm font-semibold">
+                      <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground text-sm font-semibold">
                         {index + 1}
                       </span>
                       <div className="pt-0.5">
@@ -674,8 +673,12 @@ export default async function CalculatorPage({
                     <div className="relative h-12 w-12 shrink-0 rounded-xl overflow-hidden ring-2 ring-emerald-500/20">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
-                        src={author.imagePath}
+                        src={author.avatarPath ?? author.imagePath}
                         alt={author.alternateName}
+                        width={48}
+                        height={48}
+                        loading="lazy"
+                        decoding="async"
                         className="h-full w-full object-cover"
                       />
                     </div>
@@ -726,7 +729,7 @@ export default async function CalculatorPage({
                           />
                         </div>
                         <div className="min-w-0 flex-1">
-                          <p className="text-sm font-medium truncate group-hover:text-primary transition-colors">
+                          <p className="text-sm font-medium line-clamp-2 group-hover:text-primary transition-colors">
                             {relatedTitle}
                           </p>
                         </div>

@@ -72,12 +72,12 @@ export default function ElectricityCalculator() {
               </div>
             ))}
             {result.discount > 0 && (
-              <div className="flex justify-between gap-3 text-green-600">
+              <div className="flex justify-between gap-3 text-green-700 dark:text-green-400">
                 <span>{t.discount}</span>
                 <span>{formatCurrency(-result.discount, 'UZS', locale)}</span>
               </div>
             )}
-            <div className="border-t pt-3 flex justify-between font-bold text-lg">
+            <div className="border-t pt-3 flex flex-wrap justify-between gap-x-3 font-bold text-lg [&>:last-child]:ml-auto">
               <span>{t.total}</span>
               <span className="text-primary">{formatCurrency(result.finalTotal, 'UZS', locale)}</span>
             </div>

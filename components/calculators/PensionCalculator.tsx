@@ -98,9 +98,9 @@ export default function PensionCalculator() {
               <span className="text-muted-foreground">{t.pensionPercent}</span>
               <Badge variant="secondary">{result.pensionAsPercentOfSalary}%</Badge>
             </div>
-            <div className="border-t pt-3 flex justify-between font-bold text-lg">
+            <div className="border-t pt-3 flex flex-wrap justify-between gap-x-3 font-bold text-lg">
               <span>{t.monthlyPension}</span>
-              <span className="text-primary">{formatCurrency(result.estimatedMonthlyPension, 'UZS', locale)}</span>
+              <span className="ml-auto text-primary">{formatCurrency(result.estimatedMonthlyPension, 'UZS', locale)}</span>
             </div>
             {result.earningsCapApplied && (
               <p className="text-sm text-muted-foreground border-t pt-3">{t.capNotice}</p>

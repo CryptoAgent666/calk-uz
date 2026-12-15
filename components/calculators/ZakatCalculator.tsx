@@ -63,7 +63,7 @@ export default function ZakatCalculator() {
             <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.nisab}</span><span>{formatCurrency(result.nisab, 'UZS', locale)}</span></div>
             <div className="text-center py-2"><Badge variant={result.isZakatDue ? 'default' : 'secondary'}>{result.isZakatDue ? t.zakatDue : t.zakatNotDue}</Badge></div>
             {result.isZakatDue && (
-              <div className="border-t pt-3 flex justify-between font-bold text-lg"><span>{t.zakatAmount}</span><span className="text-primary">{formatCurrency(result.zakatAmount, 'UZS', locale)}</span></div>
+              <div className="border-t pt-3 flex flex-wrap justify-between gap-x-3 font-bold text-lg [&>:last-child]:ml-auto"><span>{t.zakatAmount}</span><span className="text-primary">{formatCurrency(result.zakatAmount, 'UZS', locale)}</span></div>
             )}
           </CardContent>
         </Card>
