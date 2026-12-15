@@ -7,7 +7,7 @@ import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { Slider } from '@/components/ui/slider'
 import { calculateBRV } from '@/lib/calculators/unique'
-import { formatCurrency, formatNumber } from '@/lib/utils'
+import { formatCurrency, formatNumber, formatDecimal } from '@/lib/utils'
 
 export default function BrvCalculator() {
   const locale = useLocale()
@@ -30,9 +30,9 @@ export default function BrvCalculator() {
           <div>
             <div className="flex justify-between gap-3 mb-2">
               <Label id="brv-multiplier">{t.multiplier}</Label>
-              <span className="text-sm font-medium text-primary">{multiplier}x</span>
+              <span className="text-sm font-medium text-primary">{formatDecimal(parseFloat(multiplier) || 0, 1, 0)}×</span>
             </div>
-            <Slider aria-labelledby="brv-multiplier" value={[parseFloat(multiplier) || 0]} onValueChange={(v) => setMultiplier(String(Array.isArray(v) ? v[0] : v))} min={0.1} max={100} step={0.1} />
+            <Slider aria-labelledby="brv-multiplier" value={[parseFloat(multiplier) || 0]} onValueChange={(v) => setMultiplier(String(Math.round((Array.isArray(v) ? v[0] : v) * 10) / 10))} min={0.1} max={100} step={0.1} />
           </div>
           <div>
             <Input aria-labelledby="brv-multiplier" type="number" value={multiplier} onChange={(e) => setMultiplier(e.target.value)} className="text-lg" min={0.1} step={0.1} />
@@ -50,7 +50,7 @@ export default function BrvCalculator() {
           </Card>
           <Card className="border-primary/30">
             <CardContent className="pt-4 text-center">
-              <p className="text-sm text-muted-foreground">{t.totalAmount} ({formatNumber(result.multiplier, locale)}x)</p>
+              <p className="text-sm text-muted-foreground">{t.totalAmount} ({formatNumber(result.multiplier, locale)}×)</p>
               <p className="text-xl font-bold text-primary mt-1">{formatCurrency(result.totalAmount, 'UZS', locale)}</p>
             </CardContent>
           </Card>

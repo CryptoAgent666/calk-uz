@@ -11,9 +11,15 @@ export function cn(...inputs: ClassValue[]) {
 // между серверным и клиентским рендером на каждой узбекской странице.
 export function formatNumber(num: number, locale: string = 'ru'): string {
   void locale
-  return new Intl.NumberFormat('ru-RU', {
+  return withMinusSign(new Intl.NumberFormat('ru-RU', {
     maximumFractionDigits: 2,
-  }).format(noNegativeZero(num, 2))
+  }).format(noNegativeZero(num, 2)))
+}
+
+// Intl ru-RU ставит перед отрицательным числом дефис, а в текстах калькуляторов стоит минус «−»:
+// в одном списке были «−1 800 000» и «-853 755». Печатаем везде минус.
+function withMinusSign(formatted: string): string {
+  return formatted.replace(/^-/, '\u2212')
 }
 
 // Intl печатает −0 как «-0»: так выглядели «-0» в процентах и «-0,00 сум» в НДФЛ с суммы
@@ -34,10 +40,10 @@ export function setTiyinFormatting(on: boolean) {
 /** Денежная сумма без валюты: целые сумы или, в режиме тийинов, два знака после запятой. */
 export function formatMoney(amount: number, locale: string = 'ru'): string {
   if (!tiyinFormatting) return formatNumber(Math.round(amount), locale)
-  return new Intl.NumberFormat('ru-RU', {
+  return withMinusSign(new Intl.NumberFormat('ru-RU', {
     minimumFractionDigits: 2,
     maximumFractionDigits: 2,
-  }).format(noNegativeZero(amount, 2))
+  }).format(noNegativeZero(amount, 2)))
 }
 
 export function formatCurrency(amount: number, currency: string = 'UZS', locale: string = 'ru'): string {
@@ -46,11 +52,11 @@ export function formatCurrency(amount: number, currency: string = 'UZS', locale:
     // Неразрывный пробел: на узком экране «сум» уезжал на следующую строку от числа
     return locale === 'uz' ? `${formatted}\u00a0so'm` : `${formatted}\u00a0сум`
   }
-  return new Intl.NumberFormat('ru-RU', {
+  return withMinusSign(new Intl.NumberFormat('ru-RU', {
     style: 'currency',
     currency,
     maximumFractionDigits: 2,
-  }).format(amount)
+  }).format(amount))
 }
 
 // Даты форматируем сами: в Chrome нет узбекских данных ICU, и
@@ -85,10 +91,21 @@ export function formatDateTime(date: Date): string {
  * minDigits меньше digits убирает хвостовые нули: formatDecimal(16.0, 1, 0) → «16».
  */
 export function formatDecimal(value: number, digits: number, minDigits: number = digits): string {
-  return new Intl.NumberFormat('ru-RU', {
+  return withMinusSign(new Intl.NumberFormat('ru-RU', {
     minimumFractionDigits: minDigits,
     maximumFractionDigits: digits,
-  }).format(noNegativeZero(value, digits))
+  }).format(noNegativeZero(value, digits)))
+}
+
+/**
+ * Величина для конвертеров: от единицы — как formatNumber, меньше единицы — три значащие цифры.
+ * 100 м² в км² — «0,0001», а не «0».
+ */
+export function formatQuantity(value: number): string {
+  const abs = Math.abs(value)
+  if (abs >= 1 || abs === 0 || !Number.isFinite(value)) return formatNumber(value)
+  const digits = Math.min(12, 2 - Math.floor(Math.log10(abs)))
+  return formatDecimal(value, digits, 0)
 }
 
 export function formatPercent(value: number): string {
@@ -100,7 +117,7 @@ export function formatPercent(value: number): string {
  * считается десятичной, остальные — разделителями тысяч.
  */
 export function parseNumericInput(value: string): number {
-  const cleaned = value.replace(/[^\d.,-]/g, '')
+  const cleaned = value.replace(/\u2212/g, '-').replace(/[^\d.,-]/g, '')
   const separator = Math.max(cleaned.lastIndexOf(','), cleaned.lastIndexOf('.'))
   const normalized = separator < 0
     ? cleaned

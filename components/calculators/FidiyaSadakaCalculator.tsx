@@ -10,12 +10,12 @@ import { formatCurrency } from '@/lib/utils'
 
 export default function FidiyaSadakaCalculator() {
   const locale = useLocale()
-  const [missedDays, setMissedDays] = useState('')
+  const [missedDays, setMissedDays] = useState('30')
   const [costPerDay, setCostPerDay] = useState(String(FITR_OFFICIAL_2026.wheat.sum))
 
   const result = useMemo(() => {
     const d = parseInt(missedDays) || 0
-    const c = parseFloat(costPerDay) || FITR_OFFICIAL_2026.wheat.sum
+    const c = Math.max(parseFloat(costPerDay) || FITR_OFFICIAL_2026.wheat.sum, 0)
     if (d <= 0) return null
     return calculateFidiyaSadaqa(d, c)
   }, [missedDays, costPerDay])

@@ -6,11 +6,11 @@ import { Card, CardContent } from '@/components/ui/card'
 import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { Slider } from '@/components/ui/slider'
-import { formatCurrency, parseNumericInput } from '@/lib/utils'
+import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function CompoundInterestCalculator() {
   const locale = useLocale()
-  const [principal, setPrincipal] = useState('')
+  const [principal, setPrincipal] = useState('50 000 000')
   const [rate, setRate] = useState('20')
   const [years, setYears] = useState('5')
   const [compoundsPerYear, setCompoundsPerYear] = useState('12')
@@ -59,7 +59,7 @@ export default function CompoundInterestCalculator() {
           <div>
             <div className="flex justify-between gap-3 mb-2">
               <Label id="compound-interest-rate">{t.rate}</Label>
-              <span className="text-sm font-medium text-primary">{rate}%</span>
+              <span className="text-sm font-medium text-primary">{formatDecimal(parseFloat(rate) || 0, 2, 0)}%</span>
             </div>
             <Slider aria-labelledby="compound-interest-rate" value={[parseFloat(rate) || 0]} onValueChange={(v) => setRate(String(Array.isArray(v) ? v[0] : v))} min={1} max={50} step={0.5} />
           </div>

@@ -11,12 +11,13 @@ import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function VatThresholdCalculator() {
   const locale = useLocale()
-  const [monthlyRevenue, setMonthlyRevenue] = useState('')
+  const [monthlyRevenue, setMonthlyRevenue] = useState('300 000 000')
   const [months, setMonths] = useState('12')
 
   const result = useMemo(() => {
     const rev = parseNumericInput(monthlyRevenue) || 0
-    const m = parseInt(months) || 12
+    // От 1 до 120 месяцев: −5 или огромное число роняли страницу на Array(m).
+    const m = Math.min(Math.max(parseInt(months) || 12, 1), 120)
     if (rev <= 0) return null
     const turnovers = Array(m).fill(rev)
     return calculateVatThreshold(turnovers)

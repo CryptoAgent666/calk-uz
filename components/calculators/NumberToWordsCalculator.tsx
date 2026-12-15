@@ -9,7 +9,7 @@ import { numberToWordsUz, numberToWordsRu } from '@/lib/utils'
 
 export default function NumberToWordsCalculator() {
   const locale = useLocale()
-  const [number, setNumber] = useState('')
+  const [number, setNumber] = useState('15750000')
 
   const result = useMemo(() => {
     const n = parseFloat(number.replace(/\s/g, '')) || 0

@@ -10,14 +10,14 @@ import { formatCurrency, parseNumericInput } from '@/lib/utils'
 
 export default function SeveranceCalculator() {
   const locale = useLocale()
-  const [avgSalary, setAvgSalary] = useState('')
+  const [avgSalary, setAvgSalary] = useState('10 000 000')
   const [months, setMonths] = useState('2')
   const [unusedDays, setUnusedDays] = useState('0')
 
   const result = useMemo(() => {
     const sal = parseNumericInput(avgSalary) || 0
-    const m = parseInt(months) || 0
-    const d = parseInt(unusedDays) || 0
+    const m = Math.min(Math.max(parseInt(months) || 0, 0), 12)
+    const d = Math.min(Math.max(parseInt(unusedDays) || 0, 0), 366)
     if (sal <= 0) return null
     return calculateSeverance(sal, m, d)
   }, [avgSalary, months, unusedDays])

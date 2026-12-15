@@ -10,8 +10,8 @@ import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function AlimonyCalculator() {
   const locale = useLocale()
-  const [income, setIncome] = useState('')
-  const [children, setChildren] = useState('1')
+  const [income, setIncome] = useState('8 800 000')
+  const [children, setChildren] = useState('2')
 
   const result = useMemo(() => {
     const val = parseNumericInput(income) || 0

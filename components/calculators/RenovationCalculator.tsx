@@ -7,13 +7,14 @@ import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { formatCurrency } from '@/lib/utils'
 
+// Updated for 2026 Tashkent market rates
+const PRICES: Record<string, number> = { economy: 1_800_000, standard: 3_500_000, premium: 7_000_000 }
+
 export default function RenovationCalculator() {
   const locale = useLocale()
-  const [area, setArea] = useState('')
+  const [area, setArea] = useState('65')
   const [level, setLevel] = useState<'economy' | 'standard' | 'premium'>('standard')
 
-  // Updated for 2026 Tashkent market rates
-  const PRICES: Record<string, number> = { economy: 1_800_000, standard: 3_500_000, premium: 7_000_000 }
 
   const result = useMemo(() => {
     const a = parseFloat(area) || 0
@@ -39,7 +40,7 @@ export default function RenovationCalculator() {
           <div>
             <Label htmlFor="renovation-level">{t.level}</Label>
             <select id="renovation-level" value={level} onChange={(e) => setLevel(e.target.value as typeof level)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
-              {Object.entries(levelOptions).map(([k, v]) => <option key={k} value={k}>{v} — {formatCurrency(PRICES[k], 'UZS', locale)}/м²</option>)}
+              {Object.entries(levelOptions).map(([k, v]) => <option key={k} value={k}>{v} — {formatCurrency(PRICES[k], 'UZS', locale)}/{locale === 'uz' ? 'm²' : 'м²'}</option>)}
             </select>
           </div>
         </CardContent>

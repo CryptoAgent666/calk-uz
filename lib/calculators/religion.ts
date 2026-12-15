@@ -56,7 +56,8 @@ export function calculateZakat(assets: {
     { category: 'debts_owed', amount: -assets.debtsOwed },
   ]
 
-  return { totalWealth, nisab, isZakatDue, zakatableAmount, zakatAmount, breakdown }
+  // Долги больше имущества — облагаемого имущества нет, а не «минус 99 млрд».
+  return { totalWealth: Math.max(totalWealth, 0), nisab, isZakatDue, zakatableAmount, zakatAmount, breakdown }
 }
 
 // Fitr Sadaqa (Sadaqatul Fitr)

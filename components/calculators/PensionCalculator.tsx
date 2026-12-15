@@ -12,10 +12,10 @@ import { formatCurrency, parseNumericInput } from '@/lib/utils'
 
 export default function PensionCalculator() {
   const locale = useLocale()
-  const [age, setAge] = useState('40')
+  const [age, setAge] = useState('55')
   const [isMale, setIsMale] = useState(true)
-  const [salary, setSalary] = useState('')
-  const [experience, setExperience] = useState('20')
+  const [salary, setSalary] = useState('8 000 000')
+  const [experience, setExperience] = useState('30')
 
   const result = useMemo(() => {
     const a = parseInt(age) || 0

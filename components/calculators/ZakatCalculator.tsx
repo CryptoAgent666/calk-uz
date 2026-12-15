@@ -9,12 +9,14 @@ import { Badge } from '@/components/ui/badge'
 import { calculateZakat, NISAB_FATWA_2026 } from '@/lib/calculators/religion'
 import { formatCurrency, parseNumericInput } from '@/lib/utils'
 
+const DEFAULT_GOLD_PRICE = String(Math.round(NISAB_FATWA_2026 / 85)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ')
+
 export default function ZakatCalculator() {
   const locale = useLocale()
-  const [cash, setCash] = useState('')
-  const [bankDeposits, setBankDeposits] = useState('')
+  const [cash, setCash] = useState('100 000 000')
+  const [bankDeposits, setBankDeposits] = useState('200 000 000')
   const [goldGrams, setGoldGrams] = useState('0')
-  const [goldPrice, setGoldPrice] = useState(String(Math.round(NISAB_FATWA_2026 / 85)))
+  const [goldPrice, setGoldPrice] = useState(DEFAULT_GOLD_PRICE)
   const [investments, setInvestments] = useState('0')
   const [businessInventory, setBusinessInventory] = useState('0')
   const [debtsOwed, setDebtsOwed] = useState('0')
@@ -25,7 +27,8 @@ export default function ZakatCalculator() {
     const g = parseFloat(goldGrams) || 0
     const inv = parseNumericInput(investments) || 0
     const bi = parseNumericInput(businessInventory) || 0
-    const gp = parseNumericInput(goldPrice) || NISAB_FATWA_2026 / 85
+    // Пока цену не меняли, нисаб — ровно сумма фетвы, а не 85 × округлённая цена грамма.
+    const gp = goldPrice === DEFAULT_GOLD_PRICE ? NISAB_FATWA_2026 / 85 : Math.max(parseNumericInput(goldPrice), 0) || NISAB_FATWA_2026 / 85
     if (c <= 0 && bd <= 0 && g <= 0 && inv <= 0 && bi <= 0) return null
     return calculateZakat({
       cash: c, bankDeposits: bd, goldGrams: parseFloat(goldGrams) || 0,
@@ -36,7 +39,7 @@ export default function ZakatCalculator() {
   }, [cash, bankDeposits, goldGrams, goldPrice, investments, businessInventory, debtsOwed])
 
   const t = locale === 'uz'
-    ? { cash: 'Naqd pul (UZS)', bank: 'Bank omonatlari (UZS)', gold: 'Oltin (gram)', goldPrice: 'Oltin narxi (UZS/gram)', investments: 'Investitsiyalar (UZS)', inventory: 'Biznes inventar (UZS)', debts: 'Qarzlar (UZS)', results: 'Natijalar', totalWealth: 'Jami boylik', nisab: 'Nisob', zakatDue: 'Zakat kerak', zakatNotDue: 'Zakat shart emas', zakatAmount: 'Zakat summasi (2,5%)', placeholder: 'Summani kiriting' }
+    ? { cash: 'Naqd pul (UZS)', bank: 'Bank omonatlari (UZS)', gold: 'Oltin (gram)', goldPrice: 'Oltin narxi (UZS/gram)', investments: 'Investitsiyalar (UZS)', inventory: 'Biznes inventar (UZS)', debts: 'Qarzlar (UZS)', results: 'Natijalar', totalWealth: 'Jami boylik', nisab: 'Nisob', zakatDue: 'Zakot majburiy', zakatNotDue: 'Zakot majburiy emas', zakatAmount: 'Zakot miqdori (2,5%)', placeholder: 'Summani kiriting' }
     : { cash: 'Наличные (UZS)', bank: 'Банковские вклады (UZS)', gold: 'Золото (грамм)', goldPrice: 'Цена золота (UZS/грамм)', investments: 'Инвестиции (UZS)', inventory: 'Бизнес-инвентарь (UZS)', debts: 'Долги (UZS)', results: 'Результаты', totalWealth: 'Общее имущество', nisab: 'Нисаб', zakatDue: 'Закят обязателен', zakatNotDue: 'Закят не обязателен', zakatAmount: 'Сумма закята (2,5%)', placeholder: 'Введите сумму' }
 
   return (

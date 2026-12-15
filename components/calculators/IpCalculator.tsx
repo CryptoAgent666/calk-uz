@@ -11,7 +11,7 @@ import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function IpCalculator() {
   const locale = useLocale()
-  const [revenue, setRevenue] = useState('')
+  const [revenue, setRevenue] = useState('360 000 000')
   const [regime, setRegime] = useState<'turnover' | 'self_employed' | 'general'>('turnover')
 
   const result = useMemo(() => {

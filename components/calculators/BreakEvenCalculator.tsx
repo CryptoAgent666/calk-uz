@@ -10,9 +10,9 @@ import { formatCurrency, formatNumber, parseNumericInput, formatDecimal } from '
 
 export default function BreakEvenCalculator() {
   const locale = useLocale()
-  const [fixedCosts, setFixedCosts] = useState('')
-  const [variableCost, setVariableCost] = useState('')
-  const [price, setPrice] = useState('')
+  const [fixedCosts, setFixedCosts] = useState('15 000 000')
+  const [variableCost, setVariableCost] = useState('4000')
+  const [price, setPrice] = useState('8000')
 
   const result = useMemo(() => {
     const fc = parseNumericInput(fixedCosts) || 0

@@ -10,8 +10,8 @@ import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function MarginCalculator() {
   const locale = useLocale()
-  const [costPrice, setCostPrice] = useState('')
-  const [sellingPrice, setSellingPrice] = useState('')
+  const [costPrice, setCostPrice] = useState('500 000')
+  const [sellingPrice, setSellingPrice] = useState('800 000')
 
   const result = useMemo(() => {
     const cost = parseNumericInput(costPrice) || 0

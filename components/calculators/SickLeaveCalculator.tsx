@@ -16,8 +16,8 @@ const isoToDisplay = (iso: string) => `${iso.slice(8, 10)}.${iso.slice(5, 7)}.${
 export default function SickLeaveCalculator() {
   const locale = useLocale()
   const today = useTodayIso()
-  const [totalEarnings, setTotalEarnings] = useState('')
-  const [sickDays, setSickDays] = useState('')
+  const [totalEarnings, setTotalEarnings] = useState('120 000 000')
+  const [sickDays, setSickDays] = useState('15')
   // 2026: insurance experience in months, not years of general service
   const [insuranceMonths, setInsuranceMonths] = useState('60')
   // Пустая строка — «сегодня»: дата подставляется только на клиенте.
@@ -27,7 +27,8 @@ export default function SickLeaveCalculator() {
 
   const result = useMemo(() => {
     const earnings = parseNumericInput(totalEarnings) || 0
-    const days = parseInt(sickDays) || 0
+    // Не больше года: огромное число дней выводило дату конца за пределы Date и роняло расчёт.
+    const days = Math.min(parseInt(sickDays) || 0, 366)
     const months = parseInt(insuranceMonths) || 0
     if (earnings <= 0 || days <= 0 || parseIsoDateUtc(effectiveStart) === null) return null
     return calculateSickLeave(earnings, days, months, effectiveStart, hasPrivilege)

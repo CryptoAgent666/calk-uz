@@ -6,12 +6,12 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { calculateKurban } from '@/lib/calculators/religion'
-import { formatCurrency, parseNumericInput } from '@/lib/utils'
+import { formatCurrency, formatNumber, parseNumericInput } from '@/lib/utils'
 
 export default function KurbanCalculator() {
   const locale = useLocale()
   const [animalType, setAnimalType] = useState<'sheep' | 'goat' | 'cow' | 'camel'>('sheep')
-  const [price, setPrice] = useState('3000000')
+  const [price, setPrice] = useState('3 000 000')
   const [shares, setShares] = useState('1')
 
   const result = useMemo(() => {
@@ -22,8 +22,8 @@ export default function KurbanCalculator() {
   }, [animalType, price, shares])
 
   const t = locale === 'uz'
-    ? { type: 'Hayvon turi', price: 'Narx (UZS)', shares: 'Ulush', results: 'Natijalar', unit: 'kg', pricePerShare: 'Ulush narxi', totalCost: 'Jami xarajat', meatEstimate: 'Taxminiy go\'sht (kg)', sheep: 'Qo\'y', goat: 'Echki', cow: 'Sigir', camel: 'Tuya' }
-    : { type: 'Тип животного', price: 'Цена (UZS)', shares: 'Долей', results: 'Результаты', unit: 'кг', pricePerShare: 'Цена за долю', totalCost: 'Общая стоимость', meatEstimate: 'Мясо примерно (кг)', sheep: 'Овца', goat: 'Коза', cow: 'Корова', camel: 'Верблюд' }
+    ? { type: 'Hayvon turi', price: 'Narx (UZS)', shares: 'Ulush', results: 'Natijalar', unit: 'kg', pricePerShare: 'Ulush narxi', totalCost: 'Jami xarajat', meatEstimate: 'Taxminiy go\'sht', sheep: 'Qo\'y', goat: 'Echki', cow: 'Sigir', camel: 'Tuya' }
+    : { type: 'Тип животного', price: 'Цена (UZS)', shares: 'Долей', results: 'Результаты', unit: 'кг', pricePerShare: 'Цена за долю', totalCost: 'Общая стоимость', meatEstimate: 'Мясо примерно', sheep: 'Овца', goat: 'Коза', cow: 'Корова', camel: 'Верблюд' }
 
   const animalOptions = { sheep: t.sheep, goat: t.goat, cow: t.cow, camel: t.camel }
 
@@ -43,7 +43,7 @@ export default function KurbanCalculator() {
           <CardHeader><CardTitle className="text-lg">{t.results}</CardTitle></CardHeader>
           <CardContent className="space-y-3">
             <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.pricePerShare}</span><span>{formatCurrency(result.pricePerShare, 'UZS', locale)}</span></div>
-            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.meatEstimate}</span><span>{result.meatEstimateKg.toFixed(0)} {t.unit}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.meatEstimate}</span><span>{formatNumber(Math.round(result.meatEstimateKg), locale)} {t.unit}</span></div>
             <div className="border-t pt-3 flex justify-between font-bold text-lg"><span>{t.totalCost}</span><span className="text-primary">{formatCurrency(result.totalCost, 'UZS', locale)}</span></div>
           </CardContent>
         </Card>

@@ -12,7 +12,7 @@ import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function EmployerCostCalculator() {
   const locale = useLocale()
-  const [salary, setSalary] = useState('')
+  const [salary, setSalary] = useState('10 000 000')
   const [isBudgetOrg, setIsBudgetOrg] = useState(false)
 
   const result = useMemo(() => {

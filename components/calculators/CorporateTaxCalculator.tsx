@@ -10,8 +10,8 @@ import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function CorporateTaxCalculator() {
   const locale = useLocale()
-  const [revenue, setRevenue] = useState('')
-  const [expenses, setExpenses] = useState('')
+  const [revenue, setRevenue] = useState('5 000 000 000')
+  const [expenses, setExpenses] = useState('3 500 000 000')
   const [taxRate, setTaxRate] = useState('15')
 
   const result = useMemo(() => {

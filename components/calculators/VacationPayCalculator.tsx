@@ -10,14 +10,14 @@ import { formatCurrency, parseNumericInput } from '@/lib/utils'
 
 export default function VacationPayCalculator() {
   const locale = useLocale()
-  const [totalEarnings, setTotalEarnings] = useState('')
+  const [totalEarnings, setTotalEarnings] = useState('120 000 000')
   const [vacationDays, setVacationDays] = useState('21')
   const [sundays, setSundays] = useState('3')
 
   const result = useMemo(() => {
     const earnings = parseNumericInput(totalEarnings) || 0
-    const days = parseInt(vacationDays) || 0
-    const sun = parseInt(sundays) || 0
+    const days = Math.min(parseInt(vacationDays) || 0, 366)
+    const sun = Math.min(Math.max(parseInt(sundays) || 0, 0), days)
     if (earnings <= 0 || days <= 0) return null
     return calculateVacationPay(earnings, days, sun)
   }, [totalEarnings, vacationDays, sundays])

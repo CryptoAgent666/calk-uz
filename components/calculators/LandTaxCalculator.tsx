@@ -56,7 +56,7 @@ export default function LandTaxCalculator() {
   const [isAgricultural, setIsAgricultural] = useState(false)
   const [payer, setPayer] = useState<LandPayer>('individual')
   const [zoneId, setZoneId] = useState(LAND_TAX_ZONES_2026[0].id)
-  const [area, setArea] = useState('')
+  const [area, setArea] = useState('6')
   const [unit, setUnit] = useState<AreaUnit>('sotka')
   const [normativeValue, setNormativeValue] = useState('')
   const [coefficient, setCoefficient] = useState('1')

@@ -20,6 +20,29 @@ export interface UpdateBlock {
 
 export const UPDATES: UpdateBlock[] = [
   {
+    date: "2026-12-15",
+    dateLabelRu: "15 декабря 2026",
+    dateLabelUz: "2026-yil 15-dekabr",
+    items: [
+      {
+        titleRu: "Досрочное погашение: исправлен расчёт",
+        titleUz: "Muddatidan oldin to'lash: hisob tuzatildi",
+        descRu:
+          "Калькулятор вычитал досрочный взнос из долга после 11 обычных платежей, а не после 12, и засчитывал последний неполный платёж целиком. Из-за этого цифры расходились с банковскими: по кредиту 100 млн сум под 22% на 5 лет с досрочным взносом 20 млн через 12 месяцев экономия выходила 21,4 млн вместо 21,9 млн, а новый срок — на месяц длиннее. Теперь взнос вносится вместе с платежом выбранного месяца, как в банках: такой кредит закрывается на 15 месяцев раньше, экономия — 21,9 млн сум; если уменьшать платёж, он снижается до 2 131 770 сум, экономия — 10,2 млн.",
+        descUz:
+          "Kalkulyator muddatidan oldin to'lovni qarzdan 12 emas, 11 oddiy to'lovdan keyin ayirar va oxirgi to'liq bo'lmagan to'lovni to'liq hisoblardi. Shu sababli raqamlar banknikidan farq qilardi: 100 mln so'm, yillik 22%, 5 yillik kreditda 12 oydan keyin 20 mln muddatidan oldin to'langanda tejash 21,9 mln o'rniga 21,4 mln chiqardi, yangi muddat esa bir oyga uzun edi. Endi to'lov tanlangan oyning oddiy to'lovi bilan birga kiritiladi, banklardagidek: bunday kredit 15 oy oldin yopiladi, tejash — 21,9 mln so'm; to'lov kamaytirilsa, u 2 131 770 so'mgacha tushadi, tejash — 10,2 mln.",
+      },
+      {
+        titleRu: "Калькуляторы открываются с примером расчёта",
+        titleUz: "Kalkulyatorlar hisob namunasi bilan ochiladi",
+        descRu:
+          "В 41 калькуляторе поля были пустыми, и результат появлялся только после ввода. Теперь в них подставлены значения из примеров в статьях под калькуляторами — зарплата 15 млн сум, заработок за 12 месяцев 120 млн, 700 кВт·ч электроэнергии и так далее, — и результат виден сразу. Даты в калькуляторах возраста, дат, беременности и овуляции по-прежнему нужно ввести. В калькуляторе газа сезон выбирается по текущему месяцу. Заодно исправлены мелочи: нисаб у закята показывался как 100 000 035 сум, у сверхурочных был написан коэффициент «x1.5», хотя часы сверх двух считаются по 2, а цена метана была указана за литр, а не за кубометр.",
+        descUz:
+          "41 ta kalkulyatorda maydonlar bo'sh edi va natija faqat qiymat kiritilgandan keyin chiqardi. Endi ularga kalkulyator ostidagi maqolalardagi misollar qiymatlari qo'yilgan — 15 mln so'm ish haqi, 12 oylik daromad 120 mln, 700 kVt·soat elektr energiyasi va hokazo — natija darhol ko'rinadi. Yosh, sana, homiladorlik va ovulyatsiya kalkulyatorlarida sanalarni avvalgidek kiritish kerak. Gaz kalkulyatorida mavsum joriy oy bo'yicha tanlanadi. Mayda xatolar ham tuzatildi: zakotda nisob 100 000 035 so'm bo'lib ko'rinardi, ortiqcha ish vaqtida «x1.5» koeffitsiyenti yozilgan edi, holbuki ikki soatdan ortig'i 2 bo'yicha hisoblanadi, metan narxi esa kub metr uchun emas, litr uchun ko'rsatilgan edi.",
+      },
+    ],
+  },
+  {
     date: "2026-12-08",
     dateLabelRu: "8 декабря 2026",
     dateLabelUz: "2026-yil 8-dekabr",

@@ -12,8 +12,8 @@ import { formatNumber, formatDecimal } from '@/lib/utils'
 export default function PercentageCalculator() {
   const locale = useLocale()
   const [mode, setMode] = useState<'percent_of' | 'what_percent' | 'percent_change'>('percent_of')
-  const [value1, setValue1] = useState('')
-  const [value2, setValue2] = useState('')
+  const [value1, setValue1] = useState('800000')
+  const [value2, setValue2] = useState('25')
 
   const result = useMemo(() => {
     const v1 = parseFloat(value1) || 0

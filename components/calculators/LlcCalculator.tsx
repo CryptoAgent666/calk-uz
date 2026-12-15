@@ -11,15 +11,15 @@ import { formatCurrency, parseNumericInput } from '@/lib/utils'
 
 export default function LlcCalculator() {
   const locale = useLocale()
-  const [revenue, setRevenue] = useState('')
-  const [expenses, setExpenses] = useState('')
-  const [payroll, setPayroll] = useState('')
+  const [revenue, setRevenue] = useState('1 000 000 000')
+  const [expenses, setExpenses] = useState('700 000 000')
+  const [payroll, setPayroll] = useState('150 000 000')
   const [isVatPayer, setIsVatPayer] = useState(true)
 
   const result = useMemo(() => {
     const r = parseNumericInput(revenue) || 0
-    const e = parseNumericInput(expenses) || 0
-    const p = parseNumericInput(payroll) || 0
+    const e = Math.max(parseNumericInput(expenses) || 0, 0)
+    const p = Math.max(parseNumericInput(payroll) || 0, 0)
     if (r <= 0) return null
     return calculateLLCTax(r, e, p, isVatPayer)
   }, [revenue, expenses, payroll, isVatPayer])

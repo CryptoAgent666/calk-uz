@@ -16,7 +16,7 @@ const isoToDisplay = (iso: string) => `${iso.slice(8, 10)}.${iso.slice(5, 7)}.${
 export default function MaternityCalculator() {
   const locale = useLocale()
   const today = useTodayIso()
-  const [totalEarnings, setTotalEarnings] = useState('')
+  const [totalEarnings, setTotalEarnings] = useState('120 000 000')
   const [insuranceMonths, setInsuranceMonths] = useState('24')
   // Пустая строка — «сегодня»: дата подставляется только на клиенте.
   const [startDate, setStartDate] = useState('')

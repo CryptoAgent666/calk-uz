@@ -6,7 +6,7 @@ import { Card, CardContent } from '@/components/ui/card'
 import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { convertUnit, type UnitCategory } from '@/lib/calculators/tools'
-import { formatNumber } from '@/lib/utils'
+import { formatQuantity } from '@/lib/utils'
 
 const UNITS: Record<UnitCategory, string[]> = {
   length: ['mm', 'cm', 'm', 'km', 'inch', 'ft', 'yard', 'mile'],
@@ -48,7 +48,7 @@ export default function UnitConverterCalculator() {
       <Card className="border-primary/30">
         <CardContent className="pt-6 text-center">
           <p className="text-sm text-muted-foreground">{value} {from} =</p>
-          <p className="text-3xl font-bold text-primary mt-2">{formatNumber(result, locale)} {to}</p>
+          <p className="text-3xl font-bold text-primary mt-2">{formatQuantity(result)} {to}</p>
         </CardContent>
       </Card>
     </div>

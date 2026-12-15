@@ -6,7 +6,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { convertArea } from '@/lib/calculators/tools'
-import { formatNumber } from '@/lib/utils'
+import { formatQuantity } from '@/lib/utils'
 
 const UNITS = ['sqm', 'sqkm', 'hectare', 'sotka', 'sqft', 'acre'] as const
 
@@ -41,12 +41,12 @@ export default function AreaCalculator() {
         <Card className="border-primary/20">
           <CardHeader><CardTitle className="text-lg">{t.results}</CardTitle></CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{unitLabels.sqm}</span><span>{formatNumber(result.squareMeters, locale)}</span></div>
-            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{unitLabels.sqkm}</span><span>{formatNumber(result.squareKilometers, locale)}</span></div>
-            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{unitLabels.hectare}</span><span>{formatNumber(result.hectares, locale)}</span></div>
-            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{unitLabels.sotka}</span><span>{formatNumber(result.sotka, locale)}</span></div>
-            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{unitLabels.sqft}</span><span>{formatNumber(result.squareFeet, locale)}</span></div>
-            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{unitLabels.acre}</span><span>{formatNumber(result.acres, locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{unitLabels.sqm}</span><span>{formatQuantity(result.squareMeters)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{unitLabels.sqkm}</span><span>{formatQuantity(result.squareKilometers)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{unitLabels.hectare}</span><span>{formatQuantity(result.hectares)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{unitLabels.sotka}</span><span>{formatQuantity(result.sotka)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{unitLabels.sqft}</span><span>{formatQuantity(result.squareFeet)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{unitLabels.acre}</span><span>{formatQuantity(result.acres)}</span></div>
           </CardContent>
         </Card>
       )}

@@ -482,7 +482,7 @@ export function calculateOvertime(
     overtimeMultiplier = 1.0
     overtimePay = hourlyRate * overtimeHours
   } else {
-    overtimeMultiplier = 1.5 // average shown in UI
+    overtimeMultiplier = 1.5 // коэффициент первых двух часов; дальше ×2
     const first2h = Math.min(overtimeHours, 2)
     const rest = Math.max(0, overtimeHours - 2)
     overtimePay = hourlyRate * (first2h * 1.5 + rest * 2.0)

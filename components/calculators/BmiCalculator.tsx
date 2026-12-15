@@ -11,8 +11,8 @@ import { formatDecimal } from '@/lib/utils'
 
 export default function BmiCalculator() {
   const locale = useLocale()
-  const [weight, setWeight] = useState('')
-  const [height, setHeight] = useState('')
+  const [weight, setWeight] = useState('70')
+  const [height, setHeight] = useState('170')
 
   const result = useMemo(() => {
     const w = parseFloat(weight) || 0

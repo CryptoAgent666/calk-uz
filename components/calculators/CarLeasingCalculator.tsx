@@ -7,11 +7,11 @@ import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { Slider } from '@/components/ui/slider'
 import { calculateLeasing } from '@/lib/calculators/auto'
-import { formatCurrency, parseNumericInput } from '@/lib/utils'
+import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function CarLeasingCalculator() {
   const locale = useLocale()
-  const [carPrice, setCarPrice] = useState('300000000')
+  const [carPrice, setCarPrice] = useState('300 000 000')
   const [downPayment, setDownPayment] = useState('20')
   const [term, setTerm] = useState('36')
   const [rate, setRate] = useState('22')
@@ -50,11 +50,11 @@ export default function CarLeasingCalculator() {
             <Input id="car-leasing-car-price" type="text" inputMode="decimal" value={carPrice} onChange={(e) => setCarPrice(e.target.value)} className="mt-1 text-lg" />
           </div>
           <div>
-            <div className="flex justify-between gap-3 mb-2"><Label id="car-leasing-down-payment">{t.downPayment}</Label><span className="text-sm font-medium text-primary">{downPayment}%</span></div>
+            <div className="flex justify-between gap-3 mb-2"><Label id="car-leasing-down-payment">{t.downPayment}</Label><span className="text-sm font-medium text-primary">{formatDecimal(parseFloat(downPayment) || 0, 2, 0)}%</span></div>
             <Slider aria-labelledby="car-leasing-down-payment" value={[parseFloat(downPayment) || 0]} onValueChange={(v) => setDownPayment(String(Array.isArray(v) ? v[0] : v))} min={0} max={70} step={5} />
           </div>
           <div>
-            <div className="flex justify-between gap-3 mb-2"><Label id="car-leasing-rate">{t.rate}</Label><span className="text-sm font-medium text-primary">{rate}%</span></div>
+            <div className="flex justify-between gap-3 mb-2"><Label id="car-leasing-rate">{t.rate}</Label><span className="text-sm font-medium text-primary">{formatDecimal(parseFloat(rate) || 0, 2, 0)}%</span></div>
             <Slider aria-labelledby="car-leasing-rate" value={[parseFloat(rate) || 0]} onValueChange={(v) => setRate(String(Array.isArray(v) ? v[0] : v))} min={1} max={40} step={0.5} />
           </div>
           <div>
@@ -62,7 +62,7 @@ export default function CarLeasingCalculator() {
             <Slider aria-labelledby="car-leasing-term" value={[parseInt(term) || 0]} onValueChange={(v) => setTerm(String(Array.isArray(v) ? v[0] : v))} min={6} max={60} step={6} />
           </div>
           <div>
-            <div className="flex justify-between gap-3 mb-2"><Label id="car-leasing-residual">{t.residual}</Label><span className="text-sm font-medium text-primary">{residual}%</span></div>
+            <div className="flex justify-between gap-3 mb-2"><Label id="car-leasing-residual">{t.residual}</Label><span className="text-sm font-medium text-primary">{formatDecimal(parseFloat(residual) || 0, 2, 0)}%</span></div>
             <Slider aria-labelledby="car-leasing-residual" value={[parseFloat(residual) || 0]} onValueChange={(v) => setResidual(String(Array.isArray(v) ? v[0] : v))} min={0} max={40} step={5} />
           </div>
         </CardContent>

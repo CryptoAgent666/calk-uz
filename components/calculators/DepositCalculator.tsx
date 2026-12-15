@@ -2,7 +2,7 @@
 
 import { useState, useMemo } from 'react'
 import { useLocale } from 'next-intl'
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
+import { Card, CardContent } from '@/components/ui/card'
 import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { Slider } from '@/components/ui/slider'
@@ -12,7 +12,7 @@ import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function DepositCalculator() {
   const locale = useLocale()
-  const [amount, setAmount] = useState('10000000')
+  const [amount, setAmount] = useState('10 000 000')
   const [rate, setRate] = useState('23')
   const [term, setTerm] = useState('12')
   const [capitalization, setCapitalization] = useState<CapitalizationType>('monthly')
@@ -72,7 +72,7 @@ export default function DepositCalculator() {
           <div>
             <div className="flex justify-between gap-3 mb-2">
               <Label id="deposit-rate">{t.rate}</Label>
-              <span className="text-sm font-medium text-primary">{rate}%</span>
+              <span className="text-sm font-medium text-primary">{formatDecimal(parseFloat(rate) || 0, 2, 0)}%</span>
             </div>
             <Slider aria-labelledby="deposit-rate" value={[parseFloat(rate) || 0]} onValueChange={(v) => setRate(String(Array.isArray(v) ? v[0] : v))} min={1} max={35} step={0.5} />
           </div>

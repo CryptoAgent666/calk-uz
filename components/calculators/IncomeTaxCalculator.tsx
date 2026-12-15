@@ -11,7 +11,7 @@ import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function IncomeTaxCalculator() {
   const locale = useLocale()
-  const [income, setIncome] = useState('')
+  const [income, setIncome] = useState('10 000 000')
   const [isITPark, setIsITPark] = useState(false)
 
   const result = useMemo(() => {

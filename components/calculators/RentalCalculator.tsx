@@ -28,11 +28,11 @@ function yearWord(years: number): string {
 
 export default function RentalCalculator() {
   const locale = useLocale()
-  const [monthlyRent, setMonthlyRent] = useState('7000000')
-  const [utilities, setUtilities] = useState('500000')
+  const [monthlyRent, setMonthlyRent] = useState('7 000 000')
+  const [utilities, setUtilities] = useState('500 000')
   const [deposit, setDeposit] = useState('1')
   const [months, setMonths] = useState('12')
-  const [price, setPrice] = useState('720000000')
+  const [price, setPrice] = useState('720 000 000')
   const [downPayment, setDownPayment] = useState('20')
   const [mortgageRate, setMortgageRate] = useState(DEFAULT_MORTGAGE_RATE)
   const [term, setTerm] = useState('15')

@@ -6,7 +6,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { calculateRemittance } from '@/lib/calculators/unique'
-import { formatCurrency, formatNumber, formatMoney, formatDateTime, formatDecimal } from '@/lib/utils'
+import { formatCurrency, formatMoney, formatDateTime, formatDecimal } from '@/lib/utils'
 import { useCurrencyRates } from '@/lib/hooks/useCurrencyRates'
 import { USD_UZS_FALLBACK } from '@/lib/constants/fx'
 
@@ -52,6 +52,7 @@ export default function MoneyTransferCalculator() {
         results: 'Natijalar',
         sendAmount: 'Jo\'natma summasi',
         feeAmount: 'Komissiya',
+        perUsd: "so'm/$",
         receiveAmount: 'Qabul qiluvchi oladi',
         effectiveRate: 'Samarali kurs',
         placeholder: 'Summani kiriting',
@@ -69,6 +70,7 @@ export default function MoneyTransferCalculator() {
         results: 'Результаты',
         sendAmount: 'Сумма отправки',
         feeAmount: 'Комиссия',
+        perUsd: 'сум/$',
         receiveAmount: 'Получатель получит',
         effectiveRate: 'Эффективный курс',
         placeholder: 'Введите сумму',
@@ -80,6 +82,9 @@ export default function MoneyTransferCalculator() {
         rateNote: 'Курс загружается автоматически. При необходимости измените вручную.',
       }
 
+
+  // Доллары с центами: «$7,50», а не «$7,5»; целые суммы без «,00».
+  const usd = (x: number) => '$' + formatDecimal(x, 2, Number.isInteger(Math.round(x * 100) / 100) ? 0 : 2)
   return (
     <div className="space-y-6">
       <Card>
@@ -119,11 +124,11 @@ export default function MoneyTransferCalculator() {
           <CardContent className="space-y-3">
             <div className="flex justify-between gap-3">
               <span className="text-muted-foreground">{t.sendAmount}</span>
-              <span>${formatNumber(result.sendAmount, locale)}</span>
+              <span>{usd(result.sendAmount)}</span>
             </div>
             <div className="flex justify-between gap-3">
               <span className="text-muted-foreground">{t.feeAmount} ({formatDecimal(result.feePercent, 2, 0)}%)</span>
-              <span className="text-destructive">-${formatNumber(result.fee, locale)}</span>
+              <span className="text-destructive">−{usd(result.fee)}</span>
             </div>
             <div className="border-t pt-3 flex justify-between font-bold text-lg">
               <span>{t.receiveAmount}</span>
@@ -131,7 +136,7 @@ export default function MoneyTransferCalculator() {
             </div>
             <div className="flex justify-between gap-3 text-sm">
               <span className="text-muted-foreground">{t.effectiveRate}</span>
-              <span>{formatMoney(result.effectiveRate, locale)} UZS/$</span>
+              <span>{formatMoney(result.effectiveRate, locale)} {t.perUsd}</span>
             </div>
           </CardContent>
         </Card>

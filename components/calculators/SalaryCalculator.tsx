@@ -14,7 +14,7 @@ import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 export default function SalaryCalculator() {
   const locale = useLocale()
   const [mode, setMode] = useState<'gross-to-net' | 'net-to-gross'>('gross-to-net')
-  const [amount, setAmount] = useState('')
+  const [amount, setAmount] = useState('15 000 000')
   const [isITPark, setIsITPark] = useState(false)
   const [isBudgetOrg, setIsBudgetOrg] = useState(false)
 

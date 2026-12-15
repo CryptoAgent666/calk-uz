@@ -2,7 +2,7 @@
 
 import { useState, useMemo } from 'react'
 import { useLocale } from 'next-intl'
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
+import { Card, CardContent } from '@/components/ui/card'
 import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { Switch } from '@/components/ui/switch'
@@ -30,7 +30,7 @@ export default function CaloriesCalculator() {
     ? {
         weight: 'Vazn (kg)', height: 'Bo\'y (sm)', age: 'Yosh', isMale: 'Erkak',
         activity: 'Faollik darajasi', goal: 'Maqsad', results: 'Natijalar',
-        bmr: 'Bazal metabolizm', tdee: 'Kunlik kaloriya', target: 'Maqsadli kaloriya',
+        bmr: 'Bazal metabolizm', kcal: 'kkal', tdee: 'Kunlik kaloriya', target: 'Maqsadli kaloriya',
         protein: 'Oqsil (g)', fat: 'Yog\' (g)', carbs: 'Uglevodlar (g)',
         sedentary: 'Past', light: 'Engil', moderate: 'O\'rtacha', active: 'Yuqori', very_active: 'Juda yuqori',
         lose: 'Vazn yo\'qotish', maintain: 'Saqlash', gain: 'Vazn olish',
@@ -38,7 +38,7 @@ export default function CaloriesCalculator() {
     : {
         weight: 'Вес (кг)', height: 'Рост (см)', age: 'Возраст', isMale: 'Мужской пол',
         activity: 'Уровень активности', goal: 'Цель', results: 'Результаты',
-        bmr: 'Базальный метаболизм', tdee: 'Суточный расход', target: 'Целевые калории',
+        bmr: 'Базальный метаболизм', kcal: 'ккал', tdee: 'Суточный расход', target: 'Целевые калории',
         protein: 'Белки (г)', fat: 'Жиры (г)', carbs: 'Углеводы (г)',
         sedentary: 'Сидячий', light: 'Лёгкий', moderate: 'Умеренный', active: 'Активный', very_active: 'Очень активный',
         lose: 'Похудение', maintain: 'Поддержание', gain: 'Набор массы',
@@ -73,11 +73,11 @@ export default function CaloriesCalculator() {
       </Card>
       {result && (
         <div className="grid grid-cols-2 gap-4">
-          <Card className="border-primary/30 col-span-2"><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.target}</p><p className="text-3xl font-bold text-primary mt-1">{Math.round(result.targetCalories)} kcal</p></CardContent></Card>
+          <Card className="border-primary/30 col-span-2"><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.target}</p><p className="text-3xl font-bold text-primary mt-1">{formatNumber(Math.round(result.targetCalories), locale)} {t.kcal}</p></CardContent></Card>
           <Card><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.protein}</p><p className="text-xl font-bold mt-1">{Math.round(result.protein)}</p></CardContent></Card>
           <Card><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.fat}</p><p className="text-xl font-bold mt-1">{Math.round(result.fat)}</p></CardContent></Card>
           <Card><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.carbs}</p><p className="text-xl font-bold mt-1">{Math.round(result.carbs)}</p></CardContent></Card>
-          <Card><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.bmr}</p><p className="text-xl font-bold mt-1">{Math.round(result.bmr)}</p></CardContent></Card>
+          <Card><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.bmr}</p><p className="text-xl font-bold mt-1">{formatNumber(Math.round(result.bmr), locale)} {t.kcal}</p></CardContent></Card>
         </div>
       )}
     </div>

@@ -7,11 +7,11 @@ import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { Slider } from '@/components/ui/slider'
 import { calculateCredit } from '@/lib/calculators/credit'
-import { formatCurrency, parseNumericInput } from '@/lib/utils'
+import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function AutoCreditCalculator() {
   const locale = useLocale()
-  const [carPrice, setCarPrice] = useState('200000000')
+  const [carPrice, setCarPrice] = useState('200 000 000')
   const [downPaymentPercent, setDownPaymentPercent] = useState('30')
   const [rate, setRate] = useState('24')
   const [term, setTerm] = useState('36')
@@ -64,14 +64,14 @@ export default function AutoCreditCalculator() {
           <div>
             <div className="flex justify-between gap-3 mb-2">
               <Label id="auto-credit-down-payment">{t.downPayment}</Label>
-              <span className="text-sm font-medium text-primary">{downPaymentPercent}%</span>
+              <span className="text-sm font-medium text-primary">{formatDecimal(parseFloat(downPaymentPercent) || 0, 2, 0)}%</span>
             </div>
             <Slider aria-labelledby="auto-credit-down-payment" value={[parseFloat(downPaymentPercent) || 0]} onValueChange={(v) => setDownPaymentPercent(String(Array.isArray(v) ? v[0] : v))} min={0} max={90} step={5} />
           </div>
           <div>
             <div className="flex justify-between gap-3 mb-2">
               <Label id="auto-credit-rate">{t.rate}</Label>
-              <span className="text-sm font-medium text-primary">{rate}%</span>
+              <span className="text-sm font-medium text-primary">{formatDecimal(parseFloat(rate) || 0, 2, 0)}%</span>
             </div>
             <Slider aria-labelledby="auto-credit-rate" value={[parseFloat(rate) || 0]} onValueChange={(v) => setRate(String(Array.isArray(v) ? v[0] : v))} min={1} max={50} step={0.5} />
           </div>

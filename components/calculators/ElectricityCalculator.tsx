@@ -11,7 +11,7 @@ import { formatCurrency, formatNumber } from '@/lib/utils'
 
 export default function ElectricityCalculator() {
   const locale = useLocale()
-  const [consumption, setConsumption] = useState('')
+  const [consumption, setConsumption] = useState('700')
   const [hasElectricStove, setHasElectricStove] = useState(false)
   const [noGasWinter, setNoGasWinter] = useState(false)
 
@@ -23,20 +23,20 @@ export default function ElectricityCalculator() {
 
   const t = locale === 'uz'
     ? {
-        consumption: 'Iste\'mol (kVt*soat)', electricStove: "Markazlashgan elektr plitali ko'p kvartirali uy",
+        consumption: 'Iste\'mol (kVt·soat)', electricStove: "Markazlashgan elektr plitali ko'p kvartirali uy",
         noGas: "Gazsiz uy, noyabr–fevral",
         noGasNote: "Uy hokimlik tasdiqlagan gaz yo'q yoki gaz yetkazish qiyin hududlar ro'yxatida bo'lsa, birinchi bosqich me'yori 200 emas, 350 kVt·soat (2026-yil 1-noyabrdan). Qoraqalpog'iston va Xorazmda — oktabrdan.",
         results: 'Natijalar', breakdown: 'Tarif bo\'yicha', from: 'dan', to: 'gacha',
         rate: 'Tarif', cost: 'Summa', discount: 'Chegirma (elektr plita)',
-        total: 'Jami to\'lov', placeholder: 'kVt*soatni kiriting', unit: 'kVt·soat', currency: "so'm",
+        total: 'Jami to\'lov', placeholder: 'kVt·soatni kiriting', unit: 'kVt·soat', currency: "so'm",
       }
     : {
-        consumption: 'Потребление (кВт*ч)', electricStove: 'Многоквартирный дом с централизованными электроплитами',
+        consumption: 'Потребление (кВт·ч)', electricStove: 'Многоквартирный дом с централизованными электроплитами',
         noGas: 'Дом без газа, ноябрь–февраль',
         noGasNote: 'Если дом в утверждённом хокимиятом списке негазифицированных или с затруднённой подачей газа, норма первой ступени — 350 кВт·ч вместо 200 (с 1 ноября 2026 года). В Каракалпакстане и Хорезме — с октября.',
         results: 'Результаты', breakdown: 'По тарифам', from: 'от', to: 'до',
         rate: 'Тариф', cost: 'Сумма', discount: 'Скидка (эл. плита)',
-        total: 'Итого к оплате', placeholder: 'Введите кВт*ч', unit: 'кВт·ч', currency: 'сум',
+        total: 'Итого к оплате', placeholder: 'Введите кВт·ч', unit: 'кВт·ч', currency: 'сум',
       }
 
   return (

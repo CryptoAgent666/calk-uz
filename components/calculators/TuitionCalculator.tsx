@@ -9,14 +9,15 @@ import { formatCurrency, parseNumericInput } from '@/lib/utils'
 
 export default function TuitionCalculator() {
   const locale = useLocale()
-  const [annualTuition, setAnnualTuition] = useState('')
+  const [annualTuition, setAnnualTuition] = useState('15 000 000')
   const [years, setYears] = useState('4')
   const [annualIncrease, setAnnualIncrease] = useState('10')
 
   const result = useMemo(() => {
     const tuition = parseNumericInput(annualTuition) || 0
-    const y = parseInt(years) || 0
-    const inc = parseFloat(annualIncrease) || 0
+    // До 20 лет обучения: огромное число в поле строило таблицу на миллиарды строк.
+    const y = Math.min(parseInt(years) || 0, 20)
+    const inc = Math.min(Math.max(parseFloat(annualIncrease) || 0, -50), 100)
     if (tuition <= 0 || y <= 0) return null
     let total = 0
     const breakdown: { year: number; amount: number }[] = []

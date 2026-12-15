@@ -11,17 +11,18 @@ import { formatCurrency, parseNumericInput } from '@/lib/utils'
 
 export default function EarlyRepaymentCalculator() {
   const locale = useLocale()
-  const [amount, setAmount] = useState('')
-  const [rate, setRate] = useState('24')
-  const [term, setTerm] = useState('24')
-  const [earlyMonth, setEarlyMonth] = useState('6')
-  const [earlyAmount, setEarlyAmount] = useState('')
+  const [amount, setAmount] = useState('100 000 000')
+  const [rate, setRate] = useState('22')
+  const [term, setTerm] = useState('60')
+  const [earlyMonth, setEarlyMonth] = useState('12')
+  const [earlyAmount, setEarlyAmount] = useState('20 000 000')
   const [reduceType, setReduceType] = useState<'term' | 'payment'>('term')
 
   const result = useMemo(() => {
     const a = parseNumericInput(amount) || 0
     const r = parseFloat(rate) || 0
-    const t = parseInt(term) || 0
+    // Срок до 50 лет: огромное число в поле иначе вешает расчёт графика.
+    const t = Math.min(parseInt(term) || 0, 600)
     const em = parseInt(earlyMonth) || 0
     const ea = parseNumericInput(earlyAmount) || 0
     if (a <= 0 || r <= 0 || t <= 0 || em <= 0 || ea <= 0 || em > t) return null

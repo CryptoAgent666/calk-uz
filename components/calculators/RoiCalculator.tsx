@@ -10,8 +10,8 @@ import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function RoiCalculator() {
   const locale = useLocale()
-  const [investment, setInvestment] = useState('')
-  const [monthlyReturns, setMonthlyReturns] = useState('')
+  const [investment, setInvestment] = useState('100 000 000')
+  const [monthlyReturns, setMonthlyReturns] = useState('10 000 000')
   const [period, setPeriod] = useState('12')
 
   const result = useMemo(() => {

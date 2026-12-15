@@ -7,11 +7,11 @@ import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { Slider } from '@/components/ui/slider'
 import { calculateCredit } from '@/lib/calculators/credit'
-import { formatCurrency, parseNumericInput } from '@/lib/utils'
+import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function InstallmentCalculator() {
   const locale = useLocale()
-  const [price, setPrice] = useState('')
+  const [price, setPrice] = useState('8 000 000')
   const [rate, setRate] = useState('0')
   const [term, setTerm] = useState('12')
 
@@ -54,7 +54,7 @@ export default function InstallmentCalculator() {
           <div>
             <div className="flex justify-between gap-3 mb-2">
               <Label id="installment-rate">{t.rate}</Label>
-              <span className="text-sm font-medium text-primary">{rate}%</span>
+              <span className="text-sm font-medium text-primary">{formatDecimal(parseFloat(rate) || 0, 2, 0)}%</span>
             </div>
             <Slider aria-labelledby="installment-rate" value={[parseFloat(rate) || 0]} onValueChange={(v) => setRate(String(Array.isArray(v) ? v[0] : v))} min={0} max={50} step={0.5} />
           </div>

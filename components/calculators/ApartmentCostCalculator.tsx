@@ -10,8 +10,8 @@ import { BRV } from '@/lib/constants/brv'
 
 export default function ApartmentCostCalculator() {
   const locale = useLocale()
-  const [area, setArea] = useState('')
-  const [pricePerM2, setPricePerM2] = useState('')
+  const [area, setArea] = useState('60')
+  const [pricePerM2, setPricePerM2] = useState('12 000 000')
 
   const result = useMemo(() => {
     const a = parseFloat(area) || 0

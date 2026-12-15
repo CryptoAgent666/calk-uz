@@ -113,6 +113,15 @@ function calculateDifferentiated(amount: number, monthlyRate: number, termMonths
   }
 }
 
+/**
+ * Досрочное погашение аннуитетного кредита.
+ *
+ * Досрочный взнос вносится вместе с обычным платежом месяца `earlyPaymentMonth`:
+ * к этому моменту сделано `earlyPaymentMonth` обычных платежей. Так считают банки,
+ * и так посчитан пример в статье (100 млн, 22%, 5 лет, 20 млн через 12 месяцев:
+ * срок −15 месяцев и ~21,9 млн экономии, или платёж ~2 130 000 и ~10,2 млн).
+ * Последний платёж при сокращении срока неполный — платится только остаток.
+ */
 export function calculateEarlyRepayment(
   originalAmount: number,
   annualRate: number,
@@ -123,40 +132,46 @@ export function calculateEarlyRepayment(
 ): { savedInterest: number; newTermMonths: number; newMonthlyPayment: number } {
   const monthlyRate = annualRate / 100 / 12
   const originalResult = calculateAnnuity(originalAmount, monthlyRate, termMonths)
+  const payment = originalResult.monthlyPayment
+  const paidMonths = Math.min(Math.max(Math.round(earlyPaymentMonth), 0), termMonths)
 
-  let remainingBalance = originalAmount
-  for (let m = 1; m < earlyPaymentMonth; m++) {
-    const interest = remainingBalance * monthlyRate
-    const principal = originalResult.monthlyPayment - interest
-    remainingBalance -= principal
+  let balance = originalAmount
+  let interestPaid = 0
+  for (let m = 1; m <= paidMonths; m++) {
+    const interest = balance * monthlyRate
+    interestPaid += interest
+    balance -= payment - interest
   }
 
-  remainingBalance -= earlyPaymentAmount
-  if (remainingBalance <= 0) {
-    return { savedInterest: originalResult.totalInterest, newTermMonths: earlyPaymentMonth, newMonthlyPayment: 0 }
+  balance -= earlyPaymentAmount
+  if (balance <= 0.005) {
+    return {
+      savedInterest: Math.max(0, originalResult.totalInterest - interestPaid),
+      newTermMonths: paidMonths,
+      newMonthlyPayment: 0,
+    }
   }
 
   if (reduceType === 'term') {
-    const newResult = calculateAnnuity(remainingBalance, monthlyRate, termMonths - earlyPaymentMonth)
-    let actualTerm = 0
-    let bal = remainingBalance
-    while (bal > 0 && actualTerm < termMonths) {
-      const interest = bal * monthlyRate
-      const principal = originalResult.monthlyPayment - interest
-      if (principal <= 0) break
-      bal -= principal
-      actualTerm++
+    let months = 0
+    while (balance > 0.005 && months < termMonths) {
+      const interest = balance * monthlyRate
+      interestPaid += interest
+      balance -= Math.min(payment, balance + interest) - interest
+      months++
     }
-    const newTotalPayment = (earlyPaymentMonth - 1) * originalResult.monthlyPayment + earlyPaymentAmount + actualTerm * originalResult.monthlyPayment
-    const savedInterest = originalResult.totalPayment - newTotalPayment
-    return { savedInterest: Math.max(0, savedInterest), newTermMonths: earlyPaymentMonth + actualTerm, newMonthlyPayment: originalResult.monthlyPayment }
-  } else {
-    const remainingMonths = termMonths - earlyPaymentMonth
-    const newResult = calculateAnnuity(remainingBalance, monthlyRate, remainingMonths)
-    const savedInterest = originalResult.totalInterest - (
-      (earlyPaymentMonth - 1) * originalResult.monthlyPayment - (originalAmount - remainingBalance - earlyPaymentAmount) +
-      newResult.totalInterest
-    )
-    return { savedInterest: Math.max(0, savedInterest), newTermMonths: termMonths, newMonthlyPayment: newResult.monthlyPayment }
+    return {
+      savedInterest: Math.max(0, originalResult.totalInterest - interestPaid),
+      newTermMonths: paidMonths + months,
+      newMonthlyPayment: payment,
+    }
+  }
+
+  const remainingMonths = termMonths - paidMonths
+  const newResult = calculateAnnuity(balance, monthlyRate, remainingMonths)
+  return {
+    savedInterest: Math.max(0, originalResult.totalInterest - interestPaid - newResult.totalInterest),
+    newTermMonths: termMonths,
+    newMonthlyPayment: newResult.monthlyPayment,
   }
 }

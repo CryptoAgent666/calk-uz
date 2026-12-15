@@ -11,13 +11,13 @@ import { formatCurrency } from '@/lib/utils'
 
 export default function HeatingCalculator() {
   const locale = useLocale()
-  const [area, setArea] = useState('')
+  const [area, setArea] = useState('60')
   const [days, setDays] = useState('30')
   const [rate, setRate] = useState(String(HEATING_RATE_PER_M2_DAY))
 
   const result = useMemo(() => {
     const a = parseFloat(area) || 0
-    const d = parseInt(days) || 30
+    const d = Math.min(Math.max(parseInt(days) || 30, 0), 31)
     if (a <= 0) return null
     const r = parseFloat(rate.replace(',', '.'))
     return calculateHeating(a, d, Number.isFinite(r) && r >= 0 ? r : HEATING_RATE_PER_M2_DAY)

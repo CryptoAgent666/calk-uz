@@ -10,8 +10,8 @@ import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function TaxPenaltyCalculator() {
   const locale = useLocale()
-  const [debt, setDebt] = useState('')
-  const [days, setDays] = useState('')
+  const [debt, setDebt] = useState('5 000 000')
+  const [days, setDays] = useState('60')
 
   const result = useMemo(() => {
     const d = parseNumericInput(debt) || 0

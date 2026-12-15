@@ -1,19 +1,18 @@
 'use client'
 
-import { useState, useEffect, useMemo } from 'react'
+import { useState, useMemo } from 'react'
 import { useLocale } from 'next-intl'
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
+import { Card, CardContent } from '@/components/ui/card'
 import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
-import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
-import { Badge } from '@/components/ui/badge'
+import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { Slider } from '@/components/ui/slider'
 import { calculateCredit, type CreditResult } from '@/lib/calculators/credit'
 import { formatCurrency, parseNumericInput, formatMoney, formatDecimal } from '@/lib/utils'
 
 export default function CreditCalculator() {
   const locale = useLocale()
-  const [amount, setAmount] = useState('10000000')
+  const [amount, setAmount] = useState('10 000 000')
   const [rate, setRate] = useState('24')
   const [term, setTerm] = useState('12')
   const [type, setType] = useState<'annuity' | 'differentiated'>('annuity')
@@ -89,7 +88,7 @@ export default function CreditCalculator() {
           <div>
             <div className="flex justify-between gap-3 mb-2">
               <Label id="credit-rate">{t.rate}</Label>
-              <span className="text-sm font-medium text-primary">{rate}%</span>
+              <span className="text-sm font-medium text-primary">{formatDecimal(parseFloat(rate) || 0, 2, 0)}%</span>
             </div>
             <Slider aria-labelledby="credit-rate"
               value={[parseFloat(rate) || 0]}

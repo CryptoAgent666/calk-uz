@@ -10,18 +10,19 @@ import { formatCurrency, parseNumericInput } from '@/lib/utils'
 
 export default function RefinancingCalculator() {
   const locale = useLocale()
-  const [remainingDebt, setRemainingDebt] = useState('')
-  const [currentRate, setCurrentRate] = useState('28')
-  const [currentTerm, setCurrentTerm] = useState('18')
-  const [newRate, setNewRate] = useState('22')
-  const [newTerm, setNewTerm] = useState('18')
+  const [remainingDebt, setRemainingDebt] = useState('150 000 000')
+  const [currentRate, setCurrentRate] = useState('22')
+  const [currentTerm, setCurrentTerm] = useState('60')
+  const [newRate, setNewRate] = useState('17')
+  const [newTerm, setNewTerm] = useState('60')
 
   const result = useMemo(() => {
     const debt = parseNumericInput(remainingDebt) || 0
     const cr = parseFloat(currentRate) || 0
-    const ct = parseInt(currentTerm) || 0
+    // Сроки до 50 лет: огромное число в поле строило график на миллиарды месяцев и роняло вкладку.
+    const ct = Math.min(parseInt(currentTerm) || 0, 600)
     const nr = parseFloat(newRate) || 0
-    const nt = parseInt(newTerm) || 0
+    const nt = Math.min(parseInt(newTerm) || 0, 600)
     if (debt <= 0 || cr <= 0 || ct <= 0 || nr <= 0 || nt <= 0) return null
     const current = calculateCredit({ amount: debt, annualRate: cr, termMonths: ct, type: 'annuity' })
     const refined = calculateCredit({ amount: debt, annualRate: nr, termMonths: nt, type: 'annuity' })

@@ -17,7 +17,7 @@ export default function WaterCalculator() {
   const [regionId, setRegionId] = useState(DEFAULT_REGION_ID)
   const [hasSewerage, setHasSewerage] = useState(true)
   const [centralHotWater, setCentralHotWater] = useState(() => getUtilityRegion(DEFAULT_REGION_ID).water.centralHotWaterDefault)
-  const [coldWater, setColdWater] = useState('')
+  const [coldWater, setColdWater] = useState('10')
   const [hotWater, setHotWater] = useState('')
   const [hotRate, setHotRate] = useState(String(WATER_HOT_RATE))
 

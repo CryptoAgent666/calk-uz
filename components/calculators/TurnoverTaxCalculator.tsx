@@ -10,12 +10,12 @@ import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function TurnoverTaxCalculator() {
   const locale = useLocale()
-  const [revenue, setRevenue] = useState('')
+  const [revenue, setRevenue] = useState('500 000 000')
   const [rate, setRate] = useState('4')
 
   const result = useMemo(() => {
     const val = parseNumericInput(revenue) || 0
-    const r = parseFloat(rate) || 4
+    const r = Math.min(Math.max(parseFloat(rate) || 4, 0), 100)
     if (val <= 0) return null
     return calculateTurnoverTax(val, r / 100)
   }, [revenue, rate])

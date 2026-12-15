@@ -7,11 +7,11 @@ import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { Slider } from '@/components/ui/slider'
 import { calculateCredit } from '@/lib/calculators/credit'
-import { formatCurrency, parseNumericInput } from '@/lib/utils'
+import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function EducationLoanCalculator() {
   const locale = useLocale()
-  const [amount, setAmount] = useState('')
+  const [amount, setAmount] = useState('120 000 000')
   const [rate, setRate] = useState('14')
   const [term, setTerm] = useState('48')
 
@@ -33,7 +33,7 @@ export default function EducationLoanCalculator() {
         <CardContent className="pt-6 space-y-5">
           <div><Label htmlFor="education-loan-amount">{t.amount}</Label><Input id="education-loan-amount" type="text" inputMode="decimal" placeholder={t.placeholder} value={amount} onChange={(e) => setAmount(e.target.value)} className="mt-1 text-lg" /></div>
           <div>
-            <div className="flex justify-between gap-3 mb-2"><Label id="education-loan-rate">{t.rate}</Label><span className="text-sm font-medium text-primary">{rate}%</span></div>
+            <div className="flex justify-between gap-3 mb-2"><Label id="education-loan-rate">{t.rate}</Label><span className="text-sm font-medium text-primary">{formatDecimal(parseFloat(rate) || 0, 2, 0)}%</span></div>
             <Slider aria-labelledby="education-loan-rate" value={[parseFloat(rate) || 0]} onValueChange={(v) => setRate(String(Array.isArray(v) ? v[0] : v))} min={1} max={30} step={0.5} />
           </div>
           <div>

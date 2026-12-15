@@ -12,12 +12,12 @@ import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 export default function VatCalculator() {
   const locale = useLocale()
   const [mode, setMode] = useState<'add' | 'extract'>('add')
-  const [amount, setAmount] = useState('')
+  const [amount, setAmount] = useState('1 000 000')
   const [customRate, setCustomRate] = useState('12')
 
   const result = useMemo<VatResult | null>(() => {
     const a = parseNumericInput(amount) || 0
-    const r = parseFloat(customRate) || 12
+    const r = Math.min(Math.max(parseFloat(customRate) || 12, 0), 100)
     if (a <= 0) return null
     return mode === 'add' ? addVat(a, r / 100) : extractVat(a, r / 100)
   }, [amount, mode, customRate])

@@ -2,17 +2,17 @@
 
 import { useState, useMemo } from 'react'
 import { useLocale } from 'next-intl'
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
+import { Card, CardContent } from '@/components/ui/card'
 import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { Slider } from '@/components/ui/slider'
 import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { calculateCredit } from '@/lib/calculators/credit'
-import { formatCurrency, formatNumber, parseNumericInput, formatDecimal } from '@/lib/utils'
+import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function MortgageCalculator() {
   const locale = useLocale()
-  const [propertyPrice, setPropertyPrice] = useState('500000000')
+  const [propertyPrice, setPropertyPrice] = useState('500 000 000')
   const [downPaymentPercent, setDownPaymentPercent] = useState('20')
   const [rate, setRate] = useState('22')
   const [term, setTerm] = useState('180')
@@ -72,14 +72,14 @@ export default function MortgageCalculator() {
           <div>
             <div className="flex justify-between gap-3 mb-2">
               <Label id="mortgage-down-payment">{t.downPayment}</Label>
-              <span className="text-sm font-medium text-primary">{downPaymentPercent}%</span>
+              <span className="text-sm font-medium text-primary">{formatDecimal(parseFloat(downPaymentPercent) || 0, 2, 0)}%</span>
             </div>
             <Slider aria-labelledby="mortgage-down-payment" value={[parseFloat(downPaymentPercent) || 0]} onValueChange={(v) => setDownPaymentPercent(String(Array.isArray(v) ? v[0] : v))} min={0} max={90} step={5} />
           </div>
           <div>
             <div className="flex justify-between gap-3 mb-2">
               <Label id="mortgage-rate">{t.rate}</Label>
-              <span className="text-sm font-medium text-primary">{rate}%</span>
+              <span className="text-sm font-medium text-primary">{formatDecimal(parseFloat(rate) || 0, 2, 0)}%</span>
             </div>
             <Slider aria-labelledby="mortgage-rate" value={[parseFloat(rate) || 0]} onValueChange={(v) => setRate(String(Array.isArray(v) ? v[0] : v))} min={1} max={40} step={0.5} />
           </div>

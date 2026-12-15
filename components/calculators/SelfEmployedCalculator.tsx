@@ -10,7 +10,7 @@ import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function SelfEmployedCalculator() {
   const locale = useLocale()
-  const [revenue, setRevenue] = useState('')
+  const [revenue, setRevenue] = useState('96 000 000')
 
   const result = useMemo(() => {
     const val = parseNumericInput(revenue) || 0

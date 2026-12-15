@@ -7,12 +7,12 @@ import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { Switch } from '@/components/ui/switch'
 import { calculateOvertime } from '@/lib/calculators/social'
-import { formatCurrency, parseNumericInput } from '@/lib/utils'
+import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function OvertimeCalculator() {
   const locale = useLocale()
-  const [salary, setSalary] = useState('')
-  const [hours, setHours] = useState('')
+  const [salary, setSalary] = useState('10 000 000')
+  const [hours, setHours] = useState('4')
   const [isHoliday, setIsHoliday] = useState(false)
 
   const result = useMemo(() => {
@@ -30,6 +30,8 @@ export default function OvertimeCalculator() {
         results: 'Natijalar',
         hourlyRate: 'Soatlik stavka',
         multiplier: 'Koeffitsiyent',
+        holidayRate: '×1 okladdan tashqari',
+        hoursUnit: 'soat',
         overtimePay: 'Qo\'shimcha haq',
         placeholder: 'Summani kiriting',
       }
@@ -40,6 +42,8 @@ export default function OvertimeCalculator() {
         results: 'Результаты',
         hourlyRate: 'Часовая ставка',
         multiplier: 'Коэффициент',
+        holidayRate: '×1 сверх оклада',
+        hoursUnit: 'ч',
         overtimePay: 'Оплата переработки',
         placeholder: 'Введите сумму',
       }
@@ -73,10 +77,23 @@ export default function OvertimeCalculator() {
               <span className="text-muted-foreground">{t.hourlyRate}</span>
               <span>{formatCurrency(result.hourlyRate, 'UZS', locale)}</span>
             </div>
-            <div className="flex justify-between gap-3">
-              <span className="text-muted-foreground">{t.multiplier}</span>
-              <span>x{result.overtimeMultiplier}</span>
-            </div>
+            {isHoliday ? (
+              <div className="flex justify-between gap-3">
+                <span className="text-muted-foreground">{t.multiplier}</span>
+                <span>{t.holidayRate}</span>
+              </div>
+            ) : (
+              // ТК ст. 262: первые два часа — в полуторном размере, дальше — в двойном.
+              [
+                { h: Math.min(result.overtimeHours, 2), k: 1.5 },
+                { h: Math.max(result.overtimeHours - 2, 0), k: 2 },
+              ].filter((part) => part.h > 0).map((part) => (
+                <div key={part.k} className="flex justify-between gap-3">
+                  <span className="text-muted-foreground">{formatDecimal(part.h, 1, 0)} {t.hoursUnit} × {formatDecimal(part.k, 1, 0)}</span>
+                  <span>{formatCurrency(result.hourlyRate * part.h * part.k, 'UZS', locale)}</span>
+                </div>
+              ))
+            )}
             <div className="border-t pt-3 flex justify-between font-bold text-lg">
               <span>{t.overtimePay}</span>
               <span className="text-primary">{formatCurrency(result.overtimePay, 'UZS', locale)}</span>

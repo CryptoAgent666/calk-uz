@@ -11,8 +11,8 @@ import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function PropertyTaxCalculator() {
   const locale = useLocale()
-  const [cadastralValue, setCadastralValue] = useState('')
-  const [area, setArea] = useState('')
+  const [cadastralValue, setCadastralValue] = useState('500 000 000')
+  const [area, setArea] = useState('80')
   const [isLegalEntity, setIsLegalEntity] = useState(false)
   // Ступень 0,64% (свыше 500 м²) есть только для городов — ст. 422 НК.
   const [isCity, setIsCity] = useState(true)
