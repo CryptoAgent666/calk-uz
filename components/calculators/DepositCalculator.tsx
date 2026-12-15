@@ -8,7 +8,7 @@ import { Input } from '@/components/ui/input'
 import { Slider } from '@/components/ui/slider'
 import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { calculateDeposit, type CapitalizationType } from '@/lib/calculators/deposit'
-import { formatCurrency, parseNumericInput } from '@/lib/utils'
+import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function DepositCalculator() {
   const locale = useLocale()
@@ -70,14 +70,14 @@ export default function DepositCalculator() {
             <Input id="deposit-amount" type="text" inputMode="decimal" placeholder={t.placeholder} value={amount} onChange={(e) => setAmount(e.target.value)} className="mt-1 text-lg" />
           </div>
           <div>
-            <div className="flex justify-between mb-2">
+            <div className="flex justify-between gap-3 mb-2">
               <Label id="deposit-rate">{t.rate}</Label>
               <span className="text-sm font-medium text-primary">{rate}%</span>
             </div>
             <Slider aria-labelledby="deposit-rate" value={[parseFloat(rate) || 0]} onValueChange={(v) => setRate(String(Array.isArray(v) ? v[0] : v))} min={1} max={35} step={0.5} />
           </div>
           <div>
-            <div className="flex justify-between mb-2">
+            <div className="flex justify-between gap-3 mb-2">
               <Label id="deposit-term">{t.term}</Label>
               <span className="text-sm font-medium text-primary">{term} {locale === 'uz' ? 'oy' : 'мес.'}</span>
             </div>
@@ -86,7 +86,7 @@ export default function DepositCalculator() {
           <div>
             <Label>{t.capitalization}</Label>
             <Tabs value={capitalization} onValueChange={(v) => setCapitalization(v as CapitalizationType)} className="mt-1">
-              <TabsList className="grid w-full grid-cols-4">
+              <TabsList className="grid w-full grid-cols-2 sm:grid-cols-4">
                 <TabsTrigger value="none">{t.none}</TabsTrigger>
                 <TabsTrigger value="monthly">{t.monthly}</TabsTrigger>
                 <TabsTrigger value="quarterly">{t.quarterly}</TabsTrigger>
@@ -118,7 +118,7 @@ export default function DepositCalculator() {
           <Card>
             <CardContent className="pt-4 text-center">
               <p className="text-sm text-muted-foreground">{t.effectiveRate}</p>
-              <p className="text-xl font-bold mt-1">{result.effectiveRate.toFixed(2)}%</p>
+              <p className="text-xl font-bold mt-1">{formatDecimal(result.effectiveRate, 2)}%</p>
             </CardContent>
           </Card>
         </div>

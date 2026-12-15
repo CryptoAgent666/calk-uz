@@ -117,12 +117,6 @@ export default function HomePageClient({ richIntro }: HomePageClientProps = {}) 
     [search, filteredCalculators]
   )
 
-  // Reopen and reset the cursor whenever the query changes.
-  useEffect(() => {
-    setOpen(search.trim().length > 0)
-    setHighlight(-1)
-  }, [search])
-
   // Close on outside click — a dropdown that survives a click elsewhere reads as stuck.
   useEffect(() => {
     if (!open) return
@@ -244,7 +238,12 @@ export default function HomePageClient({ richIntro }: HomePageClientProps = {}) 
                   placeholder={t("hero_search_placeholder")}
                   aria-label={t("hero_search_placeholder").replace(/\.+$/, "")}
                   value={search}
-                  onChange={(e) => setSearch(e.target.value)}
+                  onChange={(e) => {
+                    // Reopen and reset the cursor whenever the query changes.
+                    setSearch(e.target.value)
+                    setOpen(e.target.value.trim().length > 0)
+                    setHighlight(-1)
+                  }}
                   onKeyDown={onSearchKeyDown}
                   onFocus={() => search.trim() && setOpen(true)}
                   // Clicking an already-focused input fires no focus event, so

@@ -6,7 +6,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { calculateTaxPenalty } from '@/lib/calculators/tax'
-import { formatCurrency, parseNumericInput } from '@/lib/utils'
+import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function TaxPenaltyCalculator() {
   const locale = useLocale()
@@ -63,11 +63,11 @@ export default function TaxPenaltyCalculator() {
             <CardTitle className="text-lg">{t.results}</CardTitle>
           </CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between">
+            <div className="flex justify-between gap-3">
               <span className="text-muted-foreground">{t.dailyRate}</span>
-              <span>{result.dailyRate.toFixed(4)}%</span>
+              <span>{formatDecimal(result.dailyRate, 4)}%</span>
             </div>
-            <div className="flex justify-between">
+            <div className="flex justify-between gap-3">
               <span className="text-muted-foreground">{t.totalPenalty}</span>
               <span className="text-destructive">{formatCurrency(result.totalPenalty, 'UZS', locale)}</span>
             </div>

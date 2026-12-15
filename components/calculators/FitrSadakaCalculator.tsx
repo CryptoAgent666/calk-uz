@@ -23,7 +23,7 @@ export default function FitrSadakaCalculator() {
 
   const result = useMemo(() => {
     const fm = parseInt(familyMembers) || 0
-    const ppk = parseFloat(pricePerKg) || 0
+    const ppk = Math.max(parseFloat(pricePerKg) || 0, 0)
     if (fm <= 0) return null
     return calculateFitrSadaqa(fm, productType, ppk)
   }, [familyMembers, productType, pricePerKg])
@@ -82,8 +82,8 @@ export default function FitrSadakaCalculator() {
         <Card className="border-primary/20">
           <CardHeader><CardTitle className="text-lg">{t.results}</CardTitle></CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.perPerson}</span><span>{formatCurrency(result.amountPerPerson, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.totalKg}</span><span>{result.inKg}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.perPerson}</span><span>{formatCurrency(result.amountPerPerson, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.totalKg}</span><span>{result.inKg}</span></div>
             <div className="border-t pt-3 flex justify-between font-bold text-lg"><span>{t.totalAmount}</span><span className="text-primary">{formatCurrency(result.totalAmount, 'UZS', locale)}</span></div>
           </CardContent>
         </Card>

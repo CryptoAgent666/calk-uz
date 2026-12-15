@@ -7,7 +7,7 @@ import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { calculatePercentage, calculateWhatPercent, calculatePercentChange } from '@/lib/calculators/tools'
-import { formatNumber } from '@/lib/utils'
+import { formatNumber, formatDecimal } from '@/lib/utils'
 
 export default function PercentageCalculator() {
   const locale = useLocale()
@@ -39,7 +39,7 @@ export default function PercentageCalculator() {
       }
 
   const formatResult = (r: number) => {
-    if (mode === 'what_percent' || mode === 'percent_change') return `${r.toFixed(2)}%`
+    if (mode === 'what_percent' || mode === 'percent_change') return `${formatDecimal(r, 2, 0)}%`
     return formatNumber(r, locale)
   }
 

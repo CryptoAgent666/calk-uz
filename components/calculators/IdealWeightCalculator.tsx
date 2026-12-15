@@ -7,6 +7,7 @@ import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { Switch } from '@/components/ui/switch'
 import { calculateIdealWeight } from '@/lib/calculators/health'
+import { formatDecimal } from '@/lib/utils'
 
 export default function IdealWeightCalculator() {
   const locale = useLocale()
@@ -35,11 +36,11 @@ export default function IdealWeightCalculator() {
         <Card className="border-primary/20">
           <CardHeader><CardTitle className="text-lg">{t.results}</CardTitle></CardHeader>
           <CardContent className="space-y-3">
-            <div className="border-b pb-3 flex justify-between font-bold text-lg"><span>{t.average}</span><span className="text-primary">{result.average.toFixed(1)} {t.unit}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.devine}</span><span>{result.devine.toFixed(1)} {t.unit}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.robinson}</span><span>{result.robinson.toFixed(1)} {t.unit}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.miller}</span><span>{result.miller.toFixed(1)} {t.unit}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.hamwi}</span><span>{result.hamwi.toFixed(1)} {t.unit}</span></div>
+            <div className="border-b pb-3 flex justify-between font-bold text-lg"><span>{t.average}</span><span className="text-primary">{formatDecimal(result.average, 1)} {t.unit}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.devine}</span><span>{formatDecimal(result.devine, 1)} {t.unit}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.robinson}</span><span>{formatDecimal(result.robinson, 1)} {t.unit}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.miller}</span><span>{formatDecimal(result.miller, 1)} {t.unit}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.hamwi}</span><span>{formatDecimal(result.hamwi, 1)} {t.unit}</span></div>
           </CardContent>
         </Card>
       )}

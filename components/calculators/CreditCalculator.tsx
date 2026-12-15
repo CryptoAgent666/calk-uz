@@ -9,7 +9,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { Badge } from '@/components/ui/badge'
 import { Slider } from '@/components/ui/slider'
 import { calculateCredit, type CreditResult } from '@/lib/calculators/credit'
-import { formatCurrency, parseNumericInput, formatMoney } from '@/lib/utils'
+import { formatCurrency, parseNumericInput, formatMoney, formatDecimal } from '@/lib/utils'
 
 export default function CreditCalculator() {
   const locale = useLocale()
@@ -87,7 +87,7 @@ export default function CreditCalculator() {
           </div>
 
           <div>
-            <div className="flex justify-between mb-2">
+            <div className="flex justify-between gap-3 mb-2">
               <Label id="credit-rate">{t.rate}</Label>
               <span className="text-sm font-medium text-primary">{rate}%</span>
             </div>
@@ -101,7 +101,7 @@ export default function CreditCalculator() {
           </div>
 
           <div>
-            <div className="flex justify-between mb-2">
+            <div className="flex justify-between gap-3 mb-2">
               <Label id="credit-term">{t.term}</Label>
               <span className="text-sm font-medium text-primary">{term} {locale === 'uz' ? 'oy' : 'мес.'}</span>
             </div>
@@ -147,7 +147,7 @@ export default function CreditCalculator() {
             <Card>
               <CardContent className="pt-4 text-center">
                 <p className="text-sm text-muted-foreground">{t.overpayment}</p>
-                <p className="text-xl font-bold mt-1">{result.overpaymentPercent.toFixed(1)}%</p>
+                <p className="text-xl font-bold mt-1">{formatDecimal(result.overpaymentPercent, 1)}%</p>
               </CardContent>
             </Card>
           </div>

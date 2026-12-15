@@ -57,14 +57,14 @@ export default function CompoundInterestCalculator() {
             <Input id="compound-interest-principal" type="text" inputMode="decimal" placeholder={t.placeholder} value={principal} onChange={(e) => setPrincipal(e.target.value)} className="mt-1 text-lg" />
           </div>
           <div>
-            <div className="flex justify-between mb-2">
+            <div className="flex justify-between gap-3 mb-2">
               <Label id="compound-interest-rate">{t.rate}</Label>
               <span className="text-sm font-medium text-primary">{rate}%</span>
             </div>
             <Slider aria-labelledby="compound-interest-rate" value={[parseFloat(rate) || 0]} onValueChange={(v) => setRate(String(Array.isArray(v) ? v[0] : v))} min={1} max={50} step={0.5} />
           </div>
           <div>
-            <div className="flex justify-between mb-2">
+            <div className="flex justify-between gap-3 mb-2">
               <Label id="compound-interest-years">{t.years}</Label>
               <span className="text-sm font-medium text-primary">{years}</span>
             </div>

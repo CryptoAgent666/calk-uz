@@ -81,9 +81,9 @@ export default function PassportFeesCalculator() {
       <Card className="border-primary/20">
         <CardHeader><CardTitle className="text-lg">{t.results}</CardTitle></CardHeader>
         <CardContent className="space-y-3">
-          <div className="flex justify-between"><span className="text-muted-foreground">{t.rate}</span><span>{t.brv(result.brvMultiplier)}</span></div>
-          <div className="flex justify-between"><span className="text-muted-foreground">{t.baseFee}</span><span>{formatCurrency(result.baseFee, 'UZS', locale)}</span></div>
-          <div className="flex justify-between"><span className="text-muted-foreground">{t.processingDays}</span><span>{days}</span></div>
+          <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.rate}</span><span>{t.brv(result.brvMultiplier)}</span></div>
+          <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.baseFee}</span><span>{formatCurrency(result.baseFee, 'UZS', locale)}</span></div>
+          <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.processingDays}</span><span>{days}</span></div>
           <div className="border-t pt-3 flex justify-between font-bold text-lg"><span>{t.totalFee}</span><span className="text-primary">{formatCurrency(result.totalFee, 'UZS', locale)}</span></div>
           {reason !== 'first' && <p className="text-xs text-muted-foreground">{t.note}</p>}
         </CardContent>

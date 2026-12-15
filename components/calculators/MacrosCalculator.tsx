@@ -30,7 +30,7 @@ export default function MacrosCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div><Label htmlFor="macros-calories">{t.calories}</Label><Input id="macros-calories" type="number" value={calories} onChange={(e) => setCalories(e.target.value)} className="mt-1 text-lg" min={500} max={10000} /></div>
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 items-end gap-4">
             <div><Label htmlFor="macros-protein-pct">{t.proteinPct}</Label><Input id="macros-protein-pct" type="number" value={proteinPct} onChange={(e) => setProteinPct(e.target.value)} className="mt-1" min={0} max={100} /></div>
             <div><Label htmlFor="macros-fat-pct">{t.fatPct}</Label><Input id="macros-fat-pct" type="number" value={fatPct} onChange={(e) => setFatPct(e.target.value)} className="mt-1" min={0} max={100} /></div>
           </div>

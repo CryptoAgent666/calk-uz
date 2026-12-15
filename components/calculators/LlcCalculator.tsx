@@ -42,11 +42,11 @@ export default function LlcCalculator() {
         <Card className="border-primary/20">
           <CardHeader><CardTitle className="text-lg">{t.results}</CardTitle></CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.profit}</span><span>{formatCurrency(result.profit, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.corporateTax}</span><span className="text-destructive">{formatCurrency(result.corporateTax, 'UZS', locale)}</span></div>
-            {result.vatAmount > 0 && <div className="flex justify-between"><span className="text-muted-foreground">{t.vat}</span><span>{formatCurrency(result.vatAmount, 'UZS', locale)}</span></div>}
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.socialTax}</span><span>{formatCurrency(result.socialTaxOnPayroll, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.totalBurden}</span><span>{formatCurrency(result.totalTaxBurden, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.profit}</span><span>{formatCurrency(result.profit, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.corporateTax}</span><span className="text-destructive">{formatCurrency(result.corporateTax, 'UZS', locale)}</span></div>
+            {result.vatAmount > 0 && <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.vat}</span><span>{formatCurrency(result.vatAmount, 'UZS', locale)}</span></div>}
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.socialTax}</span><span>{formatCurrency(result.socialTaxOnPayroll, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.totalBurden}</span><span>{formatCurrency(result.totalTaxBurden, 'UZS', locale)}</span></div>
             <div className="border-t pt-3 flex justify-between font-bold text-lg"><span>{t.netProfit}</span><span className="text-primary">{formatCurrency(result.netProfit, 'UZS', locale)}</span></div>
             <div className="border-t pt-3 flex justify-between"><span className="text-muted-foreground">{t.simplifiedTax}</span><span>{formatCurrency(result.simplifiedTax, 'UZS', locale)}</span></div>
             <p className="text-sm text-muted-foreground">{!result.simplifiedAvailable ? t.notAvailable : result.corporateTax < result.simplifiedTax ? t.betterGeneral : t.betterSimplified}</p>

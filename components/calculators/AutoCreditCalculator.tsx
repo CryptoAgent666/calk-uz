@@ -62,21 +62,21 @@ export default function AutoCreditCalculator() {
             <Input id="auto-credit-car-price" type="text" inputMode="decimal" value={carPrice} onChange={(e) => setCarPrice(e.target.value)} className="mt-1 text-lg" />
           </div>
           <div>
-            <div className="flex justify-between mb-2">
+            <div className="flex justify-between gap-3 mb-2">
               <Label id="auto-credit-down-payment">{t.downPayment}</Label>
               <span className="text-sm font-medium text-primary">{downPaymentPercent}%</span>
             </div>
             <Slider aria-labelledby="auto-credit-down-payment" value={[parseFloat(downPaymentPercent) || 0]} onValueChange={(v) => setDownPaymentPercent(String(Array.isArray(v) ? v[0] : v))} min={0} max={90} step={5} />
           </div>
           <div>
-            <div className="flex justify-between mb-2">
+            <div className="flex justify-between gap-3 mb-2">
               <Label id="auto-credit-rate">{t.rate}</Label>
               <span className="text-sm font-medium text-primary">{rate}%</span>
             </div>
             <Slider aria-labelledby="auto-credit-rate" value={[parseFloat(rate) || 0]} onValueChange={(v) => setRate(String(Array.isArray(v) ? v[0] : v))} min={1} max={50} step={0.5} />
           </div>
           <div>
-            <div className="flex justify-between mb-2">
+            <div className="flex justify-between gap-3 mb-2">
               <Label id="auto-credit-term">{t.term}</Label>
               <span className="text-sm font-medium text-primary">{term} {locale === 'uz' ? 'oy' : 'мес.'}</span>
             </div>

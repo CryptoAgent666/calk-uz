@@ -28,7 +28,7 @@ export default function BrvCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-5">
           <div>
-            <div className="flex justify-between mb-2">
+            <div className="flex justify-between gap-3 mb-2">
               <Label id="brv-multiplier">{t.multiplier}</Label>
               <span className="text-sm font-medium text-primary">{multiplier}x</span>
             </div>

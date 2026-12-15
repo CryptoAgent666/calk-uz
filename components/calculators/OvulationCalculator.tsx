@@ -52,7 +52,7 @@ export default function OvulationCalculator() {
             <Label htmlFor="ov-last">{t.lastPeriod}</Label>
             <Input id="ov-last" type="date" value={lastPeriod} max={todayIso || undefined} onChange={(e) => setLastPeriod(e.target.value)} className="mt-1 text-lg" />
           </div>
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 items-end gap-4">
             <div>
               <Label htmlFor="ov-cycle">{t.cycle}</Label>
               <Input id="ov-cycle" type="number" inputMode="numeric" min={21} max={45} value={cycle} onChange={(e) => setCycle(e.target.value)} className="mt-1" />

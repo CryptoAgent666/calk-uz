@@ -6,7 +6,7 @@ import { Card, CardContent } from '@/components/ui/card'
 import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { calculateROI } from '@/lib/calculators/business'
-import { formatCurrency, parseNumericInput } from '@/lib/utils'
+import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function RoiCalculator() {
   const locale = useLocale()
@@ -37,7 +37,7 @@ export default function RoiCalculator() {
       </Card>
       {result && (
         <div className="grid grid-cols-2 gap-4">
-          <Card className="border-primary/30"><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.roi}</p><p className="text-xl font-bold text-primary mt-1">{result.roi.toFixed(1)}%</p></CardContent></Card>
+          <Card className="border-primary/30"><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.roi}</p><p className="text-xl font-bold text-primary mt-1">{formatDecimal(result.roi, 1)}%</p></CardContent></Card>
           <Card><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.payback}</p><p className="text-xl font-bold mt-1">{result.paybackMonths}</p></CardContent></Card>
           <Card><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.netProfit}</p><p className="text-xl font-bold mt-1 text-green-600">{formatCurrency(result.netProfit, 'UZS', locale)}</p></CardContent></Card>
           <Card><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.totalReturns}</p><p className="text-xl font-bold mt-1">{formatCurrency(result.returns, 'UZS', locale)}</p></CardContent></Card>

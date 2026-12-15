@@ -8,7 +8,7 @@ import { Input } from '@/components/ui/input'
 import { Slider } from '@/components/ui/slider'
 import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { calculateCredit } from '@/lib/calculators/credit'
-import { formatCurrency, formatNumber, parseNumericInput } from '@/lib/utils'
+import { formatCurrency, formatNumber, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function MortgageCalculator() {
   const locale = useLocale()
@@ -70,21 +70,21 @@ export default function MortgageCalculator() {
             <Input id="mortgage-property-price" type="text" inputMode="decimal" value={propertyPrice} onChange={(e) => setPropertyPrice(e.target.value)} className="mt-1 text-lg" />
           </div>
           <div>
-            <div className="flex justify-between mb-2">
+            <div className="flex justify-between gap-3 mb-2">
               <Label id="mortgage-down-payment">{t.downPayment}</Label>
               <span className="text-sm font-medium text-primary">{downPaymentPercent}%</span>
             </div>
             <Slider aria-labelledby="mortgage-down-payment" value={[parseFloat(downPaymentPercent) || 0]} onValueChange={(v) => setDownPaymentPercent(String(Array.isArray(v) ? v[0] : v))} min={0} max={90} step={5} />
           </div>
           <div>
-            <div className="flex justify-between mb-2">
+            <div className="flex justify-between gap-3 mb-2">
               <Label id="mortgage-rate">{t.rate}</Label>
               <span className="text-sm font-medium text-primary">{rate}%</span>
             </div>
             <Slider aria-labelledby="mortgage-rate" value={[parseFloat(rate) || 0]} onValueChange={(v) => setRate(String(Array.isArray(v) ? v[0] : v))} min={1} max={40} step={0.5} />
           </div>
           <div>
-            <div className="flex justify-between mb-2">
+            <div className="flex justify-between gap-3 mb-2">
               <Label id="mortgage-term">{t.term}</Label>
               <span className="text-sm font-medium text-primary">{term} {locale === 'uz' ? 'oy' : 'мес.'}</span>
             </div>
@@ -134,7 +134,7 @@ export default function MortgageCalculator() {
           <Card>
             <CardContent className="pt-4 text-center">
               <p className="text-sm text-muted-foreground">{t.overpayment}</p>
-              <p className="text-lg font-bold mt-1">{result.overpaymentPercent.toFixed(1)}%</p>
+              <p className="text-lg font-bold mt-1">{formatDecimal(result.overpaymentPercent, 1)}%</p>
             </CardContent>
           </Card>
         </div>

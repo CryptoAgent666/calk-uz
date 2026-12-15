@@ -7,7 +7,7 @@ import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { Switch } from '@/components/ui/switch'
 import { calculatePropertyTax } from '@/lib/calculators/tax'
-import { formatCurrency, parseNumericInput } from '@/lib/utils'
+import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function PropertyTaxCalculator() {
   const locale = useLocale()
@@ -83,19 +83,19 @@ export default function PropertyTaxCalculator() {
             <CardTitle className="text-lg">{t.results}</CardTitle>
           </CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between">
+            <div className="flex justify-between gap-3">
               <span className="text-muted-foreground">{t.taxRate}</span>
-              <span>{result.taxRate.toFixed(3)}%</span>
+              <span>{formatDecimal(result.taxRate, 3, 0)}%</span>
             </div>
             <div className="border-t pt-3 flex justify-between font-bold text-lg">
               <span>{t.annualTax}</span>
               <span className="text-primary">{formatCurrency(result.annualTax, 'UZS', locale)}</span>
             </div>
-            <div className="flex justify-between">
+            <div className="flex justify-between gap-3">
               <span className="text-muted-foreground">{t.quarterlyTax}</span>
               <span>{formatCurrency(result.firstInstallment, 'UZS', locale)}</span>
             </div>
-            <div className="flex justify-between">
+            <div className="flex justify-between gap-3">
               <span className="text-muted-foreground">{t.monthlyTax}</span>
               <span>{formatCurrency(result.secondInstallment, 'UZS', locale)}</span>
             </div>

@@ -73,7 +73,7 @@ export default function RefinancingCalculator() {
             <Label htmlFor="refinancing-remaining-debt">{t.remainingDebt}</Label>
             <Input id="refinancing-remaining-debt" type="text" inputMode="decimal" placeholder={t.placeholder} value={remainingDebt} onChange={(e) => setRemainingDebt(e.target.value)} className="mt-1 text-lg" />
           </div>
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 items-end gap-4">
             <div>
               <Label htmlFor="refinancing-current-rate">{t.currentRate}</Label>
               <Input id="refinancing-current-rate" type="number" value={currentRate} onChange={(e) => setCurrentRate(e.target.value)} className="mt-1" min={1} max={50} step={0.5} />
@@ -83,7 +83,7 @@ export default function RefinancingCalculator() {
               <Input id="refinancing-current-term" type="number" value={currentTerm} onChange={(e) => setCurrentTerm(e.target.value)} className="mt-1" min={1} max={360} />
             </div>
           </div>
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 items-end gap-4">
             <div>
               <Label htmlFor="refinancing-new-rate">{t.newRate}</Label>
               <Input id="refinancing-new-rate" type="number" value={newRate} onChange={(e) => setNewRate(e.target.value)} className="mt-1" min={1} max={50} step={0.5} />
@@ -102,11 +102,11 @@ export default function RefinancingCalculator() {
             <CardTitle className="text-lg">{t.results}</CardTitle>
           </CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between">
+            <div className="flex justify-between gap-3">
               <span className="text-muted-foreground">{t.currentMonthly}</span>
               <span>{formatCurrency(result.currentMonthly, 'UZS', locale)}</span>
             </div>
-            <div className="flex justify-between">
+            <div className="flex justify-between gap-3">
               <span className="text-muted-foreground">{t.newMonthly}</span>
               <span className="text-primary">{formatCurrency(result.newMonthly, 'UZS', locale)}</span>
             </div>
@@ -116,7 +116,7 @@ export default function RefinancingCalculator() {
                 {formatCurrency(result.monthlySaving, 'UZS', locale)}
               </span>
             </div>
-            <div className="flex justify-between font-bold text-lg">
+            <div className="flex justify-between gap-3 font-bold text-lg">
               <span>{t.totalSaving}</span>
               <span className={result.totalSaving > 0 ? 'text-green-600' : 'text-destructive'}>
                 {formatCurrency(result.totalSaving, 'UZS', locale)}

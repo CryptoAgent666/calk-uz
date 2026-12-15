@@ -899,9 +899,9 @@ export const CALCULATORS: CalculatorMeta[] = [
     titleRu: 'Калькулятор закята',
     titleUz: 'Zakot kalkulyatori',
     descriptionRu:
-      'Рассчитайте размер закята — обязательного ежегодного пожертвования в исламе. 2.5% от нисаба.',
+      'Рассчитайте размер закята — обязательного ежегодного пожертвования в исламе: 2,5% от имущества, если оно достигает нисаба.',
     descriptionUz:
-      "Zakot miqdorini hisoblang — Islomda majburiy yillik xayriya. Nisob miqdoridan 2,5%.",
+      "Zakot miqdorini hisoblang — Islomda majburiy yillik xayriya: mol-mulk nisobga yetsa, undan 2,5%.",
     category: 'religion',
     icon: 'HandHeart',
     keywords: ['закят', 'zakot', 'zakat', 'нисаб', 'благотворительность', 'ислам'],

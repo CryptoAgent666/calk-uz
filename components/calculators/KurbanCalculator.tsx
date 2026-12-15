@@ -42,8 +42,8 @@ export default function KurbanCalculator() {
         <Card className="border-primary/20">
           <CardHeader><CardTitle className="text-lg">{t.results}</CardTitle></CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.pricePerShare}</span><span>{formatCurrency(result.pricePerShare, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.meatEstimate}</span><span>{result.meatEstimateKg.toFixed(0)} {t.unit}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.pricePerShare}</span><span>{formatCurrency(result.pricePerShare, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.meatEstimate}</span><span>{result.meatEstimateKg.toFixed(0)} {t.unit}</span></div>
             <div className="border-t pt-3 flex justify-between font-bold text-lg"><span>{t.totalCost}</span><span className="text-primary">{formatCurrency(result.totalCost, 'UZS', locale)}</span></div>
           </CardContent>
         </Card>

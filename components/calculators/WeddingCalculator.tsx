@@ -15,8 +15,8 @@ export default function WeddingCalculator() {
   const [costPerPlate, setCostPerPlate] = useState('150000')
 
   const result = useMemo(() => {
-    const g = parseInt(guests) || 0
-    const cpp = parseFloat(costPerPlate) || 150000
+    const g = Math.max(parseInt(guests) || 0, 0)
+    const cpp = Math.max(parseFloat(costPerPlate) || 150000, 0)
     if (g <= 0) return null
     return calculateWedding(g, venue, cpp)
   }, [guests, venue, costPerPlate])
@@ -54,17 +54,17 @@ export default function WeddingCalculator() {
         <Card className="border-primary/20">
           <CardHeader><CardTitle className="text-lg">{t.results}</CardTitle></CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.venueCost}</span><span>{formatCurrency(result.venueCost, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.foodCost}</span><span>{formatCurrency(result.foodCost, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.musicCost}</span><span>{formatCurrency(result.musicCost, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.photoCost}</span><span>{formatCurrency(result.photographyCost, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.decorCost}</span><span>{formatCurrency(result.decorationCost, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.dressCost}</span><span>{formatCurrency(result.dressCost, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.transportCost}</span><span>{formatCurrency(result.transportCost, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.invitationsCost}</span><span>{formatCurrency(result.invitationsCost, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.otherCost}</span><span>{formatCurrency(result.otherCost, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.venueCost}</span><span>{formatCurrency(result.venueCost, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.foodCost}</span><span>{formatCurrency(result.foodCost, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.musicCost}</span><span>{formatCurrency(result.musicCost, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.photoCost}</span><span>{formatCurrency(result.photographyCost, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.decorCost}</span><span>{formatCurrency(result.decorationCost, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.dressCost}</span><span>{formatCurrency(result.dressCost, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.transportCost}</span><span>{formatCurrency(result.transportCost, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.invitationsCost}</span><span>{formatCurrency(result.invitationsCost, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.otherCost}</span><span>{formatCurrency(result.otherCost, 'UZS', locale)}</span></div>
             <div className="border-t pt-3 flex justify-between font-bold text-lg"><span>{t.totalCost}</span><span className="text-primary">{formatCurrency(result.totalCost, 'UZS', locale)}</span></div>
-            <div className="flex justify-between text-sm"><span className="text-muted-foreground">{t.costPerGuest}</span><span>{formatCurrency(result.costPerGuest, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3 text-sm"><span className="text-muted-foreground">{t.costPerGuest}</span><span>{formatCurrency(result.costPerGuest, 'UZS', locale)}</span></div>
           </CardContent>
         </Card>
       )}

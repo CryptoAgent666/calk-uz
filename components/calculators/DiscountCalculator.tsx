@@ -31,7 +31,7 @@ export default function DiscountCalculator() {
         <CardContent className="pt-6 space-y-5">
           <div><Label htmlFor="discount-price">{t.price}</Label><Input id="discount-price" type="text" inputMode="decimal" placeholder={t.placeholder} value={price} onChange={(e) => setPrice(e.target.value)} className="mt-1 text-lg" /></div>
           <div>
-            <div className="flex justify-between mb-2"><Label id="discount-discount">{t.discount}</Label><span className="text-sm font-medium text-primary">{discount}%</span></div>
+            <div className="flex justify-between gap-3 mb-2"><Label id="discount-discount">{t.discount}</Label><span className="text-sm font-medium text-primary">{discount}%</span></div>
             <Slider aria-labelledby="discount-discount" value={[parseFloat(discount) || 0]} onValueChange={(v) => setDiscount(String(Array.isArray(v) ? v[0] : v))} min={1} max={90} step={1} />
           </div>
         </CardContent>

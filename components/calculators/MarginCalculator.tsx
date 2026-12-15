@@ -6,7 +6,7 @@ import { Card, CardContent } from '@/components/ui/card'
 import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { calculateMargin } from '@/lib/calculators/business'
-import { formatCurrency, parseNumericInput } from '@/lib/utils'
+import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function MarginCalculator() {
   const locale = useLocale()
@@ -35,8 +35,8 @@ export default function MarginCalculator() {
       {result && (
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <Card className="border-primary/30"><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.profit}</p><p className="text-xl font-bold text-primary mt-1">{formatCurrency(result.profit, 'UZS', locale)}</p></CardContent></Card>
-          <Card><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.markup}</p><p className="text-xl font-bold mt-1">{result.markupPercent.toFixed(1)}%</p></CardContent></Card>
-          <Card><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.margin}</p><p className="text-xl font-bold mt-1">{result.marginPercent.toFixed(1)}%</p></CardContent></Card>
+          <Card><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.markup}</p><p className="text-xl font-bold mt-1">{formatDecimal(result.markupPercent, 1)}%</p></CardContent></Card>
+          <Card><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.margin}</p><p className="text-xl font-bold mt-1">{formatDecimal(result.marginPercent, 1)}%</p></CardContent></Card>
         </div>
       )}
     </div>

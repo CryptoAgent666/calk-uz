@@ -7,7 +7,7 @@ import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { Switch } from '@/components/ui/switch'
 import { calculateIncomeTax } from '@/lib/calculators/tax'
-import { formatCurrency, parseNumericInput } from '@/lib/utils'
+import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function IncomeTaxCalculator() {
   const locale = useLocale()
@@ -23,7 +23,7 @@ export default function IncomeTaxCalculator() {
   const t = locale === 'uz'
     ? {
         income: 'Daromad summasi (UZS)',
-        itPark: 'IT Park rezidenti (7.5%)',
+        itPark: 'IT Park rezidenti (7,5%)',
         results: 'Natijalar',
         taxRate: 'Soliq stavkasi',
         taxAmount: 'Soliq summasi',
@@ -32,7 +32,7 @@ export default function IncomeTaxCalculator() {
       }
     : {
         income: 'Сумма дохода (UZS)',
-        itPark: 'Резидент IT Park (7.5%)',
+        itPark: 'Резидент IT Park (7,5%)',
         results: 'Результаты',
         taxRate: 'Ставка налога',
         taxAmount: 'Сумма налога',
@@ -61,11 +61,11 @@ export default function IncomeTaxCalculator() {
             <CardTitle className="text-lg">{t.results}</CardTitle>
           </CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between">
+            <div className="flex justify-between gap-3">
               <span className="text-muted-foreground">{t.taxRate}</span>
-              <span>{result.taxRate}%</span>
+              <span>{formatDecimal(result.taxRate, 2, 0)}%</span>
             </div>
-            <div className="flex justify-between">
+            <div className="flex justify-between gap-3">
               <span className="text-muted-foreground">{t.taxAmount}</span>
               <span className="text-destructive">{formatCurrency(result.taxAmount, 'UZS', locale)}</span>
             </div>

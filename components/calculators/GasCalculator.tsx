@@ -44,7 +44,7 @@ export default function GasCalculator() {
           <CardHeader><CardTitle className="text-lg">{t.results}</CardTitle></CardHeader>
           <CardContent className="space-y-3">
             {result.breakdown.map((tier, i) => (
-              <div key={i} className="flex justify-between text-sm">
+              <div key={i} className="flex justify-between gap-3 text-sm">
                 <span className="text-muted-foreground">{formatNumber(tier.from, locale)}–{formatNumber(tier.to, locale)} m³ ({formatNumber(tier.rate, locale)} UZS)</span>
                 <span>{formatCurrency(tier.cost, 'UZS', locale)}</span>
               </div>

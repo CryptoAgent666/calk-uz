@@ -7,7 +7,7 @@ import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { Badge } from '@/components/ui/badge'
 import { calculateIPTax } from '@/lib/calculators/business'
-import { formatCurrency, parseNumericInput } from '@/lib/utils'
+import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function IpCalculator() {
   const locale = useLocale()
@@ -43,12 +43,12 @@ export default function IpCalculator() {
         <Card className="border-primary/20">
           <CardHeader><CardTitle className="text-lg">{t.results}</CardTitle></CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.tax} ({result.taxRate}%)</span><span className="text-destructive">{formatCurrency(result.taxAmount, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.socialTax}</span><span>{formatCurrency(result.socialTax, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.inps}</span><span>{formatCurrency(result.inps, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.totalBurden}</span><span className="text-destructive">{formatCurrency(result.totalTaxBurden, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.tax} ({formatDecimal(result.taxRate, 2, 0)}%)</span><span className="text-destructive">{formatCurrency(result.taxAmount, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.socialTax}</span><span>{formatCurrency(result.socialTax, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.inps}</span><span>{formatCurrency(result.inps, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.totalBurden}</span><span className="text-destructive">{formatCurrency(result.totalTaxBurden, 'UZS', locale)}</span></div>
             <div className="border-t pt-3 flex justify-between font-bold text-lg"><span>{t.netIncome}</span><span className="text-primary">{formatCurrency(result.netIncome, 'UZS', locale)}</span></div>
-            <div className="text-center pt-2"><Badge variant="secondary">{t.effectiveRate}: {result.effectiveTaxRate.toFixed(1)}%</Badge></div>
+            <div className="text-center pt-2"><Badge variant="secondary">{t.effectiveRate}: {formatDecimal(result.effectiveTaxRate, 1)}%</Badge></div>
           </CardContent>
         </Card>
       )}

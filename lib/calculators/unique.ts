@@ -324,7 +324,8 @@ export function calculateRentVsBuy(input: RentVsBuyInput): RentVsBuyResult {
   const loanAmount = Math.max(price - downPayment, 0)
   const upfrontCost = downPayment + price * closingCostShare
   const termMonths = Math.round(termYears * 12)
-  const horizonMonths = Math.round(horizonYears * 12)
+  // Цикл по месяцам: без потолка огромный срок из поля вешал страницу
+  const horizonMonths = Math.min(Math.round(horizonYears * 12), 100 * 12)
   const loanRate = mortgageRate / 12
   const savingsRate = depositRate / 12
 

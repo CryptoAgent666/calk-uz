@@ -41,12 +41,12 @@ export default function AreaCalculator() {
         <Card className="border-primary/20">
           <CardHeader><CardTitle className="text-lg">{t.results}</CardTitle></CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between"><span className="text-muted-foreground">{unitLabels.sqm}</span><span>{formatNumber(result.squareMeters, locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{unitLabels.sqkm}</span><span>{formatNumber(result.squareKilometers, locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{unitLabels.hectare}</span><span>{formatNumber(result.hectares, locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{unitLabels.sotka}</span><span>{formatNumber(result.sotka, locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{unitLabels.sqft}</span><span>{formatNumber(result.squareFeet, locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{unitLabels.acre}</span><span>{formatNumber(result.acres, locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{unitLabels.sqm}</span><span>{formatNumber(result.squareMeters, locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{unitLabels.sqkm}</span><span>{formatNumber(result.squareKilometers, locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{unitLabels.hectare}</span><span>{formatNumber(result.hectares, locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{unitLabels.sotka}</span><span>{formatNumber(result.sotka, locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{unitLabels.sqft}</span><span>{formatNumber(result.squareFeet, locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{unitLabels.acre}</span><span>{formatNumber(result.acres, locale)}</span></div>
           </CardContent>
         </Card>
       )}

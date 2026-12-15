@@ -5,12 +5,17 @@ import { useLocale } from 'next-intl'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
-import { formatCurrency, parseNumericInput } from '@/lib/utils'
+import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 import { calculateRentVsBuy } from '@/lib/calculators/unique'
 import { CB_RATE } from '@/lib/constants/brv'
 
 // Ставка государственной ипотеки у банков-партнёров: ставка ЦБ + 6%
 const DEFAULT_MORTGAGE_RATE = String(Math.round((CB_RATE + 0.06) * 100))
+
+/** Потолок для сроков в годах: дальше 50 лет сравнение смысла не имеет. */
+const MAX_YEARS = 50
+
+const clamp = (value: number, min: number, max: number) => Math.min(Math.max(value, min), max)
 
 function yearWord(years: number): string {
   const lastTwo = years % 100
@@ -40,8 +45,8 @@ export default function RentalCalculator() {
   const result = useMemo(() => {
     const rent = parseNumericInput(monthlyRent) || 0
     const util = parseNumericInput(utilities) || 0
-    const dep = parseInt(deposit) || 0
-    const m = parseInt(months) || 12
+    const dep = clamp(parseInt(deposit) || 0, 0, 6)
+    const m = clamp(parseInt(months) || 12, 1, 60)
     if (rent <= 0) return null
     const depositAmount = rent * dep
     const monthlyTotal = rent + util
@@ -52,18 +57,21 @@ export default function RentalCalculator() {
   const comparison = useMemo(() => {
     const rent = parseNumericInput(monthlyRent) || 0
     const cost = parseNumericInput(price) || 0
-    const percent = (value: string) => (parseFloat(value.replace(',', '.')) || 0) / 100
-    const years = Math.max(parseInt(horizon) || 0, 0)
+    // Проценты в разумных пределах: ставка 1e14% давала Infinity в сравнении
+    const percent = (value: string, min = 0, max = 100) =>
+      clamp(parseFloat(value.replace(',', '.')) || 0, min, max) / 100
+    // Расчёт идёт по месяцам: без потолка «99999999999999 лет» вешали вкладку
+    const years = clamp(parseInt(horizon) || 0, 0, MAX_YEARS)
     if (rent <= 0 || cost <= 0 || years <= 0) return null
     return calculateRentVsBuy({
       monthlyRent: rent,
       price: cost,
-      downPaymentShare: Math.min(percent(downPayment), 1),
+      downPaymentShare: percent(downPayment),
       mortgageRate: percent(mortgageRate),
-      termYears: Math.max(parseInt(term) || 1, 1),
+      termYears: clamp(parseInt(term) || 1, 1, MAX_YEARS),
       horizonYears: years,
-      rentGrowth: percent(rentGrowth),
-      priceGrowth: percent(priceGrowth),
+      rentGrowth: percent(rentGrowth, -50),
+      priceGrowth: percent(priceGrowth, -50),
       depositRate: percent(depositRate),
       ownershipCostShare: percent(ownershipCost),
     })
@@ -108,7 +116,7 @@ export default function RentalCalculator() {
         <CardContent className="pt-6 space-y-4">
           <div><Label htmlFor="rental-rent">{t.rent}</Label><Input id="rental-rent" type="text" inputMode="decimal" placeholder={t.placeholder} value={monthlyRent} onChange={(e) => setMonthlyRent(e.target.value)} className="mt-1 text-lg" /></div>
           <div><Label htmlFor="rental-utilities">{t.utilities}</Label><Input id="rental-utilities" type="text" inputMode="decimal" value={utilities} onChange={(e) => setUtilities(e.target.value)} className="mt-1" /></div>
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 items-end gap-4">
             <div><Label htmlFor="rental-deposit">{t.deposit}</Label><Input id="rental-deposit" type="number" value={deposit} onChange={(e) => setDeposit(e.target.value)} className="mt-1" min={0} max={6} /></div>
             <div><Label htmlFor="rental-months">{t.months}</Label><Input id="rental-months" type="number" value={months} onChange={(e) => setMonths(e.target.value)} className="mt-1" min={1} max={60} /></div>
           </div>
@@ -118,8 +126,8 @@ export default function RentalCalculator() {
         <Card className="border-primary/20">
           <CardHeader><CardTitle className="text-lg">{t.results}</CardTitle></CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.monthlyTotal}</span><span>{formatCurrency(result.monthlyTotal, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.depositAmount}</span><span>{formatCurrency(result.depositAmount, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.monthlyTotal}</span><span>{formatCurrency(result.monthlyTotal, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.depositAmount}</span><span>{formatCurrency(result.depositAmount, 'UZS', locale)}</span></div>
             <div className="border-t pt-3 flex justify-between font-bold text-lg"><span>{t.annualTotal}</span><span className="text-primary">{formatCurrency(result.annualTotal, 'UZS', locale)}</span></div>
           </CardContent>
         </Card>
@@ -128,7 +136,7 @@ export default function RentalCalculator() {
         <CardHeader><CardTitle className="text-lg">{c.title}</CardTitle></CardHeader>
         <CardContent className="space-y-4">
           {field('price', c.price, price, setPrice)}
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 items-end gap-4">
             {field('downPayment', c.downPayment, downPayment, setDownPayment)}
             {field('mortgageRate', c.mortgageRate, mortgageRate, setMortgageRate)}
             {field('term', c.term, term, setTerm)}
@@ -145,8 +153,8 @@ export default function RentalCalculator() {
           <CardContent className="pt-6 space-y-3">
             <p className="font-bold text-lg text-primary">
               {comparison.buyAdvantage >= 0
-                ? c.buyWins(money(comparison.buyAdvantage), parseInt(horizon))
-                : c.rentWins(money(-comparison.buyAdvantage), parseInt(horizon))}
+                ? c.buyWins(money(comparison.buyAdvantage), clamp(parseInt(horizon) || 0, 0, MAX_YEARS))
+                : c.rentWins(money(-comparison.buyAdvantage), clamp(parseInt(horizon) || 0, 0, MAX_YEARS))}
             </p>
             <div className="flex justify-between gap-4"><span className="text-muted-foreground">{c.firstRent}</span><span className="text-right">{money(comparison.firstMonthRent)}</span></div>
             <div className="flex justify-between gap-4"><span className="text-muted-foreground">{c.firstOwner}</span><span className="text-right">{money(comparison.firstMonthOwnerCost)}</span></div>
@@ -162,7 +170,7 @@ export default function RentalCalculator() {
             <div className="flex justify-between gap-4 border-t pt-3">
               {comparison.breakEvenPriceGrowth === null
                 ? <span className="text-muted-foreground">{c.breakEvenAny}</span>
-                : <><span className="text-muted-foreground">{c.breakEven}</span><span className="text-right">{(comparison.breakEvenPriceGrowth * 100).toFixed(1).replace('.', ',')}% {c.perYear}</span></>}
+                : <><span className="text-muted-foreground">{c.breakEven}</span><span className="text-right">{formatDecimal(comparison.breakEvenPriceGrowth * 100, 1)}% {c.perYear}</span></>}
             </div>
             <p className="text-xs text-muted-foreground">{c.note}</p>
           </CardContent>

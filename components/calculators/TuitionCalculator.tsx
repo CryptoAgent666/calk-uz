@@ -37,7 +37,7 @@ export default function TuitionCalculator() {
       <Card>
         <CardContent className="pt-6 space-y-4">
           <div><Label htmlFor="tuition-tuition">{t.tuition}</Label><Input id="tuition-tuition" type="text" inputMode="decimal" placeholder={t.placeholder} value={annualTuition} onChange={(e) => setAnnualTuition(e.target.value)} className="mt-1 text-lg" /></div>
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 items-end gap-4">
             <div><Label htmlFor="tuition-years">{t.years}</Label><Input id="tuition-years" type="number" value={years} onChange={(e) => setYears(e.target.value)} className="mt-1" min={1} max={8} /></div>
             <div><Label htmlFor="tuition-increase">{t.increase}</Label><Input id="tuition-increase" type="number" value={annualIncrease} onChange={(e) => setAnnualIncrease(e.target.value)} className="mt-1" min={0} max={50} step={1} /></div>
           </div>
@@ -48,7 +48,7 @@ export default function TuitionCalculator() {
           <CardHeader><CardTitle className="text-lg">{t.results}</CardTitle></CardHeader>
           <CardContent className="space-y-3">
             {result.breakdown.map(row => (
-              <div key={row.year} className="flex justify-between"><span className="text-muted-foreground">{row.year} {t.year}</span><span>{formatCurrency(row.amount, 'UZS', locale)}</span></div>
+              <div key={row.year} className="flex justify-between gap-3"><span className="text-muted-foreground">{row.year} {t.year}</span><span>{formatCurrency(row.amount, 'UZS', locale)}</span></div>
             ))}
             <div className="border-t pt-3 flex justify-between font-bold text-lg"><span>{t.total}</span><span className="text-primary">{formatCurrency(result.total, 'UZS', locale)}</span></div>
           </CardContent>

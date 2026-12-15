@@ -6,7 +6,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { calculateRemittance } from '@/lib/calculators/unique'
-import { formatCurrency, formatNumber, formatMoney, formatDateTime } from '@/lib/utils'
+import { formatCurrency, formatNumber, formatMoney, formatDateTime, formatDecimal } from '@/lib/utils'
 import { useCurrencyRates } from '@/lib/hooks/useCurrencyRates'
 import { USD_UZS_FALLBACK } from '@/lib/constants/fx'
 
@@ -37,7 +37,8 @@ export default function MoneyTransferCalculator() {
 
   const result = useMemo(() => {
     const a = parseFloat(amount) || 0
-    const fee = parseFloat(feePercent) || 0
+    // Комиссия не больше суммы перевода, иначе «к получению» уходило в минус
+    const fee = Math.min(Math.max(parseFloat(feePercent) || 0, 0), 100)
     const rate = parseFloat(exchangeRate) || 0
     if (a <= 0 || rate <= 0) return null
     return calculateRemittance(a, 'USD', rate, fee)
@@ -116,19 +117,19 @@ export default function MoneyTransferCalculator() {
             <CardTitle className="text-lg">{t.results}</CardTitle>
           </CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between">
+            <div className="flex justify-between gap-3">
               <span className="text-muted-foreground">{t.sendAmount}</span>
               <span>${formatNumber(result.sendAmount, locale)}</span>
             </div>
-            <div className="flex justify-between">
-              <span className="text-muted-foreground">{t.feeAmount} ({result.feePercent}%)</span>
+            <div className="flex justify-between gap-3">
+              <span className="text-muted-foreground">{t.feeAmount} ({formatDecimal(result.feePercent, 2, 0)}%)</span>
               <span className="text-destructive">-${formatNumber(result.fee, locale)}</span>
             </div>
             <div className="border-t pt-3 flex justify-between font-bold text-lg">
               <span>{t.receiveAmount}</span>
               <span className="text-primary">{formatCurrency(result.receiveAmount, 'UZS', locale)}</span>
             </div>
-            <div className="flex justify-between text-sm">
+            <div className="flex justify-between gap-3 text-sm">
               <span className="text-muted-foreground">{t.effectiveRate}</span>
               <span>{formatMoney(result.effectiveRate, locale)} UZS/$</span>
             </div>

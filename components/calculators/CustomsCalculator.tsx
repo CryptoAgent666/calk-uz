@@ -100,16 +100,16 @@ export default function CustomsCalculator() {
             <CardTitle className="text-lg">{tl.results}</CardTitle>
           </CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between"><span className="text-muted-foreground">{tl.customsDuty}</span><span>{formatCurrency(result.customsDuty, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{tl.exciseTax}</span><span>{formatCurrency(result.exciseTax, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{tl.vat}</span><span>{formatCurrency(result.vat, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{tl.utilizationFee}</span><span>{formatCurrency(result.utilizationFee, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{tl.registrationFee}</span><span>{formatCurrency(result.registrationFee, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{tl.customsDuty}</span><span>{formatCurrency(result.customsDuty, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{tl.exciseTax}</span><span>{formatCurrency(result.exciseTax, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{tl.vat}</span><span>{formatCurrency(result.vat, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{tl.utilizationFee}</span><span>{formatCurrency(result.utilizationFee, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{tl.registrationFee}</span><span>{formatCurrency(result.registrationFee, 'UZS', locale)}</span></div>
             <div className="border-t pt-3 flex justify-between font-bold">
               <span>{tl.totalCustoms}</span>
               <span className="text-destructive">{formatCurrency(result.totalCustomsCost, 'UZS', locale)}</span>
             </div>
-            <div className="flex justify-between font-bold text-lg">
+            <div className="flex justify-between gap-3 font-bold text-lg">
               <span>{tl.totalWithCar}</span>
               <span className="text-primary">{formatCurrency(result.totalWithCarPrice, 'UZS', locale)}</span>
             </div>

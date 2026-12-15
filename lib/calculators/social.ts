@@ -41,7 +41,8 @@ export function calculateAlimony(monthlyIncome: number, childrenCount: number): 
     childrenCount,
     alimonyRate: alimonyRate * 100,
     alimonyAmount,
-    remainingIncome: monthlyIncome - alimonyAmount,
+    // Минимум 26,5% МРОТ может быть больше дохода: остаток тогда 0, а не минус
+    remainingIncome: Math.max(monthlyIncome - alimonyAmount, 0),
     statutoryMinimum,
     minimumApplied,
   }

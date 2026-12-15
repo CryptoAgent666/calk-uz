@@ -39,7 +39,7 @@ export default function UnitConverterCalculator() {
         <CardContent className="pt-6 space-y-4">
           <div><Label htmlFor="unit-converter-category">{t.category}</Label><select id="unit-converter-category" value={category} onChange={(e) => { const c = e.target.value as UnitCategory; setCategory(c); setFrom(UNITS[c][0]); setTo(UNITS[c][1]) }} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">{Object.entries(categoryLabels).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select></div>
           <div><Label htmlFor="unit-converter-value">{t.value}</Label><Input id="unit-converter-value" type="number" value={value} onChange={(e) => setValue(e.target.value)} className="mt-1 text-lg" step="any" /></div>
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 items-end gap-4">
             <div><Label htmlFor="unit-converter-from">{t.from}</Label><select id="unit-converter-from" value={from} onChange={(e) => setFrom(e.target.value)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">{UNITS[category].map(u => <option key={u} value={u}>{u}</option>)}</select></div>
             <div><Label htmlFor="unit-converter-to">{t.to}</Label><select id="unit-converter-to" value={to} onChange={(e) => setTo(e.target.value)} className="mt-1 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">{UNITS[category].map(u => <option key={u} value={u}>{u}</option>)}</select></div>
           </div>

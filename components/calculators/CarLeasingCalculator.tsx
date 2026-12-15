@@ -50,19 +50,19 @@ export default function CarLeasingCalculator() {
             <Input id="car-leasing-car-price" type="text" inputMode="decimal" value={carPrice} onChange={(e) => setCarPrice(e.target.value)} className="mt-1 text-lg" />
           </div>
           <div>
-            <div className="flex justify-between mb-2"><Label id="car-leasing-down-payment">{t.downPayment}</Label><span className="text-sm font-medium text-primary">{downPayment}%</span></div>
+            <div className="flex justify-between gap-3 mb-2"><Label id="car-leasing-down-payment">{t.downPayment}</Label><span className="text-sm font-medium text-primary">{downPayment}%</span></div>
             <Slider aria-labelledby="car-leasing-down-payment" value={[parseFloat(downPayment) || 0]} onValueChange={(v) => setDownPayment(String(Array.isArray(v) ? v[0] : v))} min={0} max={70} step={5} />
           </div>
           <div>
-            <div className="flex justify-between mb-2"><Label id="car-leasing-rate">{t.rate}</Label><span className="text-sm font-medium text-primary">{rate}%</span></div>
+            <div className="flex justify-between gap-3 mb-2"><Label id="car-leasing-rate">{t.rate}</Label><span className="text-sm font-medium text-primary">{rate}%</span></div>
             <Slider aria-labelledby="car-leasing-rate" value={[parseFloat(rate) || 0]} onValueChange={(v) => setRate(String(Array.isArray(v) ? v[0] : v))} min={1} max={40} step={0.5} />
           </div>
           <div>
-            <div className="flex justify-between mb-2"><Label id="car-leasing-term">{t.term}</Label><span className="text-sm font-medium text-primary">{term} {locale === 'uz' ? 'oy' : 'мес.'}</span></div>
+            <div className="flex justify-between gap-3 mb-2"><Label id="car-leasing-term">{t.term}</Label><span className="text-sm font-medium text-primary">{term} {locale === 'uz' ? 'oy' : 'мес.'}</span></div>
             <Slider aria-labelledby="car-leasing-term" value={[parseInt(term) || 0]} onValueChange={(v) => setTerm(String(Array.isArray(v) ? v[0] : v))} min={6} max={60} step={6} />
           </div>
           <div>
-            <div className="flex justify-between mb-2"><Label id="car-leasing-residual">{t.residual}</Label><span className="text-sm font-medium text-primary">{residual}%</span></div>
+            <div className="flex justify-between gap-3 mb-2"><Label id="car-leasing-residual">{t.residual}</Label><span className="text-sm font-medium text-primary">{residual}%</span></div>
             <Slider aria-labelledby="car-leasing-residual" value={[parseFloat(residual) || 0]} onValueChange={(v) => setResidual(String(Array.isArray(v) ? v[0] : v))} min={0} max={40} step={5} />
           </div>
         </CardContent>

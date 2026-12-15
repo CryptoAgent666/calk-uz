@@ -9,7 +9,7 @@ import { Switch } from '@/components/ui/switch'
 import { Badge } from '@/components/ui/badge'
 import { calculateMaternity, parseIsoDateUtc } from '@/lib/calculators/social'
 import { useTodayIso } from '@/lib/hooks/useTodayIso'
-import { formatCurrency, parseNumericInput } from '@/lib/utils'
+import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 const isoToDisplay = (iso: string) => `${iso.slice(8, 10)}.${iso.slice(5, 7)}.${iso.slice(0, 4)}`
 
@@ -122,46 +122,46 @@ export default function MaternityCalculator() {
               <Badge variant="destructive">{t.notEligible}</Badge>
             ) : (
               <>
-                <div className="flex justify-between">
+                <div className="flex justify-between gap-3">
                   <span className="text-muted-foreground">{t.avgMonthly}</span>
                   <span>{formatCurrency(result.averageMonthlyEarnings, 'UZS', locale)}</span>
                 </div>
                 {result.earningsCapApplied && (
                   <p className="text-sm text-muted-foreground bg-muted/40 rounded-md px-3 py-2">{t.capApplied.replace('{cap}', formatCurrency(result.earningsCap, 'UZS', locale))}</p>
                 )}
-                <div className="flex justify-between">
+                <div className="flex justify-between gap-3">
                   <span className="text-muted-foreground">{t.avgDaily}</span>
                   <span>{formatCurrency(result.averageDailyEarnings, 'UZS', locale)}</span>
                 </div>
-                <div className="flex justify-between">
+                <div className="flex justify-between gap-3">
                   <span className="text-muted-foreground">{t.benefitPercent}</span>
-                  <Badge variant="secondary">{result.benefitPercent}%</Badge>
+                  <Badge variant="secondary">{formatDecimal(result.benefitPercent, 2, 0)}%</Badge>
                 </div>
-                <div className="flex justify-between">
+                <div className="flex justify-between gap-3">
                   <span className="text-muted-foreground">{t.period}</span>
                   <span>{isoToDisplay(result.startDate)} — {isoToDisplay(result.endDate)}</span>
                 </div>
-                <div className="flex justify-between">
+                <div className="flex justify-between gap-3">
                   <span className="text-muted-foreground">{t.prebirthDays}</span>
                   <span>{result.prebirthDays}</span>
                 </div>
-                <div className="flex justify-between">
+                <div className="flex justify-between gap-3">
                   <span className="text-muted-foreground">{t.postbirthDays}</span>
                   <span>{result.postbirthDays}</span>
                 </div>
-                <div className="flex justify-between">
+                <div className="flex justify-between gap-3">
                   <span className="text-muted-foreground">{t.totalDays}</span>
                   <span>{result.totalDays}</span>
                 </div>
-                <div className="flex justify-between">
+                <div className="flex justify-between gap-3">
                   <span className="text-muted-foreground">{t.sundays}</span>
                   <span>−{result.sundays}</span>
                 </div>
-                <div className="flex justify-between">
+                <div className="flex justify-between gap-3">
                   <span className="text-muted-foreground">{t.holidays}</span>
                   <span>−{result.holidays}</span>
                 </div>
-                <div className="flex justify-between font-medium">
+                <div className="flex justify-between gap-3 font-medium">
                   <span>{t.paidDays}</span>
                   <span>{result.paidDays}</span>
                 </div>

@@ -40,10 +40,10 @@ export default function AgeCalculator() {
             <div className="text-center pb-3 border-b">
               <p className="text-3xl font-bold text-primary">{result.years} {t.years} {result.months} {t.months} {result.days} {t.days}</p>
             </div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.totalDays}</span><span>{formatNumber(result.totalDays)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.totalMonths}</span><span>{result.totalMonths}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.nextBirthday}</span><span>{formatDate(result.nextBirthday)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.daysUntil}</span><span>{result.daysUntilBirthday}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.totalDays}</span><span>{formatNumber(result.totalDays)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.totalMonths}</span><span>{result.totalMonths}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.nextBirthday}</span><span>{formatDate(result.nextBirthday)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.daysUntil}</span><span>{result.daysUntilBirthday}</span></div>
           </CardContent>
         </Card>
       )}

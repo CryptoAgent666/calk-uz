@@ -9,7 +9,7 @@ import { Switch } from '@/components/ui/switch'
 import { Badge } from '@/components/ui/badge'
 import { calculateSickLeave, parseIsoDateUtc } from '@/lib/calculators/social'
 import { useTodayIso } from '@/lib/hooks/useTodayIso'
-import { formatCurrency, parseNumericInput } from '@/lib/utils'
+import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 const isoToDisplay = (iso: string) => `${iso.slice(8, 10)}.${iso.slice(5, 7)}.${iso.slice(0, 4)}`
 
@@ -137,38 +137,38 @@ export default function SickLeaveCalculator() {
                 {result.daysCapped && (
                   <p className="text-sm text-muted-foreground bg-muted/40 rounded-md px-3 py-2">{t.capped.replace('{n}', String(result.unpaidOverLimitDays))}</p>
                 )}
-                <div className="flex justify-between">
+                <div className="flex justify-between gap-3">
                   <span className="text-muted-foreground">{t.avgMonthly}</span>
                   <span>{formatCurrency(result.averageMonthlyEarnings, 'UZS', locale)}</span>
                 </div>
                 {result.earningsCapApplied && (
                   <p className="text-sm text-muted-foreground bg-muted/40 rounded-md px-3 py-2">{t.capApplied.replace('{cap}', formatCurrency(result.earningsCap, 'UZS', locale))}</p>
                 )}
-                <div className="flex justify-between">
+                <div className="flex justify-between gap-3">
                   <span className="text-muted-foreground">{t.avgDaily}</span>
                   <span>{formatCurrency(result.averageDailyEarnings, 'UZS', locale)}</span>
                 </div>
-                <div className="flex justify-between">
+                <div className="flex justify-between gap-3">
                   <span className="text-muted-foreground">{t.expPercent}</span>
-                  <Badge variant="secondary">{result.appliedPercent}%</Badge>
+                  <Badge variant="secondary">{formatDecimal(result.appliedPercent, 2, 0)}%</Badge>
                 </div>
-                <div className="flex justify-between">
+                <div className="flex justify-between gap-3">
                   <span className="text-muted-foreground">{t.period}</span>
                   <span>{isoToDisplay(result.startDate)} — {isoToDisplay(result.endDate)}</span>
                 </div>
-                <div className="flex justify-between">
+                <div className="flex justify-between gap-3">
                   <span className="text-muted-foreground">{t.calendarDays}</span>
                   <span>{result.limitDays}</span>
                 </div>
-                <div className="flex justify-between">
+                <div className="flex justify-between gap-3">
                   <span className="text-muted-foreground">{t.sundays}</span>
                   <span>−{result.sundays}</span>
                 </div>
-                <div className="flex justify-between">
+                <div className="flex justify-between gap-3">
                   <span className="text-muted-foreground">{t.holidays}</span>
                   <span>−{result.holidays}</span>
                 </div>
-                <div className="flex justify-between font-medium">
+                <div className="flex justify-between gap-3 font-medium">
                   <span>{t.paidDays}</span>
                   <span>{result.paidDays}</span>
                 </div>
@@ -178,21 +178,21 @@ export default function SickLeaveCalculator() {
                 {!result.holidayDatesComplete && (
                   <p className="text-sm text-muted-foreground bg-muted/40 rounded-md px-3 py-2">{t.holidaysUnknown}</p>
                 )}
-                <div className="flex justify-between">
+                <div className="flex justify-between gap-3">
                   <span className="text-muted-foreground">{t.employer}</span>
                   <span>{formatCurrency(result.employerAmount, 'UZS', locale)}</span>
                 </div>
-                <div className="flex justify-between">
+                <div className="flex justify-between gap-3">
                   <span className="text-muted-foreground">{t.fund}</span>
                   <span>{formatCurrency(result.fundAmount, 'UZS', locale)}</span>
                 </div>
-                <div className="flex justify-between">
+                <div className="flex justify-between gap-3">
                   <span className="text-muted-foreground">{t.gross}</span>
                   <span>{formatCurrency(result.grossAmount, 'UZS', locale)}</span>
                 </div>
-                <div className="flex justify-between">
+                <div className="flex justify-between gap-3">
                   <span className="text-muted-foreground">{t.ndfl}</span>
-                  <span className="text-destructive">-{formatCurrency(result.ndflAmount, 'UZS', locale)}</span>
+                  <span className="text-destructive">{formatCurrency(-result.ndflAmount, 'UZS', locale)}</span>
                 </div>
                 <div className="border-t pt-3 flex justify-between font-bold text-lg">
                   <span>{t.net}</span>

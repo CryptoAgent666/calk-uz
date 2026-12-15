@@ -13,7 +13,14 @@ export function formatNumber(num: number, locale: string = 'ru'): string {
   void locale
   return new Intl.NumberFormat('ru-RU', {
     maximumFractionDigits: 2,
-  }).format(num)
+  }).format(noNegativeZero(num, 2))
+}
+
+// Intl печатает −0 как «-0»: так выглядели «-0» в процентах и «-0,00 сум» в НДФЛ с суммы
+// в полсума. Значение, которое после округления до `digits` знаков стало нулём, — просто 0.
+function noNegativeZero(num: number, digits: number): number {
+  const factor = 10 ** digits
+  return Math.round(num * factor) / factor === 0 ? 0 : num
 }
 
 // Показывать ли тийины в суммах. Режим ставит CalculatorMount перед рендером калькулятора,
@@ -30,13 +37,14 @@ export function formatMoney(amount: number, locale: string = 'ru'): string {
   return new Intl.NumberFormat('ru-RU', {
     minimumFractionDigits: 2,
     maximumFractionDigits: 2,
-  }).format(amount)
+  }).format(noNegativeZero(amount, 2))
 }
 
 export function formatCurrency(amount: number, currency: string = 'UZS', locale: string = 'ru'): string {
   const formatted = formatMoney(amount, locale)
   if (currency === 'UZS') {
-    return locale === 'uz' ? `${formatted} so'm` : `${formatted} сум`
+    // Неразрывный пробел: на узком экране «сум» уезжал на следующую строку от числа
+    return locale === 'uz' ? `${formatted}\u00a0so'm` : `${formatted}\u00a0сум`
   }
   return new Intl.NumberFormat('ru-RU', {
     style: 'currency',
@@ -71,8 +79,20 @@ export function formatDateTime(date: Date): string {
   return `${formatDateShort(date)}, ${pad2(date.getHours())}:${pad2(date.getMinutes())}`
 }
 
+/**
+ * Дробное число с запятой и пробелами между разрядами: formatDecimal(12.5, 1) → «12,5».
+ * Вместо toFixed, который ставит точку («12.5%» рядом с «0,047%» в тексте страницы).
+ * minDigits меньше digits убирает хвостовые нули: formatDecimal(16.0, 1, 0) → «16».
+ */
+export function formatDecimal(value: number, digits: number, minDigits: number = digits): string {
+  return new Intl.NumberFormat('ru-RU', {
+    minimumFractionDigits: minDigits,
+    maximumFractionDigits: digits,
+  }).format(noNegativeZero(value, digits))
+}
+
 export function formatPercent(value: number): string {
-  return `${value.toFixed(2)}%`
+  return `${formatDecimal(value, 2)}%`
 }
 
 /**

@@ -86,15 +86,15 @@ export default function PensionCalculator() {
             <CardTitle className="text-lg">{t.results}</CardTitle>
           </CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between">
+            <div className="flex justify-between gap-3">
               <span className="text-muted-foreground">{t.retirementAge}</span>
               <span>{result.retirementAge} {t.years}</span>
             </div>
-            <div className="flex justify-between">
+            <div className="flex justify-between gap-3">
               <span className="text-muted-foreground">{t.yearsToRetirement}</span>
               <span>{result.yearsToRetirement} {t.years}</span>
             </div>
-            <div className="flex justify-between">
+            <div className="flex justify-between gap-3">
               <span className="text-muted-foreground">{t.pensionPercent}</span>
               <Badge variant="secondary">{result.pensionAsPercentOfSalary}%</Badge>
             </div>

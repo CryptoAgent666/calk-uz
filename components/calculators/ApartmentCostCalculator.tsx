@@ -55,9 +55,9 @@ export default function ApartmentCostCalculator() {
         <Card className="border-primary/20">
           <CardHeader><CardTitle className="text-lg">{t.results}</CardTitle></CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.totalPrice}</span><span>{formatCurrency(result.totalPrice, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.registrationFee}</span><span>{formatCurrency(result.registrationFee, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.notaryFee}</span><span>{formatCurrency(result.notaryFee, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.totalPrice}</span><span>{formatCurrency(result.totalPrice, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.registrationFee}</span><span>{formatCurrency(result.registrationFee, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.notaryFee}</span><span>{formatCurrency(result.notaryFee, 'UZS', locale)}</span></div>
             <div className="border-t pt-3 flex justify-between font-bold text-lg">
               <span>{t.totalCost}</span><span className="text-primary">{formatCurrency(result.totalCost, 'UZS', locale)}</span>
             </div>

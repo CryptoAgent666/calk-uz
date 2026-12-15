@@ -69,12 +69,12 @@ export default function SeveranceCalculator() {
             <CardTitle className="text-lg">{t.results}</CardTitle>
           </CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between">
+            <div className="flex justify-between gap-3">
               <span className="text-muted-foreground">{t.severancePay}</span>
               <span>{formatCurrency(result.severancePay, 'UZS', locale)}</span>
             </div>
             {result.vacationCompensation > 0 && (
-              <div className="flex justify-between">
+              <div className="flex justify-between gap-3">
                 <span className="text-muted-foreground">{t.vacationComp}</span>
                 <span>{formatCurrency(result.vacationCompensation, 'UZS', locale)}</span>
               </div>

@@ -36,13 +36,13 @@ export default function PregnancyCalculator() {
         <Card className="border-primary/20">
           <CardHeader><CardTitle className="text-lg">{t.results}</CardTitle></CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between font-bold text-lg"><span>{t.dueDate}</span><span className="text-primary">{formatDate(result.dueDate)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.conception}</span><span>{formatDate(result.conceptionDate)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.currentWeek}</span><span>{result.currentWeek} {locale === 'uz' ? 'hafta' : 'нед.'} {result.currentDay} {locale === 'uz' ? 'kun' : 'дн.'}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.trimester}</span><Badge variant="secondary">{result.trimester}</Badge></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.daysRemaining}</span><span>{result.daysRemaining}</span></div>
+            <div className="flex justify-between gap-3 font-bold text-lg"><span>{t.dueDate}</span><span className="text-primary">{formatDate(result.dueDate)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.conception}</span><span>{formatDate(result.conceptionDate)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.currentWeek}</span><span>{result.currentWeek} {locale === 'uz' ? 'hafta' : 'нед.'} {result.currentDay} {locale === 'uz' ? 'kun' : 'дн.'}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.trimester}</span><Badge variant="secondary">{result.trimester}</Badge></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.daysRemaining}</span><span>{result.daysRemaining}</span></div>
             <div>
-              <div className="flex justify-between text-sm mb-1"><span className="text-muted-foreground">{t.progress}</span><span>{result.progress.toFixed(0)}%</span></div>
+              <div className="flex justify-between gap-3 text-sm mb-1"><span className="text-muted-foreground">{t.progress}</span><span>{result.progress.toFixed(0)}%</span></div>
               <div className="w-full bg-muted rounded-full h-2"><div className="bg-primary h-2 rounded-full transition-all" style={{ width: `${Math.min(100, result.progress)}%` }} /></div>
             </div>
           </CardContent>

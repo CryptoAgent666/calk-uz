@@ -66,15 +66,15 @@ export default function ElectricityCalculator() {
           <CardHeader><CardTitle className="text-lg">{t.results}</CardTitle></CardHeader>
           <CardContent className="space-y-3">
             {result.breakdown.map((tier, i) => (
-              <div key={i} className="flex justify-between text-sm">
+              <div key={i} className="flex justify-between gap-3 text-sm">
                 <span className="text-muted-foreground">{formatNumber(tier.from, locale)}–{formatNumber(tier.to, locale)} {t.unit} ({formatNumber(tier.rate, locale)} {t.currency})</span>
                 <span>{formatCurrency(tier.cost, 'UZS', locale)}</span>
               </div>
             ))}
             {result.discount > 0 && (
-              <div className="flex justify-between text-green-600">
+              <div className="flex justify-between gap-3 text-green-600">
                 <span>{t.discount}</span>
-                <span>-{formatCurrency(result.discount, 'UZS', locale)}</span>
+                <span>{formatCurrency(-result.discount, 'UZS', locale)}</span>
               </div>
             )}
             <div className="border-t pt-3 flex justify-between font-bold text-lg">

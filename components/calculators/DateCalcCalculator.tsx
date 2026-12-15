@@ -37,11 +37,11 @@ export default function DateCalcCalculator() {
           <CardHeader><CardTitle className="text-lg">{t.results}</CardTitle></CardHeader>
           <CardContent className="space-y-3">
             <div className="border-b pb-3 flex justify-between font-bold text-lg"><span>{t.totalDays}</span><span className="text-primary">{result.totalDays}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.years}</span><span>{result.years}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.months}</span><span>{result.months}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.days}</span><span>{result.days}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.weeks}</span><span>{result.weeks}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.workingDays}</span><span>{result.workingDays}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.years}</span><span>{result.years}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.months}</span><span>{result.months}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.days}</span><span>{result.days}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.weeks}</span><span>{result.weeks}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.workingDays}</span><span>{result.workingDays}</span></div>
           </CardContent>
         </Card>
       )}

@@ -36,12 +36,14 @@ export default function UtilitiesTotalCalculator() {
   }
 
   const result = useMemo(() => {
-    const elec = parseFloat(electricity) || 0
-    const g = parseFloat(gas) || 0
-    const cw = parseFloat(coldWater) || 0
-    const hw = parseFloat(hotWater) || 0
-    const ha = parseFloat(heatingArea) || 0
-    const p = parseInt(persons) || 1
+    // Отрицательные объёмы и площадь давали отрицательный счёт
+    const nonNegative = (value: string) => Math.max(parseFloat(value) || 0, 0)
+    const elec = nonNegative(electricity)
+    const g = nonNegative(gas)
+    const cw = nonNegative(coldWater)
+    const hw = nonNegative(hotWater)
+    const ha = nonNegative(heatingArea)
+    const p = Math.max(parseInt(persons) || 1, 1)
     if (elec <= 0 && g <= 0 && cw <= 0 && hw <= 0) return null
     const hr = parseFloat(hotRate.replace(',', '.'))
     const htr = parseFloat(heatingRate.replace(',', '.'))
@@ -85,15 +87,15 @@ export default function UtilitiesTotalCalculator() {
             <UtilityRegionSelect id="utilities-region" value={regionId} onChange={changeRegion} />
             <p className="mt-1 text-xs text-muted-foreground">{t.regionNote}</p>
           </div>
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 items-end gap-4">
             <div><Label htmlFor="utilities-total-electricity">{t.electricity}</Label><Input id="utilities-total-electricity" type="number" value={electricity} onChange={(e) => setElectricity(e.target.value)} className="mt-1" min={0} /></div>
             <div><Label htmlFor="utilities-total-gas">{t.gas}</Label><Input id="utilities-total-gas" type="number" value={gas} onChange={(e) => setGas(e.target.value)} className="mt-1" min={0} /></div>
           </div>
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 items-end gap-4">
             <div><Label htmlFor="utilities-total-cold-water">{t.coldWater}</Label><Input id="utilities-total-cold-water" type="number" value={coldWater} onChange={(e) => setColdWater(e.target.value)} className="mt-1" min={0} step={0.1} /></div>
             <div><Label htmlFor="utilities-total-hot-water">{t.hotWater}</Label><Input id="utilities-total-hot-water" type="number" value={hotWater} onChange={(e) => setHotWater(e.target.value)} className="mt-1" min={0} step={0.1} /></div>
           </div>
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 items-end gap-4">
             <div><Label htmlFor="utilities-total-heating-area">{t.heatingArea}</Label><Input id="utilities-total-heating-area" type="number" value={heatingArea} onChange={(e) => setHeatingArea(e.target.value)} className="mt-1" min={0} /></div>
             <div><Label htmlFor="utilities-total-persons">{t.persons}</Label><Input id="utilities-total-persons" type="number" value={persons} onChange={(e) => setPersons(e.target.value)} className="mt-1" min={1} max={20} /></div>
           </div>
@@ -104,7 +106,7 @@ export default function UtilitiesTotalCalculator() {
             <div className="flex items-center gap-2"><Switch id="utilities-sewerage" checked={hasSewerage} onCheckedChange={setHasSewerage} /><Label htmlFor="utilities-sewerage" className="cursor-pointer">{t.sewerage}</Label></div>
             <div className="flex items-center gap-2"><Switch id="utilities-central-hot" checked={hasSewerage && centralHotWater} onCheckedChange={setCentralHotWater} disabled={!hasSewerage} /><Label htmlFor="utilities-central-hot" className="cursor-pointer">{t.centralHot}</Label></div>
           </div>
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 items-end gap-4">
             <div><Label htmlFor="utilities-hot-rate">{t.hotRate}</Label><Input id="utilities-hot-rate" type="number" value={hotRate} onChange={(e) => setHotRate(e.target.value)} className="mt-1" min={0} step={0.01} /></div>
             <div><Label htmlFor="utilities-heating-rate">{t.heatingRate}</Label><Input id="utilities-heating-rate" type="number" value={heatingRate} onChange={(e) => setHeatingRate(e.target.value)} className="mt-1" min={0} step={0.01} /></div>
           </div>
@@ -116,10 +118,10 @@ export default function UtilitiesTotalCalculator() {
         <Card className="border-primary/20">
           <CardHeader><CardTitle className="text-lg">{t.results}</CardTitle></CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.elecCost}</span><span>{formatCurrency(result.electricity.finalTotal, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.gasCost}</span><span>{formatCurrency(result.gas.total, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.waterCost}</span><span>{formatCurrency(result.water.total, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.heatingCost}</span><span>{formatCurrency(result.heating.total, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.elecCost}</span><span>{formatCurrency(result.electricity.finalTotal, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.gasCost}</span><span>{formatCurrency(result.gas.total, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.waterCost}</span><span>{formatCurrency(result.water.total, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.heatingCost}</span><span>{formatCurrency(result.heating.total, 'UZS', locale)}</span></div>
             <div className="flex justify-between gap-4"><span className="text-muted-foreground">{t.wasteCost} · {result.wastePerPerson.toLocaleString('ru-RU')} {t.perPerson}</span><span>{formatCurrency(result.waste, 'UZS', locale)}</span></div>
             <div className="border-t pt-3 flex justify-between font-bold text-lg">
               <span>{t.grandTotal}</span><span className="text-primary">{formatCurrency(result.grandTotal, 'UZS', locale)}</span>

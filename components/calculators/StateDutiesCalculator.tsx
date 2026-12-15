@@ -32,7 +32,7 @@ export default function StateDutiesCalculator() {
       <Card className="border-primary/20">
         <CardHeader><CardTitle className="text-lg">{t.results}</CardTitle></CardHeader>
         <CardContent className="space-y-3">
-          <div className="flex justify-between"><span className="text-muted-foreground">{t.brvMultiplier}</span><span>{result.brvMultiplier} {t.brvUnit}</span></div>
+          <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.brvMultiplier}</span><span>{result.brvMultiplier} {t.brvUnit}</span></div>
           <div className="border-t pt-3 flex justify-between font-bold text-lg"><span>{t.amount}</span><span className="text-primary">{formatCurrency(result.amount, 'UZS', locale)}</span></div>
         </CardContent>
       </Card>
@@ -41,7 +41,7 @@ export default function StateDutiesCalculator() {
         <CardHeader><CardTitle className="text-base">{locale === 'uz' ? 'Barcha xizmatlar' : 'Все услуги'}</CardTitle></CardHeader>
         <CardContent className="space-y-2">
           {STATE_DUTIES.map(d => (
-            <div key={d.type} className="flex justify-between text-sm py-1 border-b border-muted/30 last:border-0">
+            <div key={d.type} className="flex justify-between gap-3 text-sm py-1 border-b border-muted/30 last:border-0">
               <span className="text-muted-foreground">{locale === 'uz' ? d.descriptionUz : d.descriptionRu}</span>
               <span className="font-medium">{formatCurrency(BRV * d.brvMultiplier, 'UZS', locale)}</span>
             </div>

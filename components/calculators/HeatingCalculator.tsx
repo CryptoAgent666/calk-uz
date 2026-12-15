@@ -59,7 +59,7 @@ export default function HeatingCalculator() {
         <Card className="border-primary/20">
           <CardHeader><CardTitle className="text-lg">{t.results}</CardTitle></CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.dailyRate}</span><span>{formatCurrency(result.dailyRate, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.dailyRate}</span><span>{formatCurrency(result.dailyRate, 'UZS', locale)}</span></div>
             <div className="border-t pt-3 flex justify-between font-bold text-lg">
               <span>{t.total}</span><span className="text-primary">{formatCurrency(result.total, 'UZS', locale)}</span>
             </div>

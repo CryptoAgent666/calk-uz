@@ -66,7 +66,7 @@ export default function EarlyRepaymentCalculator() {
             <Label htmlFor="early-repayment-amount">{t.amount}</Label>
             <Input id="early-repayment-amount" type="text" inputMode="decimal" placeholder={t.placeholder} value={amount} onChange={(e) => setAmount(e.target.value)} className="mt-1 text-lg" />
           </div>
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 items-end gap-4">
             <div>
               <Label htmlFor="early-repayment-rate">{t.rate}</Label>
               <Input id="early-repayment-rate" type="number" value={rate} onChange={(e) => setRate(e.target.value)} className="mt-1" min={1} max={50} step={0.5} />
@@ -76,7 +76,7 @@ export default function EarlyRepaymentCalculator() {
               <Input id="early-repayment-term" type="number" value={term} onChange={(e) => setTerm(e.target.value)} className="mt-1" min={1} max={360} />
             </div>
           </div>
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 items-end gap-4">
             <div>
               <Label htmlFor="early-repayment-early-month">{t.earlyMonth}</Label>
               <Input id="early-repayment-early-month" type="number" value={earlyMonth} onChange={(e) => setEarlyMonth(e.target.value)} className="mt-1" min={1} max={parseInt(term) || 360} />
@@ -101,16 +101,16 @@ export default function EarlyRepaymentCalculator() {
             <CardTitle className="text-lg">{t.results}</CardTitle>
           </CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between font-bold text-lg">
+            <div className="flex justify-between gap-3 font-bold text-lg">
               <span className="text-muted-foreground">{t.savedInterest}</span>
               <span className="text-green-600">{formatCurrency(result.savedInterest, 'UZS', locale)}</span>
             </div>
-            <div className="flex justify-between">
+            <div className="flex justify-between gap-3">
               <span className="text-muted-foreground">{t.newTerm}</span>
               <span>{result.newTermMonths}</span>
             </div>
             {result.newMonthlyPayment > 0 && (
-              <div className="flex justify-between">
+              <div className="flex justify-between gap-3">
                 <span className="text-muted-foreground">{t.newPayment}</span>
                 <span className="text-primary">{formatCurrency(result.newMonthlyPayment, 'UZS', locale)}</span>
               </div>

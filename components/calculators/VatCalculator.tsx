@@ -7,7 +7,7 @@ import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { addVat, extractVat, type VatResult } from '@/lib/calculators/vat'
-import { formatCurrency, parseNumericInput } from '@/lib/utils'
+import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function VatCalculator() {
   const locale = useLocale()
@@ -58,7 +58,7 @@ export default function VatCalculator() {
           </Card>
           <Card className="border-primary/30">
             <CardContent className="pt-4 text-center">
-              <p className="text-sm text-muted-foreground">{t.vatAmount} ({result.vatRate}%)</p>
+              <p className="text-sm text-muted-foreground">{t.vatAmount} ({formatDecimal(result.vatRate, 2, 0)}%)</p>
               <p className="text-xl font-bold text-primary mt-1">{formatCurrency(result.vatAmount, 'UZS', locale)}</p>
             </CardContent>
           </Card>

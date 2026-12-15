@@ -8,7 +8,7 @@ import { Input } from '@/components/ui/input'
 import { Switch } from '@/components/ui/switch'
 import { Badge } from '@/components/ui/badge'
 import { calculateEmployerCost } from '@/lib/calculators/business'
-import { formatCurrency, parseNumericInput } from '@/lib/utils'
+import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function EmployerCostCalculator() {
   const locale = useLocale()
@@ -37,11 +37,11 @@ export default function EmployerCostCalculator() {
         <Card className="border-primary/20">
           <CardHeader><CardTitle className="text-lg">{t.results}</CardTitle></CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.grossSalary}</span><span>{formatCurrency(result.grossSalary, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.socialTax}</span><span className="text-destructive">{formatCurrency(result.socialTax, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.netSalary}</span><span>{formatCurrency(result.netSalary, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.grossSalary}</span><span>{formatCurrency(result.grossSalary, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.socialTax}</span><span className="text-destructive">{formatCurrency(result.socialTax, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.netSalary}</span><span>{formatCurrency(result.netSalary, 'UZS', locale)}</span></div>
             <div className="border-t pt-3 flex justify-between font-bold text-lg"><span>{t.totalCost}</span><span className="text-primary">{formatCurrency(result.totalCost, 'UZS', locale)}</span></div>
-            <div className="text-center pt-2"><Badge variant="secondary">{t.overhead}: {result.overheadPercent.toFixed(1)}%</Badge></div>
+            <div className="text-center pt-2"><Badge variant="secondary">{t.overhead}: {formatDecimal(result.overheadPercent, 1)}%</Badge></div>
           </CardContent>
         </Card>
       )}

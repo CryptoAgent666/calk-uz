@@ -7,7 +7,7 @@ import { Label } from '@/components/ui/label'
 import { Switch } from '@/components/ui/switch'
 import { AlertCircle } from 'lucide-react'
 import { calculateVehicleRegistration, type RegistrationOperation, type VehicleKind } from '@/lib/calculators/tax'
-import { formatCurrency } from '@/lib/utils'
+import { formatCurrency, formatDecimal } from '@/lib/utils'
 
 /**
  * Сбор при постановке автомобиля на учёт.
@@ -128,16 +128,16 @@ export default function VehicleTaxCalculator() {
           <CardTitle className="text-lg">{t.results}</CardTitle>
         </CardHeader>
         <CardContent className="space-y-3">
-          <div className="flex justify-between">
+          <div className="flex justify-between gap-3">
             <span className="text-muted-foreground">{isRegistration ? t.registration : t.reregistration}</span>
             <span>{formatCurrency(result.registration, 'UZS', locale)}</span>
           </div>
-          <div className="flex justify-between">
+          <div className="flex justify-between gap-3">
             <span className="text-muted-foreground">{t.techPassport}</span>
             <span>{formatCurrency(result.techPassport, 'UZS', locale)}</span>
           </div>
           {result.plates > 0 && (
-            <div className="flex justify-between">
+            <div className="flex justify-between gap-3">
               <span className="text-muted-foreground">{t.platesRow}</span>
               <span>{formatCurrency(result.plates, 'UZS', locale)}</span>
             </div>
@@ -146,9 +146,9 @@ export default function VehicleTaxCalculator() {
             <span>{t.total}</span>
             <span className="text-primary">{formatCurrency(result.total, 'UZS', locale)}</span>
           </div>
-          <div className="flex justify-between text-xs text-muted-foreground">
+          <div className="flex justify-between gap-3 text-xs text-muted-foreground">
             <span>{t.inBrv}</span>
-            <span>{result.totalBrv.toFixed(2)} {t.brvUnit}</span>
+            <span>{formatDecimal(result.totalBrv, 2)} {t.brvUnit}</span>
           </div>
         </CardContent>
       </Card>

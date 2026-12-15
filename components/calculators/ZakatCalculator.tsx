@@ -36,8 +36,8 @@ export default function ZakatCalculator() {
   }, [cash, bankDeposits, goldGrams, goldPrice, investments, businessInventory, debtsOwed])
 
   const t = locale === 'uz'
-    ? { cash: 'Naqd pul (UZS)', bank: 'Bank omonatlari (UZS)', gold: 'Oltin (gram)', goldPrice: 'Oltin narxi (UZS/gram)', investments: 'Investitsiyalar (UZS)', inventory: 'Biznes inventar (UZS)', debts: 'Qarzlar (UZS)', results: 'Natijalar', totalWealth: 'Jami boylik', nisab: 'Nisob', zakatDue: 'Zakat kerak', zakatNotDue: 'Zakat shart emas', zakatAmount: 'Zakat summasi (2.5%)', placeholder: 'Summani kiriting' }
-    : { cash: 'Наличные (UZS)', bank: 'Банковские вклады (UZS)', gold: 'Золото (грамм)', goldPrice: 'Цена золота (UZS/грамм)', investments: 'Инвестиции (UZS)', inventory: 'Бизнес-инвентарь (UZS)', debts: 'Долги (UZS)', results: 'Результаты', totalWealth: 'Общее имущество', nisab: 'Нисаб', zakatDue: 'Закят обязателен', zakatNotDue: 'Закят не обязателен', zakatAmount: 'Сумма закята (2.5%)', placeholder: 'Введите сумму' }
+    ? { cash: 'Naqd pul (UZS)', bank: 'Bank omonatlari (UZS)', gold: 'Oltin (gram)', goldPrice: 'Oltin narxi (UZS/gram)', investments: 'Investitsiyalar (UZS)', inventory: 'Biznes inventar (UZS)', debts: 'Qarzlar (UZS)', results: 'Natijalar', totalWealth: 'Jami boylik', nisab: 'Nisob', zakatDue: 'Zakat kerak', zakatNotDue: 'Zakat shart emas', zakatAmount: 'Zakat summasi (2,5%)', placeholder: 'Summani kiriting' }
+    : { cash: 'Наличные (UZS)', bank: 'Банковские вклады (UZS)', gold: 'Золото (грамм)', goldPrice: 'Цена золота (UZS/грамм)', investments: 'Инвестиции (UZS)', inventory: 'Бизнес-инвентарь (UZS)', debts: 'Долги (UZS)', results: 'Результаты', totalWealth: 'Общее имущество', nisab: 'Нисаб', zakatDue: 'Закят обязателен', zakatNotDue: 'Закят не обязателен', zakatAmount: 'Сумма закята (2,5%)', placeholder: 'Введите сумму' }
 
   return (
     <div className="space-y-6">
@@ -56,8 +56,8 @@ export default function ZakatCalculator() {
         <Card className="border-primary/20">
           <CardHeader><CardTitle className="text-lg">{t.results}</CardTitle></CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.totalWealth}</span><span>{formatCurrency(result.totalWealth, 'UZS', locale)}</span></div>
-            <div className="flex justify-between"><span className="text-muted-foreground">{t.nisab}</span><span>{formatCurrency(result.nisab, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.totalWealth}</span><span>{formatCurrency(result.totalWealth, 'UZS', locale)}</span></div>
+            <div className="flex justify-between gap-3"><span className="text-muted-foreground">{t.nisab}</span><span>{formatCurrency(result.nisab, 'UZS', locale)}</span></div>
             <div className="text-center py-2"><Badge variant={result.isZakatDue ? 'default' : 'secondary'}>{result.isZakatDue ? t.zakatDue : t.zakatNotDue}</Badge></div>
             {result.isZakatDue && (
               <div className="border-t pt-3 flex justify-between font-bold text-lg"><span>{t.zakatAmount}</span><span className="text-primary">{formatCurrency(result.zakatAmount, 'UZS', locale)}</span></div>

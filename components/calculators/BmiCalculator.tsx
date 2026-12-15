@@ -7,6 +7,7 @@ import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { Badge } from '@/components/ui/badge'
 import { calculateBmi } from '@/lib/calculators/health'
+import { formatDecimal } from '@/lib/utils'
 
 export default function BmiCalculator() {
   const locale = useLocale()
@@ -47,11 +48,11 @@ export default function BmiCalculator() {
         <Card className="border-primary/20">
           <CardHeader><CardTitle className="text-lg">{t.results}</CardTitle></CardHeader>
           <CardContent className="space-y-3 text-center">
-            <p className={`text-4xl font-bold ${getBmiColor(result.categoryKey)}`}>{result.bmi.toFixed(1)}</p>
+            <p className={`text-4xl font-bold ${getBmiColor(result.categoryKey)}`}>{formatDecimal(result.bmi, 1)}</p>
             <Badge variant={result.categoryKey === 'normal' ? 'default' : 'destructive'}>
               {(categories[locale] || categories.ru)[result.categoryKey] || result.category}
             </Badge>
-            <p className="text-sm text-muted-foreground mt-2">{t.healthyRange}: {result.healthyWeightMin.toFixed(1)} – {result.healthyWeightMax.toFixed(1)} {t.kg}</p>
+            <p className="text-sm text-muted-foreground mt-2">{t.healthyRange}: {formatDecimal(result.healthyWeightMin, 1)} – {formatDecimal(result.healthyWeightMax, 1)} {t.kg}</p>
           </CardContent>
         </Card>
       )}

@@ -6,7 +6,7 @@ import { Card, CardContent } from '@/components/ui/card'
 import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { calculateBreakEven } from '@/lib/calculators/business'
-import { formatCurrency, formatNumber, parseNumericInput } from '@/lib/utils'
+import { formatCurrency, formatNumber, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function BreakEvenCalculator() {
   const locale = useLocale()
@@ -39,7 +39,7 @@ export default function BreakEvenCalculator() {
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <Card className="border-primary/30"><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.breakEvenUnits}</p><p className="text-xl font-bold text-primary mt-1">{formatNumber(result.breakEvenUnits, locale)}</p></CardContent></Card>
           <Card><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.breakEvenRevenue}</p><p className="text-xl font-bold mt-1">{formatCurrency(result.breakEvenRevenue, 'UZS', locale)}</p></CardContent></Card>
-          <Card><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.contributionMargin}</p><p className="text-xl font-bold mt-1">{(result.contributionMarginRatio * 100).toFixed(1)}%</p></CardContent></Card>
+          <Card><CardContent className="pt-4 text-center"><p className="text-sm text-muted-foreground">{t.contributionMargin}</p><p className="text-xl font-bold mt-1">{formatDecimal(result.contributionMarginRatio * 100, 1)}%</p></CardContent></Card>
         </div>
       )}
     </div>

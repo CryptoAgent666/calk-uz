@@ -6,7 +6,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { calculateAlimony } from '@/lib/calculators/social'
-import { formatCurrency, parseNumericInput } from '@/lib/utils'
+import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function AlimonyCalculator() {
   const locale = useLocale()
@@ -63,11 +63,11 @@ export default function AlimonyCalculator() {
             <CardTitle className="text-lg">{t.results}</CardTitle>
           </CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between">
+            <div className="flex justify-between gap-3">
               <span className="text-muted-foreground">{t.rate}</span>
-              <span>{Number(result.alimonyRate.toFixed(1))}%</span>
+              <span>{formatDecimal(result.alimonyRate, 1, 0)}%</span>
             </div>
-            <div className="flex justify-between">
+            <div className="flex justify-between gap-3">
               <span className="text-muted-foreground">{t.amount}</span>
               <span className="text-destructive">{formatCurrency(result.alimonyAmount, 'UZS', locale)}</span>
             </div>

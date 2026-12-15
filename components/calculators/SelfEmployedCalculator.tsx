@@ -6,7 +6,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Label } from '@/components/ui/label'
 import { Input } from '@/components/ui/input'
 import { calculateSelfEmployedTax } from '@/lib/calculators/tax'
-import { formatCurrency, parseNumericInput } from '@/lib/utils'
+import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
 
 export default function SelfEmployedCalculator() {
   const locale = useLocale()
@@ -55,15 +55,15 @@ export default function SelfEmployedCalculator() {
             <CardTitle className="text-lg">{t.results}</CardTitle>
           </CardHeader>
           <CardContent className="space-y-3">
-            <div className="flex justify-between">
+            <div className="flex justify-between gap-3">
               <span className="text-muted-foreground">{t.taxRate}</span>
-              <span>{result.taxRate}%</span>
+              <span>{formatDecimal(result.taxRate, 2, 0)}%</span>
             </div>
-            <div className="flex justify-between">
+            <div className="flex justify-between gap-3">
               <span className="text-muted-foreground">{t.taxAmount}</span>
               <span className="text-destructive">{formatCurrency(result.taxAmount, 'UZS', locale)}</span>
             </div>
-            <div className="flex justify-between">
+            <div className="flex justify-between gap-3">
               <span className="text-muted-foreground">{t.monthly}</span>
               <span>{formatCurrency(result.taxAmount / 12, 'UZS', locale)}</span>
             </div>
