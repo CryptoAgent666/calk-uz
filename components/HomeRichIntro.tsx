@@ -28,7 +28,8 @@ import { CALCULATORS } from "@/lib/data/calculators"
 import { CATEGORIES } from "@/lib/data/categories"
 import { getSlugByLocale } from "@/lib/data/calculator-slugs"
 import { getCalculatorArticle } from "@/lib/data/calculator-articles"
-import { getAuthorBySlug, PRIMARY_AUTHOR_SLUG } from "@/lib/data/authors"
+import { getAuthorBySlug, PRIMARY_AUTHOR_SLUG, authorDisplayName } from "@/lib/data/authors"
+import { formatIsoDate } from "@/lib/utils"
 import { UPDATES } from "@/lib/data/updates"
 import type { CategoryId, CalculatorMeta } from "@/lib/types/calculator"
 
@@ -147,7 +148,7 @@ export async function HomeRichIntro() {
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={author.avatarPath ?? author.imagePath}
-                    alt={author.alternateName}
+                    alt={authorDisplayName(author, locale)}
                     width={56}
                     height={56}
                     loading="lazy"
@@ -161,7 +162,7 @@ export async function HomeRichIntro() {
                     {isUz ? "Loyiha asoschisi" : "Основатель проекта"}
                   </p>
                   <p className="font-semibold text-foreground text-sm truncate">
-                    {author.alternateName}
+                    {authorDisplayName(author, locale)}
                   </p>
                 </div>
               </div>
@@ -216,7 +217,7 @@ export async function HomeRichIntro() {
                 {article?.lastUpdated && (
                   <span className="text-[11px] text-muted-foreground mt-auto pt-2 inline-flex items-center gap-1">
                     <Calendar className="h-2.5 w-2.5" />
-                    {article.lastUpdated}
+                    <time dateTime={article.lastUpdated}>{formatIsoDate(article.lastUpdated, locale)}</time>
                   </span>
                 )}
               </Link>
@@ -281,9 +282,9 @@ export async function HomeRichIntro() {
           {[
             {
               titleRu: "НДФЛ 12% (Узбекистан, 2026)",
-              titleUz: "JShShS 12% (O'zbekiston, 2026)",
+              titleUz: "JShDS 12% (O'zbekiston, 2026)",
               formulaRu: "НДФЛ = Зарплата × 12%",
-              formulaUz: "JShShS = Ish haqi × 12%",
+              formulaUz: "JShDS = Ish haqi × 12%",
               exampleRu: "10 000 000 × 12% = 1 200 000 сум",
               exampleUz: "10 000 000 × 12% = 1 200 000 so'm",
               sourceRu: "Налоговый кодекс РУз, гл. 31",

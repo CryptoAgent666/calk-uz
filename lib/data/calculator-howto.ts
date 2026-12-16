@@ -22,9 +22,9 @@ export const CALCULATOR_HOWTOS: CalculatorHowTo[] = [
     ],
     stepsUz: [
       { name: 'Ish haqini kiriting', text: "Hisoblangan (gross) ish haqi summasini so'mda kiriting." },
-      { name: 'IT Park rezidentini belgilang', text: "IT Park rezidentlari uchun JShShS 12% o'rniga imtiyozli 7,5% stavkasi amal qiladi." },
+      { name: 'IT Park rezidentini belgilang', text: "IT Park rezidentlari uchun JShDS 12% o'rniga imtiyozli 7,5% stavkasi amal qiladi." },
       { name: 'Byudjet tashkilotini belgilang', text: "Byudjet tashkilotlarida ish beruvchining ijtimoiy solig'i 12% emas, 25%." },
-      { name: 'Natijani oling', text: "Natija darhol chiqadi — qo'lga tegadigan summa, JShShS, INPS va barcha ajratmalarni ko'ring." },
+      { name: 'Natijani oling', text: "Natija darhol chiqadi — qo'lga tegadigan summa, JShDS, INPS va barcha ajratmalarni ko'ring." },
     ],
   },
   {
@@ -37,8 +37,8 @@ export const CALCULATOR_HOWTOS: CalculatorHowTo[] = [
     ],
     stepsUz: [
       { name: 'Daromad summasini kiriting', text: 'Davr uchun daromadni so\'mda kiriting.' },
-      { name: 'IT Park rezidentligini belgilang', text: 'IT Park rezidentlari uchun JShShS standart 12% emas, 7,5%.' },
-      { name: 'Natijani oling', text: 'Natija darhol chiqadi: stavka, JShShS summasi va sof daromad.' },
+      { name: 'IT Park rezidentligini belgilang', text: 'IT Park rezidentlari uchun JShDS standart 12% emas, 7,5%.' },
+      { name: 'Natijani oling', text: 'Natija darhol chiqadi: stavka, JShDS summasi va sof daromad.' },
     ],
   },
   {
@@ -254,7 +254,7 @@ export const CALCULATOR_HOWTOS: CalculatorHowTo[] = [
       { name: '12 oylik daromadni kiriting', text: 'Oxirgi 12 oydagi umumiy daromadni kiriting — o\'rtacha oylik ish haqini emas.' },
       { name: 'Ta\'til kunlarini ko\'rsating', text: 'Bayramlarsiz kalendar ta\'til kunlarini kiriting — qonun bo\'yicha yiliga kamida 21 kun.' },
       { name: 'Yakshanbalarni ko\'rsating', text: 'Ta\'til davridagi yakshanbalar sonini kiriting — ular to\'lanmaydi (MK 233-moddasi). 21 kalendar kunda ular 3 ta.' },
-      { name: 'Ta\'til pulini oling', text: 'Natija darhol chiqadi: o\'rtacha kunlik daromad, brutto ta\'til puli, JShShS va qo\'lga tegadigan summa.' },
+      { name: 'Ta\'til pulini oling', text: 'Natija darhol chiqadi: o\'rtacha kunlik daromad, brutto ta\'til puli, JShDS va qo\'lga tegadigan summa.' },
     ],
   },
   {
@@ -270,7 +270,7 @@ export const CALCULATOR_HOWTOS: CalculatorHowTo[] = [
       { name: '12 oylik daromadni kiriting', text: 'Oxirgi 12 oydagi umumiy daromadni kiriting — o\'rtacha oylik ish haqini emas. Staj 12 oydan kam bo\'lsa — shu oylardagi daromad.' },
       { name: 'Sug\'urta stajini ko\'rsating', text: 'Staj oylarda: 6-96 oy — o\'rtacha daromadning 60% i, 97 oydan boshlab — 80%.' },
       { name: 'Kasallik sanalarini ko\'rsating', text: 'Boshlanish sanasini tanlang va kasallik varaqasidagi taqvim kunlari sonini kiriting — yakshanba va bayramlarni kalkulyator o\'zi chiqarib tashlaydi.' },
-      { name: 'Hisobni oling', text: 'Natija darhol chiqadi: o\'rtacha kunlik daromad (÷ 25,3), to\'lanadigan kunlar, foiz, ish beruvchi va Jamg\'arma ulushlari, nafaqa va JShShS.' },
+      { name: 'Hisobni oling', text: 'Natija darhol chiqadi: o\'rtacha kunlik daromad (÷ 25,3), to\'lanadigan kunlar, foiz, ish beruvchi va Jamg\'arma ulushlari, nafaqa va JShDS.' },
     ],
   },
   {

@@ -78,7 +78,7 @@ export const AUTHORS: Author[] = [
       "O'zbekiston va Qozog'iston soliq qonunchiligi",
       "Moliyaviy tahlil va kredit mahsulotlari",
       "Moliyaviy kalkulyatorlar va marketpleyslarni ishlab chiqish",
-      "JShShS, QQS, foyda solig'i hisoblash metodologiyasi",
+      "JShDS, QQS, foyda solig'i hisoblash metodologiyasi",
       "Kredit mahsulotlari: ipoteka, avtokredit, iste'mol krediti",
       "Depozit mahsulotlari va murakkab foizlar hisobi",
     ],
@@ -86,11 +86,11 @@ export const AUTHORS: Author[] = [
       {
         iconKey: 'Receipt',
         titleRu: 'Налоги и НДФЛ',
-        titleUz: 'Soliqlar va JShShS',
+        titleUz: 'Soliqlar va JShDS',
         descriptionRu:
           'Глубокое знание Налогового кодекса РУз: НДФЛ 12%, НДС 12%, налог на прибыль, налог с оборота, льготы IT Park.',
         descriptionUz:
-          "O'zbekiston Soliq kodeksini chuqur bilish: JShShS 12%, QQS 12%, foyda solig'i, aylanma solig'i, IT Park imtiyozlari.",
+          "O'zbekiston Soliq kodeksini chuqur bilish: JShDS 12%, QQS 12%, foyda solig'i, aylanma solig'i, IT Park imtiyozlari.",
       },
       {
         iconKey: 'CreditCard',
@@ -117,7 +117,7 @@ export const AUTHORS: Author[] = [
         descriptionRu:
           'Расчёт зарплаты «на руки» и «грязными», ИНПС, социальный налог, отпускные, больничные, надбавки и удержания.',
         descriptionUz:
-          "«Qo'lga» va «brutto» ish haqini hisoblash, IJPH, ijtimoiy soliq, ta'til puli, kasallik varaqasi, qo'shimchalar va ushlanmalar.",
+          "«Qo'lga» va «brutto» ish haqini hisoblash, INPS, ijtimoiy soliq, ta'til puli, kasallik varaqasi, qo'shimchalar va ushlanmalar.",
       },
     ],
     experienceYearsTotal: 14,
@@ -224,6 +224,11 @@ export const AUTHORS: Author[] = [
     avatarPath: '/og/author-konstantin-128.webp',
   },
 ]
+
+/** Имя для показа: на узбекских страницах латиницей, на русских кириллицей. */
+export function authorDisplayName(author: Author, locale: string): string {
+  return locale === 'uz' ? author.name : author.alternateName
+}
 
 export function getAuthorBySlug(slug: string): Author | undefined {
   return AUTHORS.find((a) => a.slug === slug)

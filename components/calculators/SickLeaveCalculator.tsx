@@ -55,7 +55,7 @@ export default function SickLeaveCalculator() {
         employer: 'Ish beruvchi (yildagi dastlabki 5 kun)',
         fund: "Jamg'arma (6-kundan)",
         gross: 'Nafaqa (brutto)',
-        ndfl: 'JSHSHS (12%)',
+        ndfl: 'JShDS (12%)',
         net: "Qo'lga olinadigan summa",
         placeholder: 'Summani kiriting',
         info2026: "2026-yil 1-iyuldan kasallik nafaqasining yildagi dastlabki 5 kunini ish beruvchi, 6-kundan Davlat ijtimoiy sug'urta jamg'armasi to'laydi. Kamida 6 oy sug'urta staji talab qilinadi. Nafaqa = o'rtacha oylik ish haqi ÷ 25,3 × staj koeffitsiyenti × to'lanadigan kunlar; yakshanba va bayram kunlari to'lanmaydi (VMQ-796, 4-ilova, 16–17-bandlar).",

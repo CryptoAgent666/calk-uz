@@ -33,23 +33,23 @@ export default function VehicleTaxCalculator() {
 
   const t = locale === 'uz'
     ? {
-        notice: 'O‘zbekistonda yillik transport solig‘i yo‘q. Avtomobil egasi hisobga qo‘yishda bir martalik davlat bojini to‘laydi — kalkulyator shuni hisoblaydi.',
+        notice: 'O\'zbekistonda yillik transport solig\'i yo\'q. Avtomobil egasi hisobga qo\'yishda bir martalik davlat bojini to\'laydi — kalkulyator shuni hisoblaydi.',
         kind: 'Transport vositasi turi',
         car: 'Yengil avtomobil',
         electric: 'Elektromobil yoki gibrid',
         motorcycle: 'Mototsikl / moped',
         trailer: 'Tirkama',
         operation: 'Nima rasmiylashtiriladi',
-        opRegistration: 'Ro‘yxatga olish (yangi, olib kelingan yoki sotib olingan TV)',
-        opReregistration: 'Qayta ro‘yxatga olish (GBO, manzil o‘zgarishi)',
+        opRegistration: 'Ro\'yxatga olish (yangi, olib kelingan yoki sotib olingan TV)',
+        opReregistration: 'Qayta ro\'yxatga olish (GBO, manzil o\'zgarishi)',
         plates: 'Yangi davlat raqami kerak',
-        platesNote: 'Yangi egasiga ro‘yxatga olishda raqamlar albatta almashtiriladi — eskisini saqlab qolib bo‘lmaydi.',
+        platesNote: 'Yangi egasiga ro\'yxatga olishda raqamlar albatta almashtiriladi — eskisini saqlab qolib bo\'lmaydi.',
         results: 'Hisob-kitob',
-        registration: 'Ro‘yxatga olish boji',
-        reregistration: 'Qayta ro‘yxatga olish boji',
-        techPassport: 'Ro‘yxatga olish guvohnomasi (texpasport)',
+        registration: 'Ro\'yxatga olish boji',
+        reregistration: 'Qayta ro\'yxatga olish boji',
+        techPassport: 'Ro\'yxatga olish guvohnomasi (texpasport)',
         platesRow: 'Davlat raqami belgilarini berish',
-        total: 'Jami bir martalik to‘lov',
+        total: 'Jami bir martalik to\'lov',
         inBrv: 'BHM da', brvUnit: 'BHM',
       }
     : {

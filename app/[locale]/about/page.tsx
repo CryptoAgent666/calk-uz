@@ -21,7 +21,7 @@ import {
   Award,
   MapPin,
 } from "lucide-react"
-import { getAuthorBySlug, PRIMARY_AUTHOR_SLUG } from "@/lib/data/authors"
+import { getAuthorBySlug, PRIMARY_AUTHOR_SLUG, authorDisplayName } from "@/lib/data/authors"
 
 export async function generateMetadata({
   params,
@@ -237,7 +237,7 @@ export default async function AboutPage({
                     <div className="relative h-16 w-16 shrink-0 rounded-2xl overflow-hidden ring-2 ring-emerald-500/20">
                       <Image
                         src={author.imagePath}
-                        alt={author.alternateName}
+                        alt={authorDisplayName(author, locale)}
                         width={400}
                         height={400}
                         className="object-cover h-full w-full"
@@ -245,7 +245,7 @@ export default async function AboutPage({
                     </div>
                     <div>
                       <p className="font-semibold text-foreground text-base">
-                        {author.alternateName}
+                        {authorDisplayName(author, locale)}
                       </p>
                       <p className="text-sm text-emerald-700 dark:text-emerald-400">
                         {isUz ? author.jobTitleUz : author.jobTitleRu}

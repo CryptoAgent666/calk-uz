@@ -75,12 +75,12 @@ export default async function PrivacyPage({
           </h2>
           <p className="text-muted-foreground leading-relaxed text-sm mb-3">
             {isUz
-              ? "Ushbu maxfiylik siyosati Calk.UZ veb-saytida (keyingi o'rinlarda \"Sayt\") foydalanuvchilarning shaxsiy ma'lumotlarini to'plash, saqlash va ishlatish tartibini belgilaydi. Saytdan foydalanish orqali siz ushbu siyosat shartlariga rozilik bildirasiz."
+              ? "Ushbu maxfiylik siyosati Calk.UZ veb-saytida (keyingi o'rinlarda «Sayt») foydalanuvchilarning shaxsiy ma'lumotlarini to'plash, saqlash va ishlatish tartibini belgilaydi. Saytdan foydalanish orqali siz ushbu siyosat shartlariga rozilik bildirasiz."
               : "Настоящая Политика конфиденциальности определяет порядок сбора, хранения и использования персональных данных пользователей сайта Calk.UZ (далее — «Сайт»). Используя Сайт, вы соглашаетесь с условиями данной политики."}
           </p>
           <p className="text-muted-foreground leading-relaxed text-sm">
             {isUz
-              ? "Ushbu siyosat O'zbekiston Respublikasining 2019-yil 2-iyuldagi \"Shaxsiy ma'lumotlar to'g'risida\"gi Qonuniga muvofiq ishlab chiqilgan."
+              ? "Ushbu siyosat O'zbekiston Respublikasining 2019-yil 2-iyuldagi «Shaxsiy ma'lumotlar to'g'risida»gi Qonuniga muvofiq ishlab chiqilgan."
               : "Настоящая политика разработана в соответствии с Законом Республики Узбекистан «О персональных данных» от 2 июля 2019 года."}
           </p>
         </section>
@@ -289,7 +289,7 @@ export default async function PrivacyPage({
           </h2>
           <p className="text-muted-foreground leading-relaxed text-sm mb-4">
             {isUz
-              ? "O'zbekiston Respublikasining \"Shaxsiy ma'lumotlar to'g'risida\"gi Qonuniga muvofiq siz quyidagi huquqlarga egasiz:"
+              ? "O'zbekiston Respublikasining «Shaxsiy ma'lumotlar to'g'risida»gi Qonuniga muvofiq siz quyidagi huquqlarga egasiz:"
               : "В соответствии с Законом Республики Узбекистан «О персональных данных» вы имеете следующие права:"}
           </p>
           <ul className="list-disc list-inside text-muted-foreground text-sm space-y-2">

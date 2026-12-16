@@ -53,7 +53,7 @@ export default function MaternityCalculator() {
         benefitPercent: 'Staj koeffitsiyenti',
         benefit: 'Nafaqa summasi',
         placeholder: 'Summani kiriting',
-        info2026: "2026-yildan dekret nafaqasini Davlat ijtimoiy sug'urta jamg'armasi to'laydi. Kamida 10 oy sug'urta staji talab qilinadi. Nafaqa = o'rtacha oylik ish haqi ÷ 25,3 × staj koeffitsiyenti × to'lanadigan kunlar; ta'tildagi yakshanba va bayram kunlari to'lanmaydi (VMQ-796, 4-ilova, 16, 17, 25-bandlar). JShShS ushlanmaydi.",
+        info2026: "2026-yildan dekret nafaqasini Davlat ijtimoiy sug'urta jamg'armasi to'laydi. Kamida 10 oy sug'urta staji talab qilinadi. Nafaqa = o'rtacha oylik ish haqi ÷ 25,3 × staj koeffitsiyenti × to'lanadigan kunlar; ta'tildagi yakshanba va bayram kunlari to'lanmaydi (VMQ-796, 4-ilova, 16, 17, 25-bandlar). JShDS ushlanmaydi.",
         notEligible: "Sug'urta staji yetarli emas (minimum 10 oy)",
         holidaysUnknown: "Davr hayit sanalari hali e'lon qilinmagan kunlarga tushishi mumkin: hayit shu davrga to'g'ri kelsa, to'lanadigan kunlar bittaga kam bo'ladi.",
       }

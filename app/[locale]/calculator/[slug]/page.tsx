@@ -13,7 +13,8 @@ import { getCalculatorHowTo } from "@/lib/data/calculator-howto"
 import { getSlugByLocale, getEnglishSlug, getAllLocalizedSlugs } from "@/lib/data/calculator-slugs"
 import { CROSS_LINKS } from "@/lib/data/calculator-crosslinks"
 import { getTablesForCategory } from "@/lib/data/calculator-tables"
-import { getAuthorBySlug, PRIMARY_AUTHOR_SLUG } from "@/lib/data/authors"
+import { getAuthorBySlug, PRIMARY_AUTHOR_SLUG, authorDisplayName } from "@/lib/data/authors"
+import { formatIsoDate } from "@/lib/utils"
 import { getCaseStudies } from "@/lib/data/calculator-case-studies"
 import { getUzExtraFaq } from "@/lib/data/calculator-faq-uz-extras"
 import { getQuickAnswer } from "@/lib/data/calculator-quick-answers"
@@ -158,7 +159,7 @@ export default async function CalculatorPage({
       ? article.paragraphsUz
       : article.paragraphsRu
     : null
-  // Augment Uzbek FAQ with locale-specific items (mahalla, OTM, BHK, etc.)
+  // Augment Uzbek FAQ with locale-specific items (mahalla, OTM, BHM, etc.)
   // so the UZ pages have unique content beyond a translation of the RU version.
   const baseFaq = article
     ? (locale === "uz" ? article.faqUz : article.faqRu)
@@ -409,7 +410,8 @@ export default async function CalculatorPage({
                 {article?.lastUpdated && (
                   <span className="inline-flex items-center gap-1.5 text-xs text-muted-foreground">
                     <Calendar className="h-3.5 w-3.5" />
-                    {t("last_updated")}: {article.lastUpdated}
+                    {t("last_updated")}:{" "}
+                    <time dateTime={article.lastUpdated}>{formatIsoDate(article.lastUpdated, locale)}</time>
                   </span>
                 )}
               </div>
@@ -674,7 +676,7 @@ export default async function CalculatorPage({
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
                         src={author.avatarPath ?? author.imagePath}
-                        alt={author.alternateName}
+                        alt={authorDisplayName(author, locale)}
                         width={48}
                         height={48}
                         loading="lazy"
@@ -688,7 +690,7 @@ export default async function CalculatorPage({
                         {locale === "uz" ? "Muallif va metodologiya" : "Автор и методология"}
                       </div>
                       <p className="font-semibold text-foreground text-sm">
-                        {author.alternateName}
+                        {authorDisplayName(author, locale)}
                       </p>
                       <p className="text-xs text-muted-foreground line-clamp-1">
                         {locale === "uz" ? author.jobTitleUz : author.jobTitleRu}

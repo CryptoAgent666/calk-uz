@@ -6,7 +6,7 @@
 import { BRV, CB_RATE } from '@/lib/constants/brv'
 import { LAND_TAX_COEFFICIENT_RANGE, LAND_TAX_ZONES_2026, TAX_RATES, type LandTaxZone } from '@/lib/constants/tax-rates'
 
-// Income Tax (NDFL/JSHSHS) - covered in salary.ts, this is standalone
+// Income Tax (NDFL/JShDS) - covered in salary.ts, this is standalone
 export interface IncomeTaxResult {
   income: number
   taxRate: number

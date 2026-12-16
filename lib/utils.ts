@@ -75,6 +75,13 @@ export function formatDayMonth(date: Date, locale: string = 'ru', withYear = fal
   return withYear ? `${day} ${MONTHS_RU[month]} ${year} г.` : `${day} ${MONTHS_RU[month]}`
 }
 
+/** Дата из данных вида «2026-11-03» → «3 ноября 2026 г.» / «2026-yil 3-noyabr». */
+export function formatIsoDate(iso: string, locale: string = 'ru'): string {
+  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso)
+  if (!m) return iso
+  return formatDayMonth(new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3])), locale, true)
+}
+
 /** «08.12.2026» для обеих локалей. */
 export function formatDateShort(date: Date): string {
   return `${pad2(date.getDate())}.${pad2(date.getMonth() + 1)}.${date.getFullYear()}`

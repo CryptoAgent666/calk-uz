@@ -14,7 +14,7 @@ import { BRV } from './brv'
 export const VAT_MANDATORY_REGISTRATION_THRESHOLD = 12_000 * BRV
 
 export const TAX_RATES = {
-  /** Personal income tax (НДФЛ / JSHSHS) — standard rate */
+  /** Personal income tax (НДФЛ / JShDS) — standard rate */
   NDFL: 0.12,
 
   /** Personal income tax for IT Park residents */

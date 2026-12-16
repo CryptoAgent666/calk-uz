@@ -75,7 +75,7 @@ export default async function TermsPage({
           </h2>
           <p className="text-muted-foreground leading-relaxed text-sm">
             {isUz
-              ? "Ushbu foydalanish shartlari Calk.UZ veb-saytidan (keyingi o'rinlarda \"Sayt\") foydalanish tartibini belgilaydi. Saytdan foydalanish orqali siz ushbu shartlarga rozilik bildirasiz. Agar siz ushbu shartlarga rozi bo'lmasangiz, iltimos, saytdan foydalanmang."
+              ? "Ushbu foydalanish shartlari Calk.UZ veb-saytidan (keyingi o'rinlarda «Sayt») foydalanish tartibini belgilaydi. Saytdan foydalanish orqali siz ushbu shartlarga rozilik bildirasiz. Agar siz ushbu shartlarga rozi bo'lmasangiz, iltimos, saytdan foydalanmang."
               : "Настоящие Условия использования определяют порядок использования сайта Calk.UZ (далее — «Сайт»). Используя Сайт, вы соглашаетесь с данными условиями. Если вы не согласны с условиями, пожалуйста, не используйте Сайт."}
           </p>
         </section>

@@ -1,6 +1,6 @@
 "use client"
 
-import { useState, useEffect } from "react"
+import { useState, useEffect, useSyncExternalStore } from "react"
 import { useTranslations } from "next-intl"
 import { useLocale } from "next-intl"
 import { Link, useRouter, usePathname } from "@/i18n/navigation"
@@ -11,7 +11,6 @@ import {
   Sun,
   Moon,
   Menu,
-  X,
   ChevronDown,
   Receipt,
   Banknote,
@@ -73,6 +72,8 @@ const MORE_CATEGORIES: CategoryId[] = [
   "unique",
 ]
 
+const subscribeNever = () => () => {}
+
 export function Header() {
   const t = useTranslations()
   const locale = useLocale()
@@ -82,11 +83,8 @@ export function Header() {
   const [scrolled, setScrolled] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
   const [openDropdown, setOpenDropdown] = useState<string | null>(null)
-  const [mounted, setMounted] = useState(false)
-
-  useEffect(() => {
-    setMounted(true)
-  }, [])
+  // true только на клиенте после гидрации: тема известна лишь в браузере.
+  const mounted = useSyncExternalStore(subscribeNever, () => true, () => false)
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 10)
@@ -238,7 +236,7 @@ export function Header() {
             <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
               <SheetTrigger className="inline-flex items-center justify-center h-11 w-11 rounded-lg text-muted-foreground hover:text-foreground hover:bg-accent transition-colors lg:hidden">
                 <Menu className="h-5 w-5" />
-                <span className="sr-only">Menu</span>
+                <span className="sr-only">{t("menu_open")}</span>
               </SheetTrigger>
               <SheetContent side="right" className="w-80 p-0">
                 <SheetTitle className="sr-only">

@@ -48,8 +48,8 @@ const CASE_STUDIES: CalculatorCaseStudies[] = [
         ],
         stepsUz: [
           { label: "Hisoblangan ish haqi", value: "25 000 000 so'm" },
-          { label: "JShShS (IT Park stavkasi 7,5%)", value: "1 875 000 so'm" },
-          { label: "shundan IJPH (0,1%) — xodim hisobiga", value: "25 000 so'm" },
+          { label: "JShDS (IT Park stavkasi 7,5%)", value: "1 875 000 so'm" },
+          { label: "shundan INPS (0,1%) — xodim hisobiga", value: "25 000 so'm" },
           { label: "Qo'lga", value: "23 125 000 so'm" },
           { label: "Oddiy 12% stavka bilan farq", value: "1 125 000 so'm/oy" },
         ],
@@ -72,15 +72,15 @@ const CASE_STUDIES: CalculatorCaseStudies[] = [
         ],
         stepsUz: [
           { label: "Hisoblangan ish haqi", value: "7 000 000 so'm" },
-          { label: "JShShS 12%", value: "840 000 so'm" },
-          { label: "shundan IJPH 0,1% — xodim hisobiga", value: "7 000 so'm" },
+          { label: "JShDS 12%", value: "840 000 so'm" },
+          { label: "shundan INPS 0,1% — xodim hisobiga", value: "7 000 so'm" },
           { label: "Qo'lga", value: "6 160 000 so'm" },
           { label: "Ijtimoiy soliq (ish beruvchi to'laydi, 12%)", value: "840 000 so'm" },
         ],
         conclusionRu:
           'Эффективная нагрузка на работодателя — 7 840 000 сум. Сотрудник может получить льготу по НДФЛ на оплату обучения детей в вузах Узбекистана — без ограничения по сумме (п. 16 ст. 378 НК), подав декларацию через my.soliq.uz.',
         conclusionUz:
-          "Ish beruvchining samarali yuklamasi 7 840 000 so'm. Xodim my.soliq.uz orqali deklaratsiya topshirib, bolalarning O'zbekiston oliy ta'lim muassasalaridagi o'qishi uchun JShShS imtiyozini olishi mumkin — summa cheklovisiz (SK 378-moddasi 16-bandi).",
+          "Ish beruvchining samarali yuklamasi 7 840 000 so'm. Xodim my.soliq.uz orqali deklaratsiya topshirib, bolalarning O'zbekiston oliy ta'lim muassasalaridagi o'qishi uchun JShDS imtiyozini olishi mumkin — summa cheklovisiz (SK 378-moddasi 16-bandi).",
       },
       {
         titleRu: 'Дилшод, фрилансер из Германии',
@@ -94,13 +94,13 @@ const CASE_STUDIES: CalculatorCaseStudies[] = [
         ],
         stepsUz: [
           { label: "Daromad (MB kursi 11 801, 28.08.2026)", value: "177 018 450 so'm" },
-          { label: "Norezident JShShS 12%", value: "21 242 214 so'm" },
+          { label: "Norezident JShDS 12%", value: "21 242 214 so'm" },
           { label: "Olinadigan summa", value: "155 776 236 so'm" },
         ],
         conclusionRu:
           'Ставка НДФЛ по доходам из источников в Узбекистане для нерезидентов такая же, как для резидентов — 12%, поэтому налоговый статус на этот доход не влияет.',
         conclusionUz:
-          "O'zbekistondagi manbalardan olingan daromadlar bo'yicha JShShS stavkasi norezidentlar uchun ham rezidentlardagi kabi — 12%, shuning uchun soliq maqomi bu daromadga ta'sir qilmaydi.",
+          "O'zbekistondagi manbalardan olingan daromadlar bo'yicha JShDS stavkasi norezidentlar uchun ham rezidentlardagi kabi — 12%, shuning uchun soliq maqomi bu daromadga ta'sir qilmaydi.",
       },
     ],
   },
@@ -176,8 +176,8 @@ const CASE_STUDIES: CalculatorCaseStudies[] = [
           { label: "Sof ish haqi (qo'lga)", value: "10 000 000 so'm" },
           { label: "Bo'luvchi (1 − 0,12)", value: "0,88" },
           { label: "Hisoblangan ish haqi", value: "11 363 636 so'm" },
-          { label: "JShShS 12%", value: "1 363 636 so'm" },
-          { label: "shundan IJPH 0,1% — xodim hisobiga", value: "11 364 so'm" },
+          { label: "JShDS 12%", value: "1 363 636 so'm" },
+          { label: "shundan INPS 0,1% — xodim hisobiga", value: "11 364 so'm" },
           { label: "Ijtimoiy soliq (12%, ish beruvchi)", value: "1 363 636 so'm" },
           { label: "Ish beruvchining to'liq xarajati", value: "12 727 273 so'm" },
         ],
@@ -410,9 +410,9 @@ const CASE_STUDIES: CalculatorCaseStudies[] = [
     cases: [
       {
         titleRu: 'Расчёт лимитов в БРВ и МРОТ',
-        titleUz: 'BHK va MIH dagi limitlarni hisoblash',
+        titleUz: 'BHM va MIH dagi limitlarni hisoblash',
         contextRu: 'БРВ с 1 сентября 2026 = 440 000 сум, МРОТ = 1 360 000 сум',
-        contextUz: "2026-yil 1-sentabridan BHK = 440 000 so'm, MIH = 1 360 000 so'm",
+        contextUz: "2026-yil 1-sentabridan BHM = 440 000 so'm, MIH = 1 360 000 so'm",
         stepsRu: [
           { label: 'Госпошлина за регистрацию брака (0,2 БРВ)', value: '88 000 сум' },
           { label: 'Льгота по НДФЛ на погашение ипотеки (80 МРОТ)', value: '108 800 000 сум' },
@@ -420,15 +420,15 @@ const CASE_STUDIES: CalculatorCaseStudies[] = [
           { label: 'Порог обязательной регистрации НДС (12 000 БРВ)', value: '5 280 000 000 сум' },
         ],
         stepsUz: [
-          { label: "Nikohni ro'yxatdan o'tkazish boji (0,2 BHK)", value: "88 000 so'm" },
-          { label: "Ipotekani to'lashga JShShS imtiyozi (80 MIH)", value: "108 800 000 so'm" },
-          { label: "Moddiy yordam JShShSdan ozod (4,22 MIH)", value: "5 739 200 so'm" },
-          { label: "QQS majburiy ro'yxatga olish chegarasi (12 000 BHK)", value: "5 280 000 000 so'm" },
+          { label: "Nikohni ro'yxatdan o'tkazish boji (0,2 BHM)", value: "88 000 so'm" },
+          { label: "Ipotekani to'lashga JShDS imtiyozi (80 MIH)", value: "108 800 000 so'm" },
+          { label: "Moddiy yordam JShDSdan ozod (4,22 MIH)", value: "5 739 200 so'm" },
+          { label: "QQS majburiy ro'yxatga olish chegarasi (12 000 BHM)", value: "5 280 000 000 so'm" },
         ],
         conclusionRu:
           'БРВ пересматривается ежегодно, и привязанные к ней лимиты растут вместе с ней. Но база у лимитов разная: пошлины, штрафы и налоговые пороги считаются в БРВ, а льготы по НДФЛ — в МРОТ. Спутать их — значит ошибиться втрое.',
         conclusionUz:
-          "BHK har yili qayta ko'rib chiqiladi va unga bog'langan limitlar u bilan birga o'sadi. Lekin limitlarning asosi har xil: bojlar, jarimalar va soliq chegaralari BHK da, JShShS imtiyozlari esa MIH da hisoblanadi. Ularni chalkashtirish — uch barobar xato qilish demakdir.",
+          "BHM har yili qayta ko'rib chiqiladi va unga bog'langan limitlar u bilan birga o'sadi. Lekin limitlarning asosi har xil: bojlar, jarimalar va soliq chegaralari BHM da, JShDS imtiyozlari esa MIH da hisoblanadi. Ularni chalkashtirish — uch barobar xato qilish demakdir.",
       },
     ],
   },

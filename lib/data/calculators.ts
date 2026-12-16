@@ -10,14 +10,14 @@ export const CALCULATORS: CalculatorMeta[] = [
     slugRu: CALCULATOR_SLUGS['income-tax'].ru,
     slugUz: CALCULATOR_SLUGS['income-tax'].uz,
     titleRu: 'Калькулятор НДФЛ',
-    titleUz: 'JSHSHS kalkulyatori',
+    titleUz: 'JShDS kalkulyatori',
     descriptionRu:
       'Рассчитайте налог на доходы физических лиц в Узбекистане. Учитывает ставку 12% и льготы для резидентов IT Park.',
     descriptionUz:
       "O'zbekistonda jismoniy shaxslarning daromad solig'ini hisoblang. 12% stavka va IT Park rezidentlari uchun imtiyozlarni hisobga oladi.",
     category: 'tax',
     icon: 'Calculator',
-    keywords: ['НДФЛ', 'подоходный налог', 'JSHSHS', 'daromad solig\'i', 'income tax'],
+    keywords: ['НДФЛ', 'подоходный налог', 'JShDS', 'daromad solig\'i', 'income tax'],
     priority: 1,
   },
   {
@@ -171,7 +171,7 @@ export const CALCULATORS: CalculatorMeta[] = [
     descriptionRu:
       'Рассчитайте зарплату «на руки» или «грязными». Учитывает НДФЛ, ИНПС и все обязательные отчисления в Узбекистане.',
     descriptionUz:
-      "\"Qo'lga\" yoki \"yalpi\" ish haqini hisoblang. O'zbekistondagi JSHSHS, INPS va barcha majburiy ajratmalarni hisobga oladi.",
+      "«Qo'lga» yoki «yalpi» ish haqini hisoblang. O'zbekistondagi JShDS, INPS va barcha majburiy ajratmalarni hisobga oladi.",
     category: 'salary',
     icon: 'Wallet',
     keywords: ['зарплата', 'ish haqi', 'salary', 'НДФЛ', 'на руки', 'нетто', 'брутто'],

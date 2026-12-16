@@ -19,7 +19,7 @@ import {
   Languages,
 } from "lucide-react"
 import { Badge } from "@/components/ui/badge"
-import { AUTHORS, getAuthorBySlug } from "@/lib/data/authors"
+import { AUTHORS, getAuthorBySlug, authorDisplayName } from "@/lib/data/authors"
 
 const BASE_URL = "https://calk.uz"
 
@@ -53,8 +53,8 @@ export async function generateMetadata({
 
   const isUz = locale === "uz"
   const title = isUz
-    ? `${author.alternateName} — ${author.jobTitleUz}`
-    : `${author.alternateName} — ${author.jobTitleRu}`
+    ? `${authorDisplayName(author, locale)} — ${author.jobTitleUz}`
+    : `${authorDisplayName(author, locale)} — ${author.jobTitleRu}`
   const description = isUz ? author.shortBioUz : author.shortBioRu
   const canonicalUrl = `${BASE_URL}/${locale}/author/${author.slug}`
 
@@ -70,7 +70,7 @@ export async function generateMetadata({
       },
     },
     openGraph: {
-      title: `${author.alternateName} | Calk.UZ`,
+      title: `${authorDisplayName(author, locale)} | Calk.UZ`,
       description,
       type: "profile",
       locale: isUz ? "uz_UZ" : "ru_RU",
@@ -80,7 +80,7 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary",
-      title: `${author.alternateName} | Calk.UZ`,
+      title: `${authorDisplayName(author, locale)} | Calk.UZ`,
       description,
     },
   }
@@ -147,7 +147,7 @@ export default async function AuthorPage({
       {
         "@type": "ListItem",
         position: 3,
-        name: author.alternateName,
+        name: authorDisplayName(author, locale),
         item: canonicalUrl,
       },
     ],
@@ -156,7 +156,7 @@ export default async function AuthorPage({
   const aboutPageSchema = {
     "@context": "https://schema.org",
     "@type": "ProfilePage",
-    name: isUz ? `${author.alternateName} haqida` : `Об авторе — ${author.alternateName}`,
+    name: isUz ? `${authorDisplayName(author, locale)} haqida` : `Об авторе — ${authorDisplayName(author, locale)}`,
     url: canonicalUrl,
     inLanguage: isUz ? "uz" : "ru",
     mainEntity: { "@id": `${BASE_URL}/#founder` },
@@ -191,7 +191,7 @@ export default async function AuthorPage({
             </Link>
             <ChevronRight className="h-3.5 w-3.5" />
             <span className="text-foreground font-medium truncate max-w-[260px]">
-              {author.alternateName}
+              {authorDisplayName(author, locale)}
             </span>
           </nav>
         </div>
@@ -203,7 +203,7 @@ export default async function AuthorPage({
           <div className="relative h-32 w-32 sm:h-40 sm:w-40 rounded-2xl overflow-hidden ring-2 ring-emerald-500/20 shadow-lg shadow-emerald-500/10">
             <Image
               src={author.imagePath}
-              alt={author.alternateName}
+              alt={authorDisplayName(author, locale)}
               width={400}
               height={400}
               priority
@@ -216,7 +216,7 @@ export default async function AuthorPage({
               {isUz ? "Calk.UZ tahririyati" : "Редакция Calk.UZ"}
             </Badge>
             <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-foreground mb-2">
-              {author.alternateName}
+              {authorDisplayName(author, locale)}
             </h1>
             <p className="text-base text-emerald-700 dark:text-emerald-400 font-medium mb-3">
               {isUz ? author.jobTitleUz : author.jobTitleRu}

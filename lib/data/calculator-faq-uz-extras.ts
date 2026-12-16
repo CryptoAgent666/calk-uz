@@ -22,9 +22,9 @@ const FAQ_UZ_EXTRAS: UzExtraFaq[] = [
     slug: 'income-tax',
     items: [
       {
-        question: "Ish haqim mahalla orqali to'lansa, JShShS qanday ushlanadi?",
+        question: "Ish haqim mahalla orqali to'lansa, JShDS qanday ushlanadi?",
         answer:
-          "Mahalla orqali rasmiy ish haqi to'lanadigan bo'lsa (masalan, ijtimoiy ish o'rinlari), to'lovchi tashkilot soliq agenti sifatida ishlaydi va 12% JShShSni o'zi ushlab qoladi. Sizning xatti-harakatingiz talab qilinmaydi.",
+          "Mahalla orqali rasmiy ish haqi to'lanadigan bo'lsa (masalan, ijtimoiy ish o'rinlari), to'lovchi tashkilot soliq agenti sifatida ishlaydi va 12% JShDSni o'zi ushlab qoladi. Sizning xatti-harakatingiz talab qilinmaydi.",
       },
       {
         question: "Frilanser bo'lsam, daromad solig'ini qanday to'layman?",
@@ -34,7 +34,7 @@ const FAQ_UZ_EXTRAS: UzExtraFaq[] = [
       {
         question: "Daromadim 100 mln dan oshsa, qo'shimcha soliq bormi?",
         answer:
-          "Yo'q — O'zbekistondagi JShShS yagona tekis stavkadir, daromad oshsa ham 12% qoladi (IT Park rezidentlari uchun 7,5%). Bu Rossiya yoki Qozog'istondagi progressiv tizimdan farq qiladi.",
+          "Yo'q — O'zbekistondagi JShDS yagona tekis stavkadir, daromad oshsa ham 12% qoladi (IT Park rezidentlari uchun 7,5%). Bu Rossiya yoki Qozog'istondagi progressiv tizimdan farq qiladi.",
       },
     ],
   },
@@ -44,7 +44,7 @@ const FAQ_UZ_EXTRAS: UzExtraFaq[] = [
       {
         question: "OTMda o'qiyotgan bo'lsam, ish beruvchi qo'shimcha imtiyoz beradimi?",
         answer:
-          "OTM (oliy ta'lim muassasasi) talabasi bo'lib ishlasangiz, qonun bo'yicha ish beruvchi sizga maxsus soliq imtiyozi bermaydi. Lekin yiliga 4,22 MIH gacha bo'lgan moddiy yordam JShShSdan ozod (5 739 200 so'm), o'qish to'lovi esa summa cheklovisiz JShShSdan ozod (SK 378-moddasi 16-bandi) — my.soliq.uz dagi deklaratsiyangiz orqali.",
+          "OTM (oliy ta'lim muassasasi) talabasi bo'lib ishlasangiz, qonun bo'yicha ish beruvchi sizga maxsus soliq imtiyozi bermaydi. Lekin yiliga 4,22 MIH gacha bo'lgan moddiy yordam JShDSdan ozod (5 739 200 so'm), o'qish to'lovi esa summa cheklovisiz JShDSdan ozod (SK 378-moddasi 16-bandi) — my.soliq.uz dagi deklaratsiyangiz orqali.",
       },
       {
         question: "Qishloqda joylashgan ishxonada ish haqi shaharnikidan farq qiladimi?",
@@ -74,7 +74,7 @@ const FAQ_UZ_EXTRAS: UzExtraFaq[] = [
       {
         question: "Bozorda sotuvchi bo'lsam, QQS to'lashim kerakmi?",
         answer:
-          "Yo'q, agar soliq davri uchun daromadingiz 12 000 BHK (5 280 000 000 so'm) dan kam bo'lsa, QQS to'lovchisi emassiz. Bozordagi ko'pchilik chakana sotuvchilar bu chegaradan oshmaydi.",
+          "Yo'q, agar soliq davri uchun daromadingiz 12 000 BHM (5 280 000 000 so'm) dan kam bo'lsa, QQS to'lovchisi emassiz. Bozordagi ko'pchilik chakana sotuvchilar bu chegaradan oshmaydi.",
       },
       {
         question: "Faktura.soliq.uz da hisob-faktura qanday rasmiylashtirish?",
@@ -124,7 +124,7 @@ const FAQ_UZ_EXTRAS: UzExtraFaq[] = [
       {
         question: "OSAGO yo'q haydovchi jarima qancha?",
         answer:
-          "Polis qamramagan davrda boshqarish uchun Ma'muriy javobgarlik kodeksining 135-1-moddasi bo'yicha ogohlantirish yoki 0,5 BHK jarima (hozir 220 000 so'm). Baxtsiz hodisada zarar o'z hisobingizdan to'lanadi.",
+          "Polis qamramagan davrda boshqarish uchun Ma'muriy javobgarlik kodeksining 135-1-moddasi bo'yicha ogohlantirish yoki 0,5 BHM jarima (hozir 220 000 so'm). Baxtsiz hodisada zarar o'z hisobingizdan to'lanadi.",
       },
     ],
   },
@@ -139,7 +139,7 @@ const FAQ_UZ_EXTRAS: UzExtraFaq[] = [
       {
         question: "Avtomobil rasmiylashtirishda «utilizatsiya yig'imi» qancha?",
         answer:
-          "Yengil avtomobillar uchun yig'im dvigatel hajmi va yoshga bog'liq: 30 dan 480 BHK gacha (13 200 000 dan 211 200 000 so'mgacha), elektromobillar uchun 120 yoki 210 BHK. Aniq summani kalkulyator hisoblaydi.",
+          "Yengil avtomobillar uchun yig'im dvigatel hajmi va yoshga bog'liq: 30 dan 480 BHM gacha (13 200 000 dan 211 200 000 so'mgacha), elektromobillar uchun 120 yoki 210 BHM. Aniq summani kalkulyator hisoblaydi.",
       },
     ],
   },
@@ -147,14 +147,14 @@ const FAQ_UZ_EXTRAS: UzExtraFaq[] = [
     slug: 'brv',
     items: [
       {
-        question: "BHK qachon va kim tomonidan tasdiqlanadi?",
+        question: "BHM qachon va kim tomonidan tasdiqlanadi?",
         answer:
-          "BHK (bazaviy hisoblash kattaligi) Prezident Farmoni bilan belgilanadi. So'nggi yillarda yiliga bir marta indeksatsiya qilinadi. Joriy holat: 2026-yil 1-sentabridan 440 000 so'm (PF-115 Farmoni); bundan oldin 412 000 so'm edi.",
+          "BHM (bazaviy hisoblash miqdori) Prezident Farmoni bilan belgilanadi. So'nggi yillarda yiliga bir marta indeksatsiya qilinadi. Joriy holat: 2026-yil 1-sentabridan 440 000 so'm (PF-115 Farmoni); bundan oldin 412 000 so'm edi.",
       },
       {
-        question: "BHK va minimal ish haqi bir xilmi?",
+        question: "BHM va minimal ish haqi bir xilmi?",
         answer:
-          "Yo'q, bu ikki turli ko'rsatkich. BHK — soliq chegaralari, jarimalar va davlat bojlarini hisoblash uchun; JShShS imtiyozlari esa MIHda hisoblanadi. Minimal ish haqi — eng past oylik ish haqi standarti. Ular alohida belgilanadi.",
+          "Yo'q, bu ikki turli ko'rsatkich. BHM — soliq chegaralari, jarimalar va davlat bojlarini hisoblash uchun; JShDS imtiyozlari esa MIHda hisoblanadi. Minimal ish haqi — eng past oylik ish haqi standarti. Ular alohida belgilanadi.",
       },
     ],
   },

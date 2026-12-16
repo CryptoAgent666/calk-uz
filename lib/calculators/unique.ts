@@ -81,7 +81,7 @@ export const STATE_DUTIES: { type: string; brvMultiplier: number; descriptionRu:
   { type: 'marriage', brvMultiplier: 0.2, descriptionRu: 'Регистрация брака', descriptionUz: 'Nikohni ro\'yxatga olish' },
   { type: 'divorce', brvMultiplier: 1.5, descriptionRu: 'Расторжение брака в ЗАГСе по взаимному согласию (нет несовершеннолетних детей)', descriptionUz: 'FHDYoda o\'zaro rozilik bilan ajrashish (voyaga yetmagan farzand yo\'q)' },
   { type: 'repeat_cert', brvMultiplier: 0.15, descriptionRu: 'Повторное свидетельство ЗАГС', descriptionUz: 'FHDYo takroriy guvohnomasi' },
-  { type: 'court_civil', brvMultiplier: 1, descriptionRu: 'Имущественный иск в гражданский суд: 4% цены, показан минимум 1 БРВ', descriptionUz: 'Fuqarolik sudiga mulkiy da\'vo: bahoning 4%, minimum 1 BHK ko\'rsatilgan' },
+  { type: 'court_civil', brvMultiplier: 1, descriptionRu: 'Имущественный иск в гражданский суд: 4% цены, показан минимум 1 БРВ', descriptionUz: 'Fuqarolik sudiga mulkiy da\'vo: bahoning 4%, minimum 1 BHM ko\'rsatilgan' },
   { type: 'court_divorce', brvMultiplier: 2, descriptionRu: 'Иск о расторжении брака', descriptionUz: 'Nikohni bekor qilish haqida da\'vo' },
   { type: 'court_divorce_repeat', brvMultiplier: 4, descriptionRu: 'Иск о расторжении повторного брака', descriptionUz: 'Takroriy nikohni bekor qilish haqida da\'vo' },
   { type: 'notary_power', brvMultiplier: 0.1, descriptionRu: 'Нотариальная доверенность, кроме авто и недвижимости', descriptionUz: 'Notarial ishonchnoma (avtomobil va ko\'chmas mulkdan tashqari)' },

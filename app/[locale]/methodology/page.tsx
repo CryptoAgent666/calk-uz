@@ -145,7 +145,7 @@ export default async function MethodologyPage({
               <div className="space-y-3">
                 <div className="rounded-xl border border-border bg-background p-4">
                   <p className="text-xs font-medium text-muted-foreground mb-1">
-                    {isUz ? "JShShS (NDFL)" : "НДФЛ"}
+                    {isUz ? "JShDS (NDFL)" : "НДФЛ"}
                   </p>
                   <p className="text-sm font-mono text-foreground">
                     {isUz ? "Soliq = Daromad × Stavka (12%)" : "Налог = Доход × Ставка (12%)"}

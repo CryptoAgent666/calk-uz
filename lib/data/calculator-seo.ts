@@ -170,7 +170,7 @@ const SEO: Record<string, Builder> = {
     },
     uz: {
       title: `Ish haqi kalkulyatori ${YEAR} — qo'lga va yalpi`,
-      description: `Qo'lga va yalpi ish haqi: JShShS 12%, INPS 0,1% soliq ichida, ish beruvchining ijtimoiy solig'i. Eng kam ish haqi — ${n(MIN_WAGE)} so'm.`,
+      description: `Qo'lga va yalpi ish haqi: JShDS 12%, INPS 0,1% soliq ichida, ish beruvchining ijtimoiy solig'i. Eng kam ish haqi — ${n(MIN_WAGE)} so'm.`,
     },
   }),
   pregnancy: () => ({

@@ -77,8 +77,9 @@ function OrganizationJsonLd({ locale }: { locale: string }) {
         width: 512,
         height: 512,
       },
-      description:
-        "Бесплатные онлайн-калькуляторы для жителей Узбекистана. Налоги, зарплата, кредиты, вклады и другие финансовые расчёты.",
+      description: isUz
+        ? "O'zbekiston aholisi uchun bepul onlayn kalkulyatorlar: soliqlar, ish haqi, kreditlar, omonatlar va boshqa moliyaviy hisob-kitoblar."
+        : "Бесплатные онлайн-калькуляторы для жителей Узбекистана. Налоги, зарплата, кредиты, вклады и другие финансовые расчёты.",
       sameAs: [
         "https://t.me/calkuz_bot",
         "https://play.google.com/store/apps/details?id=uz.calk.calculator",

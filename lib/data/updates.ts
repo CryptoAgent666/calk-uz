@@ -25,6 +25,14 @@ export const UPDATES: UpdateBlock[] = [
     dateLabelUz: "2026-yil 16-dekabr",
     items: [
       {
+        titleRu: "Узбекская версия: официальные названия БРВ, НДФЛ и ИНПС, переведённые источники",
+        titleUz: "O'zbekcha talqin: BHM, JShDS va INPS rasmiy nomlari, manbalar tarjimasi",
+        descRu:
+          "В узбекских текстах базовая расчётная величина называлась «BHK», налог на доходы физлиц — «JShShS», а накопительный пенсионный счёт — «IJPH». Так их не пишет никто, кроме нашего сайта: в законах, на soliq.uz и в деловых изданиях это BHM (bazaviy hisoblash miqdori), JShDS и INPS. Названия исправлены во всех статьях, ответах и калькуляторах, около 220 мест. На узбекских страницах 33 источника (постановления Кабмина, законы о госпошлине и потребительском кредите, Кодекс об административной ответственности) были подписаны по-русски, имя автора и описание сайта для поисковиков тоже. Теперь они на узбекском. Конвертер единиц показывает «миля», «м³», «°C» вместо служебных «mile», «m3», «C». Дата обновления под заголовком калькулятора — «3 ноября 2026 г.» вместо «2026-11-03». Ссылка на фонд «Эл-юрт умиди» вела на несуществующий домен, теперь на eyuf.uz.",
+        descUz:
+          "O'zbekcha matnlarda bazaviy hisoblash miqdori «BHK», jismoniy shaxslardan olinadigan daromad solig'i «JShShS», jamg'arib boriladigan pensiya hisobvarag'i esa «IJPH» deb yozilgan edi. Bunday qisqartmalarni bizning saytdan boshqa hech kim ishlatmaydi: qonunlarda, soliq.uz va iqtisodiy nashrlarda ular BHM, JShDS va INPS. Nomlar barcha maqolalar, javoblar va kalkulyatorlarda tuzatildi, taxminan 220 joyda. O'zbekcha sahifalarda 33 ta manba (Vazirlar Mahkamasi qarorlari, davlat boji va iste'mol krediti to'g'risidagi qonunlar, Ma'muriy javobgarlik to'g'risidagi kodeks), muallif ismi va qidiruv tizimlari uchun sayt tavsifi ruscha edi. Endi ular o'zbekcha. Birlik konvertori «mile», «m3», «C» o'rniga «mil», «m³», «°C» ko'rsatadi. Kalkulyator sarlavhasi ostidagi yangilanish sanasi «2026-11-03» emas, «2026-yil 3-noyabr». «El-yurt umidi» jamg'armasiga havola mavjud bo'lmagan domenga olib borardi, endi eyuf.uz ga.",
+      },
+      {
         titleRu: "Текст читается легче, суммы на телефоне не обрезаются",
         titleUz: "Matn osonroq o'qiladi, telefonda summalar kesilmaydi",
         descRu:
@@ -210,11 +218,11 @@ export const UPDATES: UpdateBlock[] = [
     items: [
       {
         titleRu: "НДФЛ: компенсация за отпуск и выходное пособие облагаются",
-        titleUz: "JShShS: ta'til kompensatsiyasi va chiqish nafaqasi soliqqa tortiladi",
+        titleUz: "JShDS: ta'til kompensatsiyasi va chiqish nafaqasi soliqqa tortiladi",
         descRu:
           "В статье о НДФЛ они были перечислены как необлагаемые. По ст. 374 и п. 9 ст. 377 НК это облагаемые доходы. Также уточнено: дивиденды резидентов — 5%, а не общая ставка 12%; взнос ИНПС входит в НДФЛ; социальный налог платит работодатель.",
         descUz:
-          "JShShS maqolasida ular soliqqa tortilmaydigan sifatida ko'rsatilgan edi. SK 374-moddasi va 377-moddasi 9-bandiga ko'ra bu soliqqa tortiladigan daromadlar. Shuningdek aniqlashtirildi: rezidentlar dividendlari — umumiy 12% emas, 5%; IJPH badali JShShS ichiga kiradi; ijtimoiy soliqni ish beruvchi to'laydi.",
+          "JShDS maqolasida ular soliqqa tortilmaydigan sifatida ko'rsatilgan edi. SK 374-moddasi va 377-moddasi 9-bandiga ko'ra bu soliqqa tortiladigan daromadlar. Shuningdek aniqlashtirildi: rezidentlar dividendlari — umumiy 12% emas, 5%; INPS badali JShDS ichiga kiradi; ijtimoiy soliqni ish beruvchi to'laydi.",
       },
       {
         titleRu: "Вклады: ставки 17–22,5% вместо 20–26%",
@@ -238,7 +246,7 @@ export const UPDATES: UpdateBlock[] = [
         descRu:
           "Исправлены суммы в примерах по кредитам и ипотеке. Убрана неподтверждённая программа «Ipoteka 7%». В растаможке утильсбор теперь указан как 30–480 БРВ вместо 6–137, а дополнительные расходы на авто $20 000 — около $12 900.",
         descUz:
-          "Kredit va ipoteka misollaridagi summalar tuzatildi. Tasdiqlanmagan «Ipoteka 7%» dasturi olib tashlandi. Bojxonada utilizatsiya yig'imi endi 6–137 emas, 30–480 BHK, $20 000 lik avto uchun qo'shimcha xarajatlar — taxminan $12 900.",
+          "Kredit va ipoteka misollaridagi summalar tuzatildi. Tasdiqlanmagan «Ipoteka 7%» dasturi olib tashlandi. Bojxonada utilizatsiya yig'imi endi 6–137 emas, 30–480 BHM, $20 000 lik avto uchun qo'shimcha xarajatlar — taxminan $12 900.",
       },
       {
         titleRu: "Пенсия: потолок заработка 6 048 000 сум",
@@ -254,7 +262,7 @@ export const UPDATES: UpdateBlock[] = [
         descRu:
           "Компенсация за неиспользованный отпуск теперь считается как средняя зарплата ÷ 25,3 × дни без воскресений (ст. 234 и 257 ТК), а не ÷ 21. За задержку расчёта указана компенсация 10% от ставки рефинансирования за день (ст. 333 ТК). Выходное пособие облагается НДФЛ полностью, компенсация за отпуск — ещё и социальным налогом.",
         descUz:
-          "Foydalanilmagan ta'til kompensatsiyasi endi o'rtacha ish haqi ÷ 25,3 × yakshanbalarsiz kunlar sifatida hisoblanadi (MK 234 va 257-moddalari), ÷ 21 emas. Hisob-kitob kechikishi uchun kuniga qayta moliyalash stavkasining 10% i ko'rsatildi (MK 333-moddasi). Chiqish nafaqasi to'liq JShShSga tortiladi, ta'til kompensatsiyasi esa ijtimoiy soliqqa ham.",
+          "Foydalanilmagan ta'til kompensatsiyasi endi o'rtacha ish haqi ÷ 25,3 × yakshanbalarsiz kunlar sifatida hisoblanadi (MK 234 va 257-moddalari), ÷ 21 emas. Hisob-kitob kechikishi uchun kuniga qayta moliyalash stavkasining 10% i ko'rsatildi (MK 333-moddasi). Chiqish nafaqasi to'liq JShDSga tortiladi, ta'til kompensatsiyasi esa ijtimoiy soliqqa ham.",
       },
       {
         titleRu: "Сверхурочные: работа в выходной на окладе",
@@ -302,15 +310,15 @@ export const UPDATES: UpdateBlock[] = [
         descRu:
           "За задержку зарплаты мы указывали 1/300 ставки ЦБ, это норма о налоговой пене. По статье 333 ТК компенсация равна 10% от ставки рефинансирования за каждый день. В примере на 15 000 000 сум ИНПС вычитался сверх НДФЛ, сумма на руки исправлена с 13 185 000 на 13 200 000 сум.",
         descUz:
-          "Ish haqi kechikishi uchun biz MB stavkasining 1/300 qismini ko'rsatgan edik, bu soliq penyasi normasi. MK 333-moddasiga ko'ra kompensatsiya har bir kun uchun qayta moliyalash stavkasining 10% iga teng. 15 000 000 so'mlik misolda IJPH JShShS ustiga ayirilgan edi, qo'lga tegadigan summa 13 185 000 dan 13 200 000 so'mga tuzatildi.",
+          "Ish haqi kechikishi uchun biz MB stavkasining 1/300 qismini ko'rsatgan edik, bu soliq penyasi normasi. MK 333-moddasiga ko'ra kompensatsiya har bir kun uchun qayta moliyalash stavkasining 10% iga teng. 15 000 000 so'mlik misolda INPS JShDS ustiga ayirilgan edi, qo'lga tegadigan summa 13 185 000 dan 13 200 000 so'mga tuzatildi.",
       },
       {
         titleRu: "ИП: до 5 работников, госпошлина 1 БРВ, отчётность помесячно",
-        titleUz: "YaTT: 5 tagacha xodim, davlat boji 1 BHK, hisobot har oyda",
+        titleUz: "YaTT: 5 tagacha xodim, davlat boji 1 BHM, hisobot har oyda",
         descRu:
           "Вместо «до 10 работников, до 25 с 2025 года» теперь до 5 (ст. 507 ТК, ПКМ № 707). Регистрация ИП не бесплатна: 1 БРВ (440 000 сум), через my.gov.uz 396 000 сум (ЗРУ-600). Расчёт налога с оборота подаётся ежемесячно до 15-го числа, а не ежеквартально.",
         descUz:
-          "«10 tagacha xodim, 2025-yildan 25 tagacha» o'rniga endi 5 tagacha (MK 507-moddasi, VMQ № 707). YaTTni ro'yxatdan o'tkazish bepul emas: 1 BHK (440 000 so'm), my.gov.uz orqali 396 000 so'm (O'RQ-600). Aylanma solig'i hisob-kitobi har chorakda emas, har oyda 15-sanagacha topshiriladi.",
+          "«10 tagacha xodim, 2025-yildan 25 tagacha» o'rniga endi 5 tagacha (MK 507-moddasi, VMQ № 707). YaTTni ro'yxatdan o'tkazish bepul emas: 1 BHM (440 000 so'm), my.gov.uz orqali 396 000 so'm (O'RQ-600). Aylanma solig'i hisob-kitobi har chorakda emas, har oyda 15-sanagacha topshiriladi.",
       },
       {
         titleRu: "Лизинг авто: проценты на остаточную стоимость и баланс",
@@ -444,11 +452,11 @@ export const UPDATES: UpdateBlock[] = [
       },
       {
         titleRu: "Штраф за несвоевременную налоговую отчётность: должностным лицам — 10 БРВ, малым предприятиям — 3 БРВ",
-        titleUz: "Soliq hisobotini kechiktirish jarimasi: mansabdor shaxslarga — 10 BHK, kichik korxonalarga — 3 BHK",
+        titleUz: "Soliq hisobotini kechiktirish jarimasi: mansabdor shaxslarga — 10 BHM, kichik korxonalarga — 3 BHM",
         descRu:
           "В статье о налоговых пенях штраф за несвоевременную декларацию был указан как 1 БРВ для физлиц и 3 БРВ для должностных лиц. По ст. 175 Кодекса об административной ответственности в редакции закона ЗРУ-1108 (с 1 января 2026 года) гражданам назначается 1 БРВ (440 000 сум), должностным лицам — 10 БРВ (4 400 000 сум), а микрофирмам и малым предприятиям — 3 БРВ (1 320 000 сум). Штраф за непредставление документов для исчисления налогов — 3 БРВ по той же статье, а не 5 БРВ. Вместо «рассрочки пени при реструктуризации» описан реальный порядок: отсрочка или рассрочка налога, пени и штрафа по ст. 97–101 Налогового кодекса, при этом заявление не останавливает начисление пени. Убрано обещание ввода дат и помесячной разбивки — калькулятор считает по сумме долга и числу дней просрочки.",
         descUz:
-          "Soliq penyalari maqolasida deklaratsiyani kechiktirganlik uchun jarima jismoniy shaxslarga 1 BHK, mansabdor shaxslarga 3 BHK deb ko'rsatilgan edi. Ma'muriy javobgarlik to'g'risidagi kodeksning O'RQ-1108 tahriridagi 175-moddasiga ko'ra (2026-yil 1-yanvardan) fuqarolarga 1 BHK (440 000 so'm), mansabdor shaxslarga — 10 BHK (4 400 000 so'm), mikrofirmalar va kichik korxonalarga — 3 BHK (1 320 000 so'm) jarima solinadi. Soliqlarni hisoblash uchun hujjatlarni taqdim etmaganlik jarimasi — o'sha modda bo'yicha 5 BHK emas, 3 BHK. «Qayta tuzilashda penyani bo'lib to'lash» o'rniga haqiqiy tartib yozildi: Soliq kodeksining 97–101-moddalari bo'yicha soliq, penya va jarimani kechiktirish yoki bo'lib to'lash, ariza esa penya hisoblanishini to'xtatmaydi. Sanalarni kiritish va oylik taqsimot haqidagi va'da olib tashlandi — kalkulyator qarz summasi va kechikish kunlari bo'yicha hisoblaydi.",
+          "Soliq penyalari maqolasida deklaratsiyani kechiktirganlik uchun jarima jismoniy shaxslarga 1 BHM, mansabdor shaxslarga 3 BHM deb ko'rsatilgan edi. Ma'muriy javobgarlik to'g'risidagi kodeksning O'RQ-1108 tahriridagi 175-moddasiga ko'ra (2026-yil 1-yanvardan) fuqarolarga 1 BHM (440 000 so'm), mansabdor shaxslarga — 10 BHM (4 400 000 so'm), mikrofirmalar va kichik korxonalarga — 3 BHM (1 320 000 so'm) jarima solinadi. Soliqlarni hisoblash uchun hujjatlarni taqdim etmaganlik jarimasi — o'sha modda bo'yicha 5 BHM emas, 3 BHM. «Qayta tuzilashda penyani bo'lib to'lash» o'rniga haqiqiy tartib yozildi: Soliq kodeksining 97–101-moddalari bo'yicha soliq, penya va jarimani kechiktirish yoki bo'lib to'lash, ariza esa penya hisoblanishini to'xtatmaydi. Sanalarni kiritish va oylik taqsimot haqidagi va'da olib tashlandi — kalkulyator qarz summasi va kechikish kunlari bo'yicha hisoblaydi.",
       },
       {
         titleRu: "Больничный: пособие назначается автоматически, «10 рабочих дней» у работодателя — нет",
@@ -468,11 +476,11 @@ export const UPDATES: UpdateBlock[] = [
       },
       {
         titleRu: "Штраф за езду без ОСАГО — предупреждение или 0,5 БРВ: прошлая правка была ошибкой",
-        titleUz: "OSAGOsiz haydash uchun jarima — ogohlantirish yoki 0,5 BHK: oldingi tuzatish xato edi",
+        titleUz: "OSAGOsiz haydash uchun jarima — ogohlantirish yoki 0,5 BHM: oldingi tuzatish xato edi",
         descRu:
           "18 августа мы заменили «предупреждение или штраф 0,5 БРВ» на «1 БРВ без предупреждения», опираясь на сводные таблицы штрафов. Это было ошибкой. По ст. 135-1 Кодекса об административной ответственности в редакции Закона ЗРУ-1116 от 4 февраля 2026 года за езду в период, не покрытый полисом ОСАГО, или водителем, не вписанным в полис, применяется предупреждение или штраф 0,5 БРВ — сейчас это 220 000 сум. Штраф 1 БРВ (440 000 сум) назначается по другой статье — 135 часть 1, когда полис оформлен, но водитель не имеет его при себе; при ID-карте или биометрическом паспорте возить полис с собой не требуется. Таблицы, на которые мы опирались, смешивают эти два состава. Исправлено на страницах ОСАГО и БРВ. Заодно из статьи об ОСАГО убрано описание старой формулы с коэффициентами стажа и территории и скидкой бонус-малус до 50%: по тарифу 2026 года стоимость полиса — базовый тариф региона, умноженный на 1,0, 1,3, 2,0 или 3,0 в зависимости от числа ДТП по вине, скидки за безаварийность нет.",
         descUz:
-          "18-avgustda biz jarimalar jadvallariga tayanib, «ogohlantirish yoki 0,5 BHK jarima»ni «ogohlantirishsiz 1 BHK» ga almashtirgan edik. Bu xato edi. Ma'muriy javobgarlik to'g'risidagi kodeksning 2026-yil 4-fevraldagi O'RQ-1116 Qonuni tahriridagi 135-1-moddasiga ko'ra, OSAGO polisi qamramagan davrda yoki polisga kiritilmagan haydovchi tomonidan boshqarish uchun ogohlantirish yoki 0,5 BHK jarima qo'llaniladi — hozir bu 220 000 so'm. 1 BHK (440 000 so'm) jarima boshqa modda — 135-moddaning birinchi qismi bo'yicha, polis rasmiylashtirilgan, lekin haydovchining yonida bo'lmaganda beriladi; ID-karta yoki biometrik pasport bo'lsa, polisni olib yurish talab etilmaydi. Biz tayangan jadvallar bu ikki tarkibni aralashtirib yuboradi. OSAGO va BHK sahifalarida tuzatildi. Shu bilan birga OSAGO maqolasidan staj va hudud koeffitsiyentlari hamda 50% gacha bonus-malus chegirmasi bo'lgan eski formula tavsifi olib tashlandi: 2026-yil tarifida polis narxi — hududning bazaviy tarifi, aybdor YTHlar soniga qarab 1,0, 1,3, 2,0 yoki 3,0 ga ko'paytiriladi, avariyasizlik uchun chegirma yo'q.",
+          "18-avgustda biz jarimalar jadvallariga tayanib, «ogohlantirish yoki 0,5 BHM jarima»ni «ogohlantirishsiz 1 BHM» ga almashtirgan edik. Bu xato edi. Ma'muriy javobgarlik to'g'risidagi kodeksning 2026-yil 4-fevraldagi O'RQ-1116 Qonuni tahriridagi 135-1-moddasiga ko'ra, OSAGO polisi qamramagan davrda yoki polisga kiritilmagan haydovchi tomonidan boshqarish uchun ogohlantirish yoki 0,5 BHM jarima qo'llaniladi — hozir bu 220 000 so'm. 1 BHM (440 000 so'm) jarima boshqa modda — 135-moddaning birinchi qismi bo'yicha, polis rasmiylashtirilgan, lekin haydovchining yonida bo'lmaganda beriladi; ID-karta yoki biometrik pasport bo'lsa, polisni olib yurish talab etilmaydi. Biz tayangan jadvallar bu ikki tarkibni aralashtirib yuboradi. OSAGO va BHM sahifalarida tuzatildi. Shu bilan birga OSAGO maqolasidan staj va hudud koeffitsiyentlari hamda 50% gacha bonus-malus chegirmasi bo'lgan eski formula tavsifi olib tashlandi: 2026-yil tarifida polis narxi — hududning bazaviy tarifi, aybdor YTHlar soniga qarab 1,0, 1,3, 2,0 yoki 3,0 ga ko'paytiriladi, avariyasizlik uchun chegirma yo'q.",
       },
       {
         titleRu: "Беспошлинный ввоз: $1 000 без «50 кг», платёж 30% — до конца 2026 года",
@@ -480,7 +488,7 @@ export const UPDATES: UpdateBlock[] = [
         descRu:
           "В статье о таможенных платежах к авиалимиту $1 000 был приписан вес «до 50 кг», а в разборах и FAQ норма стояла в евро (1 000 EUR, для посылок 100 EUR) и как «1 БРВ × 8». Ни того, ни другого в постановлении Кабмина № 244 от 19 апреля 2025 года нет. С 1 мая 2025 года нормы такие: самолётом — $1 000, поездом и речным транспортом — $500, через автомобильные (пешеходные) пункты пропуска — $300, в курьерских отправлениях — $200 за календарный месяц, в почтовых — $100. Общего ограничения по весу нет. Нормы действуют, если человек пробыл за рубежом не менее 2 календарных дней (3 — при въезде самолётом), иначе платёж берётся со всей стоимости. С суммы сверх нормы взимается единый таможенный платёж вместо пошлины, НДС и акциза: 30%, но не менее $3 за 1 кг, а с 1 января 2027 года, по указу УП-174 от 27 августа 2026 года, — 20% и $2 за 1 кг. Пример с iPhone 17 за $1 200 пересчитан: платёж $60 (708 074 сум), а не «~127 000 сум». Из примера лимитов в БРВ убрана несуществующая норма «1 БРВ × 8».",
         descUz:
-          "Bojxona to'lovlari maqolasida $1 000 havo limitiga «50 kg gacha» og'irlik qo'shib yozilgan, tahlillar va FAQda esa norma yevroda (1 000 EUR, jo'natmalar uchun 100 EUR) va «1 BHK × 8» deb berilgan edi. Vazirlar Mahkamasining 2025-yil 19-apreldagi 244-son qarorida bularning hech biri yo'q. 2025-yil 1-maydan normalar: samolyotda — $1 000, poyezd va daryo transportida — $500, avtomobil (piyoda) o'tkazish punktlari orqali — $300, kuryerlik jo'natmalarida — kalendar oy davomida $200, pochta jo'natmalarida — $100. Umumiy og'irlik cheklovi yo'q. Normalar chet elda kamida 2 kalendar kun (samolyotda — 3 kun) bo'lganda amal qiladi, aks holda to'lov butun qiymatdan olinadi. Normadan ortiq summaga boj, QQS va aksiz o'rniga yagona bojxona to'lovi olinadi: 30%, lekin 1 kg uchun kamida $3, 2027-yil 1-yanvardan esa 2026-yil 27-avgustdagi PF-174 Farmoniga ko'ra — 20% va 1 kg uchun $2. $1 200 lik iPhone 17 misoli qayta hisoblandi: to'lov «~127 000 so'm» emas, $60 (708 074 so'm). BHK limitlari misolidan mavjud bo'lmagan «1 BHK × 8» normasi olib tashlandi.",
+          "Bojxona to'lovlari maqolasida $1 000 havo limitiga «50 kg gacha» og'irlik qo'shib yozilgan, tahlillar va FAQda esa norma yevroda (1 000 EUR, jo'natmalar uchun 100 EUR) va «1 BHM × 8» deb berilgan edi. Vazirlar Mahkamasining 2025-yil 19-apreldagi 244-son qarorida bularning hech biri yo'q. 2025-yil 1-maydan normalar: samolyotda — $1 000, poyezd va daryo transportida — $500, avtomobil (piyoda) o'tkazish punktlari orqali — $300, kuryerlik jo'natmalarida — kalendar oy davomida $200, pochta jo'natmalarida — $100. Umumiy og'irlik cheklovi yo'q. Normalar chet elda kamida 2 kalendar kun (samolyotda — 3 kun) bo'lganda amal qiladi, aks holda to'lov butun qiymatdan olinadi. Normadan ortiq summaga boj, QQS va aksiz o'rniga yagona bojxona to'lovi olinadi: 30%, lekin 1 kg uchun kamida $3, 2027-yil 1-yanvardan esa 2026-yil 27-avgustdagi PF-174 Farmoniga ko'ra — 20% va 1 kg uchun $2. $1 200 lik iPhone 17 misoli qayta hisoblandi: to'lov «~127 000 so'm» emas, $60 (708 074 so'm). BHM limitlari misolidan mavjud bo'lmagan «1 BHM × 8» normasi olib tashlandi.",
       },
       {
         titleRu: "Увольнение: заработок на время поиска работы — с зачётом выходного пособия, учёт в течение 30 дней",
@@ -539,11 +547,11 @@ export const UPDATES: UpdateBlock[] = [
       },
       {
         titleRu: "ИНПС входит в 12% НДФЛ: на руки 88%, а не 87,9%",
-        titleUz: "IJPH 12% JShShS ichida: qo'lga 88%, 87,9% emas",
+        titleUz: "INPS 12% JShDS ichida: qo'lga 88%, 87,9% emas",
         descRu:
           "Калькулятор зарплаты и тексты вокруг него вычитали взнос на ИНПС 0,1% сверх НДФЛ и показывали удержание 12,1% и «на руки» 87,9%. Это неверно. Взнос не добавляется к налогу, а входит в него: исчисленный НДФЛ уменьшается на сумму взноса, и в бюджет уходит 11,9%, а 0,1% зачисляется на накопительный счёт работника. Норма сформулирована прямо в двух актах — п. 5 постановления ПП-4086 от 26 декабря 2018 года («сумма налога на доходы физических лиц… подлежащая уплате в Государственный бюджет… уменьшается на сумму обязательных ежемесячных взносов… в размере 0,1 процента») и ст. 385 Налогового кодекса («Исчисленная сумма налога уменьшается на сумму обязательных ежемесячных взносов на индивидуальные накопительные пенсионные счета»). Конструкция действует без изменений с 2005 года, менялась только ставка — с 1% на 0,1% с 2019 года. Итог: с зарплаты удерживается ровно 12%, на руки работник получает 88%, делитель для обратного расчёта — 0,88, а не 0,879. Для резидентов IT Park удержание 7,5%, на руки 92,5%, делитель 0,925. Исправлены сам калькулятор, расчёт стоимости сотрудника для работодателя и около двадцати мест в русских и узбекских текстах, включая все примеры расчётов и разборы кейсов. Ошибка была внесена правкой от 29 апреля 2026 года, которая развернула изначально верную формулу в неверную.",
         descUz:
-          "Ish haqi kalkulyatori va uning atrofidagi matnlar 0,1% lik IJPH badalini JShShS ustidan ayirib, 12,1% ushlanma va «qo'lga» 87,9% ni ko'rsatardi. Bu noto'g'ri. Badal soliqqa qo'shilmaydi, uning ichiga kiradi: hisoblangan JShShS badal summasiga kamaytiriladi, byudjetga 11,9% ketadi, 0,1% esa xodimning jamg'arma hisobiga o'tkaziladi. Norma ikkita hujjatda bevosita yozilgan — 2018-yil 26-dekabrdagi PQ-4086 qarorining 5-bandi va Soliq kodeksining 385-moddasi. Bu tuzilma 2005-yildan beri o'zgarmagan, faqat stavka 2019-yildan 1% dan 0,1% ga o'zgargan. Xulosa: ish haqidan aynan 12% ushlanadi, xodim qo'liga 88% oladi, teskari hisob uchun bo'luvchi — 0,879 emas, 0,88. IT Park rezidentlari uchun ushlanma 7,5%, qo'lga 92,5%, bo'luvchi 0,925. Kalkulyatorning o'zi, ish beruvchi uchun xodim qiymati hisobi va rus hamda o'zbek matnlaridagi yigirmaga yaqin joy tuzatildi. Xato 2026-yil 29-apreldagi tahrir bilan kiritilgan edi.",
+          "Ish haqi kalkulyatori va uning atrofidagi matnlar 0,1% lik INPS badalini JShDS ustidan ayirib, 12,1% ushlanma va «qo'lga» 87,9% ni ko'rsatardi. Bu noto'g'ri. Badal soliqqa qo'shilmaydi, uning ichiga kiradi: hisoblangan JShDS badal summasiga kamaytiriladi, byudjetga 11,9% ketadi, 0,1% esa xodimning jamg'arma hisobiga o'tkaziladi. Norma ikkita hujjatda bevosita yozilgan — 2018-yil 26-dekabrdagi PQ-4086 qarorining 5-bandi va Soliq kodeksining 385-moddasi. Bu tuzilma 2005-yildan beri o'zgarmagan, faqat stavka 2019-yildan 1% dan 0,1% ga o'zgargan. Xulosa: ish haqidan aynan 12% ushlanadi, xodim qo'liga 88% oladi, teskari hisob uchun bo'luvchi — 0,879 emas, 0,88. IT Park rezidentlari uchun ushlanma 7,5%, qo'lga 92,5%, bo'luvchi 0,925. Kalkulyatorning o'zi, ish beruvchi uchun xodim qiymati hisobi va rus hamda o'zbek matnlaridagi yigirmaga yaqin joy tuzatildi. Xato 2026-yil 29-apreldagi tahrir bilan kiritilgan edi.",
       },
       {
         titleRu: "Упрощённый НДС 6% для общепита, торговли и услуг",
@@ -555,11 +563,11 @@ export const UPDATES: UpdateBlock[] = [
       },
       {
         titleRu: "Налоги ИП: пример считался по ставке 4%, ИНПС убран",
-        titleUz: "YaTT soliqlari: misol 4% stavkada hisoblangan edi, IJPH olib tashlandi",
+        titleUz: "YaTT soliqlari: misol 4% stavkada hisoblangan edi, INPS olib tashlandi",
         descRu:
           "На странице калькулятора ИП пример расчёта считал налог с оборота по ставке 4%, хотя FAQ той же статьи и сам калькулятор используют 1% — единую ставку для ИП и самозанятых по ст. 467 НК. Заодно из расчёта убран взнос на ИНПС: со своего предпринимательского дохода ИП его не платит, участие в накопительной пенсионной системе для ИП добровольное (ст. 6 Закона № 702-II), а 0,1% он удерживает только за наёмных работников как налоговый агент. Пример пересчитан: при выручке 30 000 000 сум в месяц налоги составляют 740 000 сум (2,47% от выручки) вместо прежних 1 642 000, годовые — 8 880 000 сум. В сравнении самозанятого с ИП тоже был заложен старый 4%: на самом деле налог с оборота у них одинаковый, 1%, а разницу создаёт социальный налог — ИП платит фиксированный 1 БРВ в месяц даже при нулевой выручке, самозанятый платит его добровольно.",
         descUz:
-          "YaTT kalkulyatori sahifasida hisoblash misoli aylanma solig'ini 4% stavkada hisoblardi, holbuki o'sha maqolaning FAQi va kalkulyatorning o'zi 1% dan foydalanadi — SKning 467-moddasi bo'yicha YaTT va o'z-o'zini band qilganlar uchun yagona stavka. Shu bilan birga hisobdan IJPH badali olib tashlandi: o'z tadbirkorlik daromadidan YaTT uni to'lamaydi, jamg'arma pensiya tizimida ishtirok etish YaTT uchun ixtiyoriy (702-II sonli Qonunning 6-moddasi), 0,1% ni esa u faqat yollanma xodimlar uchun soliq agenti sifatida ushlab qoladi. Misol qayta hisoblandi: oyiga 30 000 000 so'm tushumda soliqlar avvalgi 1 642 000 o'rniga 740 000 so'mni (tushumning 2,47%) tashkil etadi, yillik — 8 880 000 so'm. O'z-o'zini band qilganni YaTT bilan solishtirishda ham eski 4% qolgan edi: aslida ularning aylanma solig'i bir xil, 1%, farqni esa ijtimoiy soliq yaratadi.",
+          "YaTT kalkulyatori sahifasida hisoblash misoli aylanma solig'ini 4% stavkada hisoblardi, holbuki o'sha maqolaning FAQi va kalkulyatorning o'zi 1% dan foydalanadi — SKning 467-moddasi bo'yicha YaTT va o'z-o'zini band qilganlar uchun yagona stavka. Shu bilan birga hisobdan INPS badali olib tashlandi: o'z tadbirkorlik daromadidan YaTT uni to'lamaydi, jamg'arma pensiya tizimida ishtirok etish YaTT uchun ixtiyoriy (702-II sonli Qonunning 6-moddasi), 0,1% ni esa u faqat yollanma xodimlar uchun soliq agenti sifatida ushlab qoladi. Misol qayta hisoblandi: oyiga 30 000 000 so'm tushumda soliqlar avvalgi 1 642 000 o'rniga 740 000 so'mni (tushumning 2,47%) tashkil etadi, yillik — 8 880 000 so'm. O'z-o'zini band qilganni YaTT bilan solishtirishda ham eski 4% qolgan edi: aslida ularning aylanma solig'i bir xil, 1%, farqni esa ijtimoiy soliq yaratadi.",
       },
       {
         titleRu: "Пенсия в 54 года: уточнили, какой именно стаж нужен",
@@ -571,11 +579,11 @@ export const UPDATES: UpdateBlock[] = [
       },
       {
         titleRu: "Проценты по вкладам: резиденты НДФЛ не платят",
-        titleUz: "Omonat foizlari: rezidentlar JShShS to'lamaydi",
+        titleUz: "Omonat foizlari: rezidentlar JShDS to'lamaydi",
         descRu:
           "Статьи про вклады, сложные проценты и сравнение депозитов утверждали, что проценты по вкладам облагаются НДФЛ по ставке 5% для резидентов и 10% для нерезидентов. Верна только вторая половина. Проценты и выигрыши по вкладам в банках прямо названы в перечне доходов, не подлежащих налогообложению (п. 13 ст. 378 Налогового кодекса), — льгота действует с 1998 года, и налоговый резидент Узбекистана НДФЛ с процентов по вкладу не платит. Ставка 5% из ст. 381 относится к прочим процентам — по займам, облигациям, сберегательным сертификатам, — но до вкладов не доходит: доход исключается из налоговой базы раньше, чем применяется ставка. С нерезидентов банк по-прежнему удерживает 10% при выплате процентов, потому что льготы раздела о НДФЛ на них не распространяются (п. 2 ч. 1 ст. 366 НК); снизить или вернуть налог можно только по соглашению об избежании двойного налогообложения, предъявив сертификат резидентства. Исправлено 13 мест в русских и узбекских текстах. Обсуждаемое с июля 2026 предложение облагать проценты по депозитам ставкой 5% официально не внесено и в силу не вступило.",
         descUz:
-          "Omonatlar, murakkab foizlar va depozitlarni taqqoslash haqidagi maqolalarda omonat foizlari rezidentlar uchun 5%, norezidentlar uchun 10% stavkada JShShSga tortiladi deyilgan edi. Faqat ikkinchi qismi to'g'ri. Banklardagi omonatlar bo'yicha foizlar va yutuqlar soliqqa tortilmaydigan daromadlar ro'yxatida bevosita ko'rsatilgan (Soliq kodeksi 378-moddasi 13-bandi) — imtiyoz 1998-yildan amal qiladi va O'zbekiston soliq rezidenti omonat foizlaridan JShShS to'lamaydi. 381-moddadagi 5% stavka boshqa foizlarga — qarzlar, obligatsiyalar, jamg'arma sertifikatlariga — tegishli, lekin omonatlarga yetib bormaydi: daromad stavka qo'llanilishidan oldin soliq bazasidan chiqariladi. Norezidentlardan bank avvalgidek foizlarni to'lashda 10% ushlab qoladi, chunki JShShS bo'limidagi imtiyozlar ularga tatbiq etilmaydi (SK 366-moddasi 1-qismi 2-bandi); soliqni faqat qo'sh soliqqa tortishning oldini olish to'g'risidagi bitim asosida, rezidentlik sertifikatini taqdim etib, kamaytirish yoki qaytarish mumkin. Rus va o'zbek matnlarida 13 ta joy tuzatildi. 2026-yil iyulidan muhokama qilinayotgan depozit foizlarini 5% stavkada soliqqa tortish taklifi rasman kiritilmagan va kuchga kirmagan.",
+          "Omonatlar, murakkab foizlar va depozitlarni taqqoslash haqidagi maqolalarda omonat foizlari rezidentlar uchun 5%, norezidentlar uchun 10% stavkada JShDSga tortiladi deyilgan edi. Faqat ikkinchi qismi to'g'ri. Banklardagi omonatlar bo'yicha foizlar va yutuqlar soliqqa tortilmaydigan daromadlar ro'yxatida bevosita ko'rsatilgan (Soliq kodeksi 378-moddasi 13-bandi) — imtiyoz 1998-yildan amal qiladi va O'zbekiston soliq rezidenti omonat foizlaridan JShDS to'lamaydi. 381-moddadagi 5% stavka boshqa foizlarga — qarzlar, obligatsiyalar, jamg'arma sertifikatlariga — tegishli, lekin omonatlarga yetib bormaydi: daromad stavka qo'llanilishidan oldin soliq bazasidan chiqariladi. Norezidentlardan bank avvalgidek foizlarni to'lashda 10% ushlab qoladi, chunki JShDS bo'limidagi imtiyozlar ularga tatbiq etilmaydi (SK 366-moddasi 1-qismi 2-bandi); soliqni faqat qo'sh soliqqa tortishning oldini olish to'g'risidagi bitim asosida, rezidentlik sertifikatini taqdim etib, kamaytirish yoki qaytarish mumkin. Rus va o'zbek matnlarida 13 ta joy tuzatildi. 2026-yil iyulidan muhokama qilinayotgan depozit foizlarini 5% stavkada soliqqa tortish taklifi rasman kiritilmagan va kuchga kirmagan.",
       },
     ],
   },
@@ -586,19 +594,19 @@ export const UPDATES: UpdateBlock[] = [
     items: [
       {
         titleRu: "БРВ 412 000 → 440 000, МРОТ 1 271 000 → 1 360 000",
-        titleUz: "BHK 412 000 → 440 000, MIH 1 271 000 → 1 360 000",
+        titleUz: "BHM 412 000 → 440 000, MIH 1 271 000 → 1 360 000",
         descRu:
           "С 1 сентября 2026 года обе базовые величины повышены на 7% Указом Президента УП-115 от 23 июня 2026 года: базовая расчётная величина — с 412 000 до 440 000 сум, минимальный размер оплаты труда — с 1 271 000 до 1 360 000 сум. БРВ переоценивает всё, что закон задаёт в её кратных: штраф за езду без ОСАГО стал 440 000 сум, госпошлина за регистрацию юрлица — 440 000 сум, загранпаспорт стандартного оформления — 880 000 сум, порог обязательной регистрации по НДС (12 000 БРВ) — 5 280 000 000 сум. От МРОТ считаются льготы по НДФЛ: необлагаемая материальная помощь (4,22 МРОТ) выросла до 5 739 200 сум в год, льгота на погашение ипотеки (80 МРОТ) — до 108 800 000 сум. Пересчитаны все калькуляторы, статьи, FAQ и примеры расчётов.",
         descUz:
-          "2026-yil 1-sentabridan ikkala bazaviy miqdor 2026-yil 23-iyundagi PF-115 Farmoni bilan 7% ga oshirildi: bazaviy hisoblash kattaligi 412 000 dan 440 000 so'mgacha, minimal ish haqi 1 271 000 dan 1 360 000 so'mgacha. BHK qonun uning kratlarida belgilagan hamma narsani qayta baholaydi: OSAGOsiz haydash uchun jarima 440 000 so'm bo'ldi, yuridik shaxsni ro'yxatdan o'tkazish boji — 440 000 so'm, QQS bo'yicha majburiy ro'yxatdan o'tish chegarasi (12 000 BHK) — 5 280 000 000 so'm. MIH dan JShShS imtiyozlari hisoblanadi: moddiy yordam (4,22 MIH) yiliga 5 739 200 so'mgacha, ipotekani to'lash imtiyozi (80 MIH) — 108 800 000 so'mgacha oshdi. Barcha kalkulyatorlar, maqolalar, FAQ va hisob misollari qayta hisoblandi.",
+          "2026-yil 1-sentabridan ikkala bazaviy miqdor 2026-yil 23-iyundagi PF-115 Farmoni bilan 7% ga oshirildi: bazaviy hisoblash miqdori 412 000 dan 440 000 so'mgacha, minimal ish haqi 1 271 000 dan 1 360 000 so'mgacha. BHM qonun uning kratlarida belgilagan hamma narsani qayta baholaydi: OSAGOsiz haydash uchun jarima 440 000 so'm bo'ldi, yuridik shaxsni ro'yxatdan o'tkazish boji — 440 000 so'm, QQS bo'yicha majburiy ro'yxatdan o'tish chegarasi (12 000 BHM) — 5 280 000 000 so'm. MIH dan JShDS imtiyozlari hisoblanadi: moddiy yordam (4,22 MIH) yiliga 5 739 200 so'mgacha, ipotekani to'lash imtiyozi (80 MIH) — 108 800 000 so'mgacha oshdi. Barcha kalkulyatorlar, maqolalar, FAQ va hisob misollari qayta hisoblandi.",
       },
       {
         titleRu: "БРВ устанавливает Указ Президента, а не постановление Кабмина",
-        titleUz: "BHK ni Vazirlar Mahkamasi qarori emas, Prezident Farmoni belgilaydi",
+        titleUz: "BHM ni Vazirlar Mahkamasi qarori emas, Prezident Farmoni belgilaydi",
         descRu:
           "В узбекской версии FAQ говорилось, что БРВ обновляется постановлением Кабинета Министров. На самом деле размер БРВ устанавливается Указом Президента — как и указано в русской версии той же статьи. Формулировки приведены к одному виду.",
         descUz:
-          "FAQ ning o'zbekcha versiyasida BHK Vazirlar Mahkamasi qarori bilan yangilanadi deb yozilgan edi. Aslida BHK miqdori Prezident Farmoni bilan belgilanadi — xuddi shu maqolaning ruscha versiyasida to'g'ri ko'rsatilgan. Ta'riflar bir xillashtirildi.",
+          "FAQ ning o'zbekcha versiyasida BHM Vazirlar Mahkamasi qarori bilan yangilanadi deb yozilgan edi. Aslida BHM miqdori Prezident Farmoni bilan belgilanadi — xuddi shu maqolaning ruscha versiyasida to'g'ri ko'rsatilgan. Ta'riflar bir xillashtirildi.",
       },
     ],
   },
@@ -656,35 +664,35 @@ export const UPDATES: UpdateBlock[] = [
       },
       {
         titleRu: "Штраф за езду без ОСАГО — 1 БРВ, и предупреждения нет",
-        titleUz: "OSAGOsiz haydash uchun jarima — 1 BHK, ogohlantirish yo'q",
+        titleUz: "OSAGOsiz haydash uchun jarima — 1 BHM, ogohlantirish yo'q",
         descRu:
           "У нас стояло «предупреждение или штраф 0,5 БРВ (206 000 сум)». По ст. 135-1 КоАО штраф составляет 1 БРВ — 412 000 сум, и предупреждение по этой статье не предусмотрено. Исправлено на страницах ОСАГО и БРВ.",
         descUz:
-          "Bizda «ogohlantirish yoki 0,5 BHK (206 000 so'm) jarima» deb turgan edi. MJtKning 135-1-moddasi bo'yicha jarima 1 BHK — 412 000 so'm, ogohlantirish esa nazarda tutilmagan. OSAGO va BHK sahifalarida tuzatildi.",
+          "Bizda «ogohlantirish yoki 0,5 BHM (206 000 so'm) jarima» deb turgan edi. MJtKning 135-1-moddasi bo'yicha jarima 1 BHM — 412 000 so'm, ogohlantirish esa nazarda tutilmagan. OSAGO va BHM sahifalarida tuzatildi.",
       },
       {
         titleRu: "Госпошлины: брак 0,2 БРВ, развод — вилка, регистрация онлайн вдвое дешевле",
-        titleUz: "Davlat bojlari: nikoh 0,2 BHK, ajralish — oraliq, onlayn ro'yxat ikki barobar arzon",
+        titleUz: "Davlat bojlari: nikoh 0,2 BHM, ajralish — oraliq, onlayn ro'yxat ikki barobar arzon",
         descRu:
           "Пошлина за регистрацию брака указана как 0,2 БРВ (82 400 сум) вместо прежнего 1 БРВ. Расторжение брака через суд — не фиксированные 3 БРВ, а вилка 1,5-3 БРВ, которая поднимается до 3-4 БРВ, если один из супругов вступает в брак повторно. Регистрация ИП стоит 1 БРВ при обращении в явочном порядке, а не 0,5 — 0,5 БРВ это льготная ставка при подаче через интернет, и та же скидка вдвое действует при регистрации юрлица.",
         descUz:
-          "Nikohni ro'yxatdan o'tkazish boji avvalgi 1 BHK o'rniga 0,2 BHK (82 400 so'm) deb ko'rsatildi. Nikohni sud orqali bekor qilish — qat'iy 3 BHK emas, 1,5-3 BHK oralig'i, er-xotindan biri takroran nikohga kirsa 3-4 BHK. YaTTni ro'yxatdan o'tkazish yakka tartibda 1 BHK turadi, 0,5 BHK esa internet orqali topshirishdagi imtiyozli stavka; xuddi shu ikki barobar chegirma yuridik shaxsni ro'yxatdan o'tkazishda ham amal qiladi.",
+          "Nikohni ro'yxatdan o'tkazish boji avvalgi 1 BHM o'rniga 0,2 BHM (82 400 so'm) deb ko'rsatildi. Nikohni sud orqali bekor qilish — qat'iy 3 BHM emas, 1,5-3 BHM oralig'i, er-xotindan biri takroran nikohga kirsa 3-4 BHM. YaTTni ro'yxatdan o'tkazish yakka tartibda 1 BHM turadi, 0,5 BHM esa internet orqali topshirishdagi imtiyozli stavka; xuddi shu ikki barobar chegirma yuridik shaxsni ro'yxatdan o'tkazishda ham amal qiladi.",
       },
       {
         titleRu: "Необлагаемая матпомощь считается в МРОТ, а не в БРВ — лимит втрое больше",
-        titleUz: "JShShSga tortilmaydigan moddiy yordam BHK da emas, MIH da hisoblanadi — limit uch barobar katta",
+        titleUz: "JShDSga tortilmaydigan moddiy yordam BHM da emas, MIH da hisoblanadi — limit uch barobar katta",
         descRu:
           "Мы писали, что материальная помощь от работодателя освобождается от НДФЛ в пределах 4,22 БРВ (1 738 640 сум). Пункт 1 статьи 378 НК считает эту льготу в МРОТ: 4,22 МРОТ — это 5 363 620 сум при МРОТ 1 271 000. Лимит втрое выше, чем у нас было указано. Исправлено везде: в статье про НДФЛ, в FAQ, в статье про БРВ, в разделе о выплатах при увольнении (там же — граница обложения выходного пособия) и в примерах расчёта. Льгота пересчитывается при изменении МРОТ в течение года, так что с 1 сентября 2026 она вырастет до 5 739 200 сум.",
         descUz:
-          "Ish beruvchidan olingan moddiy yordam JShShSdan 4,22 BHK (1 738 640 so'm) doirasida ozod deb yozgan edik. SK 378-moddasi 1-bandi bu imtiyozni MIH da hisoblaydi: 4,22 MIH — MIH 1 271 000 so'mda 5 363 620 so'm. Limit biz ko'rsatganidan uch barobar yuqori. Hamma joyda tuzatildi. 2026-yil 1-sentabrdan imtiyoz 5 739 200 so'mgacha oshadi.",
+          "Ish beruvchidan olingan moddiy yordam JShDSdan 4,22 BHM (1 738 640 so'm) doirasida ozod deb yozgan edik. SK 378-moddasi 1-bandi bu imtiyozni MIH da hisoblaydi: 4,22 MIH — MIH 1 271 000 so'mda 5 363 620 so'm. Limit biz ko'rsatganidan uch barobar yuqori. Hamma joyda tuzatildi. 2026-yil 1-sentabrdan imtiyoz 5 739 200 so'mgacha oshadi.",
       },
       {
         titleRu: "«Имущественный вычет 500 БРВ при покупке жилья» — такой льготы нет",
-        titleUz: "«Uy-joy sotib olganda 500 BHK mulkiy chegirma» — bunday imtiyoz yo'q",
+        titleUz: "«Uy-joy sotib olganda 500 BHM mulkiy chegirma» — bunday imtiyoz yo'q",
         descRu:
           "На страницах НДФЛ и БРВ говорилось про имущественный вычет до 500 БРВ (206 000 000 сум), предоставляемый один раз в жизни. В Налоговом кодексе Узбекистана такой нормы нет. Реальная льгота — пункт 16 статьи 378 НК: от НДФЛ освобождаются доходы, направляемые на погашение ипотечного кредита и процентов по нему, до 80 МРОТ (101 680 000 сум) за календарный год. Условие — жильё приобретено, построено или реконструировано с субсидией из бюджета; для молодых семей это условие не применяется, а продажа жилья в течение 36 месяцев льготу аннулирует. Заменили описание, FAQ и пример расчёта.",
         descUz:
-          "JShShS va BHK sahifalarida umr davomida bir marta beriladigan 500 BHK (206 000 000 so'm) mulkiy chegirma haqida yozilgan edi. O'zbekiston Soliq kodeksida bunday norma yo'q. Haqiqiy imtiyoz — SK 378-moddasi 16-bandi: ipoteka krediti va u bo'yicha foizlarni to'lashga yo'naltirilgan daromadlar kalendar yil davomida 80 MIH (101 680 000 so'm) gacha JShShSdan ozod qilinadi.",
+          "JShDS va BHM sahifalarida umr davomida bir marta beriladigan 500 BHM (206 000 000 so'm) mulkiy chegirma haqida yozilgan edi. O'zbekiston Soliq kodeksida bunday norma yo'q. Haqiqiy imtiyoz — SK 378-moddasi 16-bandi: ipoteka krediti va u bo'yicha foizlarni to'lashga yo'naltirilgan daromadlar kalendar yil davomida 80 MIH (101 680 000 so'm) gacha JShDSdan ozod qilinadi.",
       },
       {
         titleRu: "Льгота на оплату обучения — без ограничения по сумме",
@@ -692,7 +700,7 @@ export const UPDATES: UpdateBlock[] = [
         descRu:
           "В примере расчёта зарплаты мы называли вычет за обучение детей «до 4,22 БРВ в год» — это была подставленная сумма от другой льготы. Оплата обучения в вузах Узбекистана освобождается от НДФЛ без ограничения по сумме (п. 16 ст. 378 НК), а возрастной предел для детей отменён с 2024 года.",
         descUz:
-          "Ish haqi hisobi misolida bolalar ta'limi uchun chegirmani «yiliga 4,22 BHK gacha» deb atagan edik — bu boshqa imtiyozdan olingan summa edi. O'zbekiston oliy ta'lim muassasalarida o'qish to'lovi summa cheklovisiz JShShSdan ozod (SK 378-moddasi 16-bandi).",
+          "Ish haqi hisobi misolida bolalar ta'limi uchun chegirmani «yiliga 4,22 BHM gacha» deb atagan edik — bu boshqa imtiyozdan olingan summa edi. O'zbekiston oliy ta'lim muassasalarida o'qish to'lovi summa cheklovisiz JShDSdan ozod (SK 378-moddasi 16-bandi).",
       },
     ],
   },
@@ -711,15 +719,15 @@ export const UPDATES: UpdateBlock[] = [
       },
       {
         titleRu: "БРВ вырастет до 440 000 сум с 1 сентября 2026",
-        titleUz: "BHK 2026-yil 1-sentabrdan 440 000 so'mgacha oshadi",
+        titleUz: "BHM 2026-yil 1-sentabrdan 440 000 so'mgacha oshadi",
         descRu:
           "Базовая расчётная величина повышается с 412 000 до 440 000 сум (Указ УП-115 от 23.06.2026). К БРВ привязаны штрафы, госпошлины, налоговые вычеты и пороги — в том числе порог перехода на НДС, который станет 5,28 млрд сум. Анонс добавлен на страницы БРВ и порога НДС; после 1 сентября значения пересчитаются.",
         descUz:
-          "Bazaviy hisoblash kattaligi 412 000 dan 440 000 so'mga oshiriladi (PF-115 Farmoni, 23.06.2026). Jarimalar, davlat bojlari, soliq chegirmalari va chegaralar BHKga bog'langan — shu jumladan QQSga o'tish chegarasi 5,28 mlrd so'm bo'ladi.",
+          "Bazaviy hisoblash miqdori 412 000 dan 440 000 so'mga oshiriladi (PF-115 Farmoni, 23.06.2026). Jarimalar, davlat bojlari, soliq chegirmalari va chegaralar BHMga bog'langan — shu jumladan QQSga o'tish chegarasi 5,28 mlrd so'm bo'ladi.",
       },
       {
         titleRu: "НДФЛ: добавлен срок уплаты и уточнено, кто подаёт декларацию",
-        titleUz: "JShShS: to'lov muddati qo'shildi va kim deklaratsiya topshirishi aniqlashtirildi",
+        titleUz: "JShDS: to'lov muddati qo'shildi va kim deklaratsiya topshirishi aniqlashtirildi",
         descRu:
           "Раньше был указан только срок подачи — 1 апреля. Добавлен срок уплаты налога по декларации: не позднее 1 июня (ст. 398 НК) — разница в два месяца, за которые начисляется пеня. Также исправлено основание подачи: декларируют доходы, с которых налог не удержан у источника (ст. 393), а не «доходы из нескольких источников» — при двух работодателях с удержанием декларация не нужна.",
         descUz:
@@ -742,11 +750,11 @@ export const UPDATES: UpdateBlock[] = [
     items: [
       {
         titleRu: "Порог перехода на НДС — 12 000 БРВ (≈4,9 млрд сум)",
-        titleUz: "QQSga o'tish chegarasi — 12 000 BHK (≈4,9 mlrd so'm)",
+        titleUz: "QQSga o'tish chegarasi — 12 000 BHM (≈4,9 mlrd so'm)",
         descRu:
           "С 1 июня 2026 порог обязательного перехода с налога с оборота на НДС и налог на прибыль повышен с 1 млрд до 12 000 БРВ = 4,944 млрд сум (Указ УП-100 от 26.05.2026). Порог индексируется к БРВ. Калькулятор порога НДС обновлён.",
         descUz:
-          "2026-yil 1-iyundan aylanma solig'idan QQS va foyda solig'iga majburiy o'tish chegarasi 1 mlrd dan 12 000 BHK = 4,944 mlrd so'mga oshirildi (UP-100 Farmoni, 26.05.2026). Chegara BHKga bog'lab indeksatsiyalanadi.",
+          "2026-yil 1-iyundan aylanma solig'idan QQS va foyda solig'iga majburiy o'tish chegarasi 1 mlrd dan 12 000 BHM = 4,944 mlrd so'mga oshirildi (UP-100 Farmoni, 26.05.2026). Chegara BHMga bog'lab indeksatsiyalanadi.",
       },
       {
         titleRu: "ОСАГО — исправлены коэффициенты (бонус-малус)",
@@ -827,11 +835,11 @@ export const UPDATES: UpdateBlock[] = [
       },
       {
         titleRu: "Налоги: порог НДС, НДФЛ нерезидентов, сроки уплаты",
-        titleUz: "Soliqlar: QQS bo'sag'asi, norezident JShShS, to'lov muddatlari",
+        titleUz: "Soliqlar: QQS bo'sag'asi, norezident JShDS, to'lov muddatlari",
         descRu:
           "Порог обязательной регистрации НДС и упрощёнки — 1 млрд сум оборота (вместо устаревших значений). НДФЛ нерезидентов — 12% (был 20%). Имущественный, земельный и транспортный налог физлица платят до 15 апреля и 15 октября. Перенос убытков — без ограничения по сроку.",
         descUz:
-          "QQS va soddalashtirilgan soliqqa ro'yxatdan o'tish bo'sag'asi — 1 mlrd so'm aylanma. Norezident JShShS — 12% (20% edi). Mol-mulk, yer va transport solig'ini jismoniy shaxslar 15 aprel va 15 oktyabrgacha to'laydi. Zararlarni o'tkazish — muddat cheklovisiz.",
+          "QQS va soddalashtirilgan soliqqa ro'yxatdan o'tish bo'sag'asi — 1 mlrd so'm aylanma. Norezident JShDS — 12% (20% edi). Mol-mulk, yer va transport solig'ini jismoniy shaxslar 15 aprel va 15 oktyabrgacha to'laydi. Zararlarni o'tkazish — muddat cheklovisiz.",
       },
       {
         titleRu: "Трудовое и социальное: отпуск, больничный, алименты, пенсия",
@@ -893,7 +901,7 @@ export const UPDATES: UpdateBlock[] = [
         descRu:
           "Калькулятор использовал самодельные ставки (1, 2, 3, 5, 7, 10 БРВ). Теперь ставки соответствуют закону: до 1.5 л — 1.5 БРВ (618 000), 1.5–2.0 л — 3 БРВ (1 236 000), 2.0–3.0 л — 5 БРВ (2 060 000), свыше 3.0 л — 7.5 БРВ (3 090 000). Возрастной коэффициент убран — НК Узбекистана его не предусматривает (ставка зависит только от объёма двигателя).",
         descUz:
-          "Kalkulyator o'zboshimcha stavkalardan foydalanardi (1, 2, 3, 5, 7, 10 BHK). Endi stavkalar qonunga muvofiq: 1.5 l gacha — 1.5 BHK (618 000), 1.5–2.0 l — 3 BHK (1 236 000), 2.0–3.0 l — 5 BHK (2 060 000), 3.0 l dan ortiq — 7.5 BHK (3 090 000). Yosh koeffitsiyenti olib tashlandi — Soliq kodeksi uni nazarda tutmaydi (stavka faqat dvigatel hajmiga bog'liq).",
+          "Kalkulyator o'zboshimcha stavkalardan foydalanardi (1, 2, 3, 5, 7, 10 BHM). Endi stavkalar qonunga muvofiq: 1.5 l gacha — 1.5 BHM (618 000), 1.5–2.0 l — 3 BHM (1 236 000), 2.0–3.0 l — 5 BHM (2 060 000), 3.0 l dan ortiq — 7.5 BHM (3 090 000). Yosh koeffitsiyenti olib tashlandi — Soliq kodeksi uni nazarda tutmaydi (stavka faqat dvigatel hajmiga bog'liq).",
       },
       {
         titleRu: "Курс USD по умолчанию обновлён",
@@ -912,11 +920,11 @@ export const UPDATES: UpdateBlock[] = [
     items: [
       {
         titleRu: "ИНПС теперь считается отдельно от НДФЛ",
-        titleUz: "IJPH endi JShShSdan alohida hisoblanadi",
+        titleUz: "INPS endi JShDSdan alohida hisoblanadi",
         descRu:
           "Зарплатный калькулятор и расчёт расходов работодателя обновлены. ИНПС 0,1% — это отдельное удержание поверх НДФЛ 12%, а не его часть. Итого с зарплаты удерживается 12,1% (7,6% для IT Park). Раньше формула давала на 0,1% больше «на руки».",
         descUz:
-          "Ish haqi kalkulyatori va ish beruvchi xarajatlari yangilandi. IJPH 0,1% — bu JShShS 12% ustiga alohida ushlanma, uning bir qismi emas. Ish haqidan jami 12,1% ushlanadi (IT Park uchun 7,6%). Ilgari formula qo'lga 0,1% ko'p natija berardi.",
+          "Ish haqi kalkulyatori va ish beruvchi xarajatlari yangilandi. INPS 0,1% — bu JShDS 12% ustiga alohida ushlanma, uning bir qismi emas. Ish haqidan jami 12,1% ushlanadi (IT Park uchun 7,6%). Ilgari formula qo'lga 0,1% ko'p natija berardi.",
       },
       {
         titleRu: "Транспортный налог — возрастной коэффициент исправлен",
@@ -932,7 +940,7 @@ export const UPDATES: UpdateBlock[] = [
         descRu:
           "Калькулятор ИП теперь учитывает фактическую соцналоговую нагрузку: max(12 БРВ минимум, 12% от чистого дохода). Раньше всегда считалось только 12 БРВ — для ИП с большим доходом это занижало сумму налога.",
         descUz:
-          "YaTT kalkulyatori endi haqiqiy ijtimoiy soliq yukini hisobga oladi: max(12 BHK minimum, sof daromaddan 12%). Ilgari faqat 12 BHK hisoblanardi — bu yuqori daromadli YaTTlar uchun soliq summasini kamaytirardi.",
+          "YaTT kalkulyatori endi haqiqiy ijtimoiy soliq yukini hisobga oladi: max(12 BHM minimum, sof daromaddan 12%). Ilgari faqat 12 BHM hisoblanardi — bu yuqori daromadli YaTTlar uchun soliq summasini kamaytirardi.",
       },
       {
         titleRu: "ООО — отдельная строка «общий отток средств с НДС»",

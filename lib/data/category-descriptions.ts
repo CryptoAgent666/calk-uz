@@ -18,11 +18,11 @@ export const CATEGORY_DESCRIPTIONS: Record<CategoryId, CategoryDescription> = {
     descriptionRu:
       'Рассчитайте все виды налогов в Узбекистане: НДФЛ, НДС, налог на имущество, земельный и госпошлины за постановку на учёт, налог на прибыль и налог с оборота. Наши калькуляторы основаны на актуальных ставках Налогового кодекса Республики Узбекистан и ежегодно обновляются в соответствии с постановлениями Президента и Кабинета Министров. Вы можете быстро определить сумму налога, проверить порог НДС, рассчитать пени за просрочку или узнать налоговую нагрузку для ИП и самозанятых. Все расчёты бесплатны и не требуют регистрации.',
     descriptionUz:
-      "O'zbekistondagi barcha turdagi soliqlarni hisoblang: JShShS, QQS, mol-mulk solig'i, yer solig'i va avtomobilni hisobga qo'yish bojlari, foyda solig'i va aylanma solig'i. Bizning kalkulyatorlarimiz O'zbekiston Respublikasi Soliq kodeksining dolzarb stavkalariga asoslangan va Prezident hamda Vazirlar Mahkamasi qarorlariga muvofiq har yili yangilanadi. Soliq summasini tez aniqlash, QQS chegarasini tekshirish, kechikish uchun peniya hisoblash yoki YaTT va o'z-o'zini band qilganlar uchun soliq yukini bilish mumkin. Barcha hisob-kitoblar bepul va ro'yxatdan o'tishni talab qilmaydi.",
+      "O'zbekistondagi barcha turdagi soliqlarni hisoblang: JShDS, QQS, mol-mulk solig'i, yer solig'i va avtomobilni hisobga qo'yish bojlari, foyda solig'i va aylanma solig'i. Bizning kalkulyatorlarimiz O'zbekiston Respublikasi Soliq kodeksining dolzarb stavkalariga asoslangan va Prezident hamda Vazirlar Mahkamasi qarorlariga muvofiq har yili yangilanadi. Soliq summasini tez aniqlash, QQS chegarasini tekshirish, kechikish uchun peniya hisoblash yoki YaTT va o'z-o'zini band qilganlar uchun soliq yukini bilish mumkin. Barcha hisob-kitoblar bepul va ro'yxatdan o'tishni talab qilmaydi.",
     seoTitleRu: 'Налоговые калькуляторы Узбекистана — НДФЛ, НДС, налог на прибыль',
-    seoTitleUz: "O'zbekiston soliq kalkulyatorlari — JShShS, QQS, foyda solig'i",
+    seoTitleUz: "O'zbekiston soliq kalkulyatorlari — JShDS, QQS, foyda solig'i",
     seoDescriptionRu: 'Бесплатные онлайн калькуляторы налогов Узбекистана: НДФЛ 12%, НДС, налог на имущество, земельный и госпошлины за постановку авто на учёт. Актуальные ставки 2026.',
-    seoDescriptionUz: "O'zbekiston soliqlari uchun bepul onlayn kalkulyatorlar: JShShS 12%, QQS, mol-mulk solig'i, yer solig'i va avtomobilni hisobga qo'yish bojlari. 2026-yil dolzarb stavkalari.",
+    seoDescriptionUz: "O'zbekiston soliqlari uchun bepul onlayn kalkulyatorlar: JShDS 12%, QQS, mol-mulk solig'i, yer solig'i va avtomobilni hisobga qo'yish bojlari. 2026-yil dolzarb stavkalari.",
   },
   salary: {
     titleRu: 'Калькуляторы зарплаты',
@@ -30,11 +30,11 @@ export const CATEGORY_DESCRIPTIONS: Record<CategoryId, CategoryDescription> = {
     descriptionRu:
       'Рассчитайте чистую зарплату, отпускные, больничные, декретные выплаты, компенсацию при увольнении и алименты по нормам Трудового кодекса Узбекистана. Калькулятор зарплаты учитывает НДФЛ 12%, пенсионные отчисления ИНПС и все обязательные удержания. Узнайте точную сумму к выплате на руки, рассчитайте стоимость сотрудника для работодателя или определите размер пенсии. Все формулы соответствуют действующему законодательству и регулярно обновляются.',
     descriptionUz:
-      "O'zbekiston Mehnat kodeksi normalariga muvofiq sof ish haqini, tatil pulini, kasallik varaqasini, tug'ruq ta'tilini, ishdan bo'shatish kompensatsiyasini va nafaqani hisoblang. Ish haqi kalkulyatori JShShS 12%, INPS pensiya ajratmalari va barcha majburiy ushlanmalarni hisobga oladi. Qo'lga tegadigan aniq summani bilib oling, ish beruvchi uchun xodim narxini hisoblang yoki pensiya miqdorini aniqlang. Barcha formulalar amaldagi qonunchilikka mos va muntazam yangilanadi.",
+      "O'zbekiston Mehnat kodeksi normalariga muvofiq sof ish haqini, tatil pulini, kasallik varaqasini, tug'ruq ta'tilini, ishdan bo'shatish kompensatsiyasini va nafaqani hisoblang. Ish haqi kalkulyatori JShDS 12%, INPS pensiya ajratmalari va barcha majburiy ushlanmalarni hisobga oladi. Qo'lga tegadigan aniq summani bilib oling, ish beruvchi uchun xodim narxini hisoblang yoki pensiya miqdorini aniqlang. Barcha formulalar amaldagi qonunchilikka mos va muntazam yangilanadi.",
     seoTitleRu: 'Калькулятор зарплаты Узбекистана, отпускных и больничных',
     seoTitleUz: "Ish haqi kalkulyatori: qo'lga, tatil puli, kasallik varaqasi",
     seoDescriptionRu: 'Рассчитайте зарплату на руки в Узбекистане с учётом НДФЛ и ИНПС. Калькуляторы отпускных, больничных, декретных, пенсии.',
-    seoDescriptionUz: "JShShS va INPS hisobiga O'zbekistonda qo'lga tegadigan ish haqini hisoblang. Tatil puli, kasallik varaqasi, tug'ruq ta'tili, pensiya kalkulyatorlari.",
+    seoDescriptionUz: "JShDS va INPS hisobiga O'zbekistonda qo'lga tegadigan ish haqini hisoblang. Tatil puli, kasallik varaqasi, tug'ruq ta'tili, pensiya kalkulyatorlari.",
   },
   credit: {
     titleRu: 'Кредитные калькуляторы',

@@ -54,6 +54,16 @@ function nextExpr(cur: string, value: string): string {
 
 
 /** Обычный калькулятор: выражение целиком, приоритет операций, скобки, проценты, история. */
+// Названия клавиш для экранного диктора: символы «÷», «( )», «−» он читает по-разному или никак.
+const KEY_NAMES_RU: Record<string, string> = {
+  clear: 'Очистить', back: 'Стереть', paren: 'Скобки', '%': 'Процент', '÷': 'Разделить', '×': 'Умножить',
+  '−': 'Минус', '+': 'Плюс', ',': 'Запятая', '=': 'Равно',
+}
+const KEY_NAMES_UZ: Record<string, string> = {
+  clear: 'Tozalash', back: "O'chirish", paren: 'Qavslar', '%': 'Foiz', '÷': "Bo'lish", '×': "Ko'paytirish",
+  '−': 'Ayirish', '+': "Qo'shish", ',': 'Vergul', '=': 'Natija',
+}
+
 export default function BasicCalculator() {
   const locale = useLocale()
   const uz = locale === 'uz'
@@ -146,7 +156,7 @@ export default function BasicCalculator() {
                     ? 'bg-muted text-foreground hover:bg-muted/70'
                     : 'bg-card border border-border text-foreground hover:bg-muted/50'
             }`}
-            aria-label={k.value === 'back' ? (uz ? "O'chirish" : 'Стереть') : k.value === 'clear' ? (uz ? 'Tozalash' : 'Очистить') : k.label}
+            aria-label={(uz ? KEY_NAMES_UZ : KEY_NAMES_RU)[k.value] ?? k.label}
           >
             {k.label}
           </button>

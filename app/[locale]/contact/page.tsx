@@ -17,7 +17,7 @@ import {
   ArrowRight,
   ShieldCheck,
 } from "lucide-react"
-import { getAuthorBySlug, PRIMARY_AUTHOR_SLUG } from "@/lib/data/authors"
+import { getAuthorBySlug, PRIMARY_AUTHOR_SLUG, authorDisplayName } from "@/lib/data/authors"
 
 export async function generateMetadata({
   params,
@@ -156,7 +156,7 @@ export default async function ContactPage({
           <div className="relative h-14 w-14 shrink-0 rounded-2xl overflow-hidden ring-2 ring-emerald-500/20">
             <Image
               src={author.imagePath}
-              alt={author.alternateName}
+              alt={authorDisplayName(author, locale)}
               width={400}
               height={400}
               className="object-cover h-full w-full"
@@ -167,7 +167,7 @@ export default async function ContactPage({
               <ShieldCheck className="h-3.5 w-3.5 text-emerald-600" />
               {isUz ? "Sizga shaxsan javob beradi" : "Вам отвечает лично"}
             </div>
-            <p className="font-semibold text-foreground">{author.alternateName}</p>
+            <p className="font-semibold text-foreground">{authorDisplayName(author, locale)}</p>
             <p className="text-xs text-muted-foreground line-clamp-1">
               {isUz ? author.jobTitleUz : author.jobTitleRu}
             </p>

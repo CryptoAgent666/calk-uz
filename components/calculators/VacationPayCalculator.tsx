@@ -31,7 +31,7 @@ export default function VacationPayCalculator() {
         results: 'Natijalar',
         avgDaily: 'O\'rtacha kunlik daromad',
         vacationPay: 'Ta\'til puli',
-        ndfl: 'JSHSHS (12%)',
+        ndfl: 'JShDS (12%)',
         netPay: 'Qo\'lga olinadigan summa',
         placeholder: 'Summani kiriting',
       }

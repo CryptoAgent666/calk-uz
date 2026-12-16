@@ -233,6 +233,26 @@ for (const file of FILES) {
     }
   })
 }
+// Выдуманные узбекские сокращения (16.12.2026): кроме calk.uz их не пишет никто —
+// в законах, на soliq.uz и в изданиях BHM, JShDS и INPS. Ищем и в компонентах.
+const BAD_TERMS = [
+  { re: /\bBHK|hisoblash kattalig/, now: "BHM (bazaviy hisoblash miqdori)" },
+  { re: /JShShS|JSHSHS/, now: 'JShDS' },
+  { re: /\bIJPH/, now: 'INPS' },
+]
+const walk = (dir) => readdirSync(dir, { withFileTypes: true }).flatMap((d) =>
+  d.isDirectory() ? walk(`${dir}/${d.name}`) : /\.(ts|tsx)$/.test(d.name) && !d.name.includes('.bak') ? [`${dir}/${d.name}`] : [])
+for (const file of [...walk('lib'), ...walk('components'), ...walk('app')]) {
+  if (file.endsWith('updates.ts')) continue
+  readFileSync(file, 'utf8').split('\n').forEach((line, i) => {
+    for (const t of BAD_TERMS) {
+      if (!t.re.test(line)) continue
+      found++
+      console.log(`${file}:${i + 1}  «${line.match(t.re)[0]}» — такого сокращения нет, пишите ${t.now}`)
+    }
+  })
+}
+
 if (found) {
   console.log(`\n✗ устаревших значений в прозе: ${found}`)
   console.log('\nЧто делать:')

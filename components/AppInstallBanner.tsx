@@ -46,13 +46,16 @@ export function AppInstallBanner() {
     } catch {
       /* ignore */
     }
-    setPlatform(p)
-
     // Раньше здесь было ожидание localStorage["cookie-consent"] — решения в
     // своём cookie-баннере. Баннер заменён Google CMP (Monetization.tsx),
     // который основной (UZ) аудитории вообще не показывается, а ключ больше
     // никто не пишет — ожидание зависло бы навсегда. Показываем по таймеру.
-    const timer = setTimeout(() => setVisible(true), 2000)
+    // Платформу ставим вместе с видимостью: синхронный setState в эффекте
+    // давал лишний рендер (react-hooks/set-state-in-effect).
+    const timer = setTimeout(() => {
+      setPlatform(p)
+      setVisible(true)
+    }, 2000)
     return () => clearTimeout(timer)
   }, [])
 

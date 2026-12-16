@@ -25,14 +25,14 @@ export interface CalculatorTable {
 const TAX_TABLES: CalculatorTable[] = [
   {
     titleRu: "Ставки НДФЛ в Узбекистане (2026)",
-    titleUz: "O'zbekistonda JShShS stavkalari (2026)",
+    titleUz: "O'zbekistonda JShDS stavkalari (2026)",
     headers: [
       { ru: "Вид дохода", uz: "Daromad turi" },
       { ru: "Ставка", uz: "Stavka" },
     ],
     rows: [
-      { ru: ["Стандартная ставка НДФЛ", `${pct(TAX_RATES.NDFL)}`], uz: ["Standart JShShS stavkasi", `${pct(TAX_RATES.NDFL)}`] },
-      { ru: ["НДФЛ для резидентов IT Park", `${pct(TAX_RATES.NDFL_IT_PARK)}`], uz: ["IT Park rezidentlari uchun JShShS", `${pct(TAX_RATES.NDFL_IT_PARK)}`] },
+      { ru: ["Стандартная ставка НДФЛ", `${pct(TAX_RATES.NDFL)}`], uz: ["Standart JShDS stavkasi", `${pct(TAX_RATES.NDFL)}`] },
+      { ru: ["НДФЛ для резидентов IT Park", `${pct(TAX_RATES.NDFL_IT_PARK)}`], uz: ["IT Park rezidentlari uchun JShDS", `${pct(TAX_RATES.NDFL_IT_PARK)}`] },
       { ru: ["НДС", `${pct(TAX_RATES.VAT)}`], uz: ["QQS", `${pct(TAX_RATES.VAT)}`] },
       { ru: ["Налог на прибыль", `${pct(TAX_RATES.CORPORATE_TAX)}`], uz: ["Foyda solig'i", `${pct(TAX_RATES.CORPORATE_TAX)}`] },
     ],
@@ -84,8 +84,8 @@ const SALARY_TABLES: CalculatorTable[] = [
       { ru: "Кто платит", uz: "Kim to'laydi" },
     ],
     rows: [
-      { ru: ["НДФЛ", `${pct(TAX_RATES.NDFL)}`, "Удерживается из зарплаты"], uz: ["JShShS", `${pct(TAX_RATES.NDFL)}`, "Ish haqidan ushlab qolinadi"] },
-      { ru: ["ИНПС", `${pct(TAX_RATES.INPS)}`, "Часть НДФЛ: зачисляется на накопительный счёт работника, а не в бюджет"], uz: ["MHTJ", `${pct(TAX_RATES.INPS)}`, "JShShSning bir qismi: byudjetga emas, xodimning jamg'arma hisobiga o'tkaziladi"] },
+      { ru: ["НДФЛ", `${pct(TAX_RATES.NDFL)}`, "Удерживается из зарплаты"], uz: ["JShDS", `${pct(TAX_RATES.NDFL)}`, "Ish haqidan ushlab qolinadi"] },
+      { ru: ["ИНПС", `${pct(TAX_RATES.INPS)}`, "Часть НДФЛ: зачисляется на накопительный счёт работника, а не в бюджет"], uz: ["MHTJ", `${pct(TAX_RATES.INPS)}`, "JShDSning bir qismi: byudjetga emas, xodimning jamg'arma hisobiga o'tkaziladi"] },
       { ru: ["Социальный налог (коммерч.)", `${pct(TAX_RATES.SOCIAL_TAX)}`, "За счёт работодателя"], uz: ["Ijtimoiy soliq (tijoriy)", `${pct(TAX_RATES.SOCIAL_TAX)}`, "Ish beruvchi hisobidan"] },
       { ru: ["Социальный налог (бюджет.)", `${pct(TAX_RATES.SOCIAL_TAX_BUDGET)}`, "За счёт работодателя"], uz: ["Ijtimoiy soliq (byudjet)", `${pct(TAX_RATES.SOCIAL_TAX_BUDGET)}`, "Ish beruvchi hisobidan"] },
     ],
