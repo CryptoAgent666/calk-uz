@@ -58,6 +58,19 @@ try {
   const chunkOk = chunkRes?.status === 200;
   if (!chunkOk) failed++;
   console.log(`${chunkOk ? "ok  " : "FAIL"} ${chunkRes?.status ?? "-"} ${chunk ?? "(нет ссылки на чанк)"}`);
+  // Публичные ID вшиты в клиентский код: без них нет рекламы, GA и покупки в приложении
+  // (18.12.2026 серверная сборка без переменных отдала process.env.* и заглушку goog_XXXX).
+  const chunks = [...new Set(html.match(/\/_next\/static\/chunks\/[^"']+\.js/g) || [])];
+  const js = (await Promise.all(chunks.map((c) => fetch(base + c).then((r) => r.text())))).join("\n");
+  for (const [name, re] of [
+    ["AdSense ID", /adsbygoogle\.js\?client=ca-pub-\d{6,}/],
+    ["GA ID", /\bG-[A-Z0-9]{8,}\b/],
+    ["ключ RevenueCat Android", /goog_(?!X{6})[A-Za-z0-9]{10,}/],
+  ]) {
+    const ok = re.test(js);
+    if (!ok) failed++;
+    console.log(`${ok ? "ok  " : "FAIL"} ${name} вшит в клиентский код`);
+  }
   // Заголовки безопасности из next.config.ts (CSP держит рекламу AdSense).
   const h = (await fetch(`${base}/ru`)).headers;
   const cspOk = (h.get("content-security-policy") || "").includes("pagead2.googlesyndication.com");

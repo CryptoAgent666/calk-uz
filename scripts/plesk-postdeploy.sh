@@ -43,9 +43,17 @@ exec 2>&1
   # Install deps + build. --include=dev ensures build-time packages are present
   # even if NODE_ENV=production. (No postinstall hook since 29.10.2026: the
   # normal deploy ships a ready .next from CI and must not rebuild on the server.)
+  # CI-built standalone in the snapshot (marker .next/standalone/.ci-build):
+  # nothing to install or build here. A server-side build has no CI variables and
+  # would ship a bundle without AdSense/GA/RevenueCat ids (happened 18.12.2026);
+  # npm install also refills ~/.npm and dev deps against the disk quota.
+  if [ -f .next/standalone/.ci-build ] && [ -z "${FORCE_BUILD:-}" ]; then
+    echo "-- CI build $(cat .next/standalone/.ci-build) present: skip npm install/build (FORCE_BUILD=1 to override) --"
+  else
   echo "-- npm install + next build --"
   if ! npm install --include=dev --no-audit --no-fund || ! npm run build; then
     echo "!! npm install/build FAILED"; exit 1
+  fi
   fi
 
   # --- restart the running server (safe auto-detect, no duplicates) ---

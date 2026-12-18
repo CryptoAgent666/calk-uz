@@ -12,6 +12,7 @@
 - `next.config.ts`: `output: "standalone"`. `app.js` теперь только запускает `.next/standalone/server.js`; прежний custom server через `require("next")` убран (он же требовал `typescript` на сервере, чтобы прочитать `next.config.ts`).
 - `npm run build` копирует `public` и `.next/static` в standalone (`scripts/standalone-assets.mjs`, падает без ads.txt / app-ads.txt / app-config.json). CI перед публикацией гоняет `npm run smoke` — `node app.js`, 16 адресов, чанк, CSP с доменами AdSense.
 - В ветку `deploy` идёт `.next/standalone` вместо `.next`. Локально: 188/188 адресов sitemap — 200, редиректы и заголовки как на проде.
+- **Регрессия 18.12 18:18 UTC → исправлена тем же днём.** После git-деплоя Plesk сам запускает `npm install` и `npm run build`. Раньше `next build` писал в корневой `.next`, а сервер, похоже, работал на сборке из CI; теперь серверная сборка перезаписала `.next/standalone` — без переменных CI: на сайте не было AdSense и GA, в Android-приложении ключ RevenueCat был заглушкой `goog_XXXX`. Исправление: публичные ID в `.env.production` (любая сборка их вшивает), метка `.next/standalone/.ci-build` из CI — `scripts/build.mjs` и `plesk-postdeploy.sh` при ней не собирают; смоук проверяет, что ID AdSense, GA и ключ RevenueCat вшиты в клиентский код.
 
 ## 2026-12-16: полировка — узбекская терминология, язык страниц, ссылки
 

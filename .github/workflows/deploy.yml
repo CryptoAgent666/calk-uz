@@ -67,6 +67,13 @@ jobs:
           SMOKE_VERSION: ${{ github.sha }}
         run: npm run smoke
 
+      # Plesk runs npm install + npm run build after every git deploy. That build has
+      # none of the variables above and overwrote this one on 18.12.2026 (no AdSense,
+      # GA or RevenueCat key on the live site). scripts/build.mjs and
+      # scripts/plesk-postdeploy.sh skip the server build when this marker is present.
+      - name: Mark the standalone build as CI-built
+        run: echo "$GITHUB_SHA $(date -u +%FT%TZ)" > .next/standalone/.ci-build
+
       - name: Stamp Passenger restart trigger
         run: |
           mkdir -p tmp
