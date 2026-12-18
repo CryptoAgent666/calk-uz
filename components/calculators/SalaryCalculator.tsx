@@ -1,0 +1,140 @@
+'use client'
+
+import { useState, useMemo } from 'react'
+import { useLocale } from 'next-intl'
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
+import { Label } from '@/components/ui/label'
+import { Input } from '@/components/ui/input'
+import { Switch } from '@/components/ui/switch'
+import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs'
+import { Badge } from '@/components/ui/badge'
+import { calculateSalaryGrossToNet, calculateSalaryNetToGross, type SalaryResult } from '@/lib/calculators/salary'
+import { formatCurrency, parseNumericInput, formatDecimal } from '@/lib/utils'
+
+export default function SalaryCalculator() {
+  const locale = useLocale()
+  const [mode, setMode] = useState<'gross-to-net' | 'net-to-gross'>('gross-to-net')
+  const [amount, setAmount] = useState('15 000 000')
+  const [isITPark, setIsITPark] = useState(false)
+  const [isBudgetOrg, setIsBudgetOrg] = useState(false)
+
+  const result = useMemo<SalaryResult | null>(() => {
+    const value = parseNumericInput(amount) || 0
+    if (value <= 0) return null
+    return mode === 'gross-to-net'
+      ? calculateSalaryGrossToNet({ grossSalary: value, isITPark, isBudgetOrg })
+      : calculateSalaryNetToGross(value, isITPark)
+  }, [amount, mode, isITPark, isBudgetOrg])
+
+  const t = locale === 'uz'
+    ? {
+        title: 'Ish haqi kalkulyatori',
+        grossToNet: 'Brutto → Netto',
+        netToGross: 'Netto → Brutto',
+        enterAmount: mode === 'gross-to-net' ? 'Brutto ish haqi (UZS)' : 'Netto ish haqi (UZS)',
+        itPark: 'IT Park rezidenti (7,5%)',
+        budgetOrg: 'Byudjet tashkiloti (25% ijtimoiy soliq)',
+        results: 'Natijalar',
+        gross: 'Brutto ish haqi',
+        ndfl: 'JShDS',
+        inps: "shu jumladan INPS (0,1%, JShDS ichida)",
+        net: 'Netto ish haqi (qo\'lga)',
+        socialTax: 'Ijtimoiy soliq (ish beruvchi)',
+        totalCost: 'Ish beruvchi uchun jami xarajat',
+        effectiveRate: 'Samarali soliq stavkasi',
+        placeholder: "Miqdorni kiriting",
+      }
+    : {
+        title: 'Зарплатный калькулятор',
+        grossToNet: 'Гросс → Нетто',
+        netToGross: 'Нетто → Гросс',
+        enterAmount: mode === 'gross-to-net' ? 'Зарплата брутто (UZS)' : 'Зарплата нетто (UZS)',
+        itPark: 'Резидент IT Park (7,5%)',
+        budgetOrg: 'Бюджетная организация (25% соц. налог)',
+        results: 'Результаты',
+        gross: 'Зарплата брутто',
+        ndfl: 'НДФЛ',
+        inps: 'в том числе ИНПС (0,1%, внутри НДФЛ)',
+        net: 'Зарплата нетто (на руки)',
+        socialTax: 'Социальный налог (работодатель)',
+        totalCost: 'Общие затраты работодателя',
+        effectiveRate: 'Эффективная ставка налога',
+        placeholder: 'Введите сумму',
+      }
+
+  return (
+    <div className="space-y-6">
+      <Tabs value={mode} onValueChange={(v) => setMode(v as typeof mode)}>
+        <TabsList className="grid w-full grid-cols-2">
+          <TabsTrigger value="gross-to-net">{t.grossToNet}</TabsTrigger>
+          <TabsTrigger value="net-to-gross">{t.netToGross}</TabsTrigger>
+        </TabsList>
+      </Tabs>
+
+      <Card>
+        <CardContent className="pt-6 space-y-4">
+          <div>
+            <Label htmlFor="amount">{t.enterAmount}</Label>
+            <Input
+              id="amount"
+              type="text"
+              inputMode="decimal"
+              placeholder={t.placeholder}
+              value={amount}
+              onChange={(e) => setAmount(e.target.value)}
+              className="mt-1 text-lg"
+            />
+          </div>
+
+          <div className="flex items-center justify-between">
+            <Label htmlFor="itpark" className="cursor-pointer">{t.itPark}</Label>
+            <Switch id="itpark" checked={isITPark} onCheckedChange={setIsITPark} />
+          </div>
+
+          {mode === 'gross-to-net' && (
+            <div className="flex items-center justify-between">
+              <Label htmlFor="budget" className="cursor-pointer">{t.budgetOrg}</Label>
+              <Switch id="budget" checked={isBudgetOrg} onCheckedChange={setIsBudgetOrg} />
+            </div>
+          )}
+        </CardContent>
+      </Card>
+
+      {result && (
+        <Card className="border-primary/20">
+          <CardHeader>
+            <CardTitle className="text-lg">{t.results}</CardTitle>
+          </CardHeader>
+          <CardContent className="space-y-3">
+            <ResultRow label={t.gross} value={result.grossSalary} locale={locale} />
+            <ResultRow label={`${t.ndfl} (${formatDecimal(result.ndflRate, 2, 0)}%)`} value={-result.ndflAmount} locale={locale} negative />
+            <ResultRow label={t.inps} value={result.inpsAmount} locale={locale} />
+            <div className="border-t pt-3">
+              <ResultRow label={t.net} value={result.netSalary} locale={locale} highlight />
+            </div>
+            <div className="border-t pt-3">
+              <ResultRow label={`${t.socialTax} (${formatDecimal(result.socialTaxRate, 2, 0)}%)`} value={result.socialTaxAmount} locale={locale} />
+              <ResultRow label={t.totalCost} value={result.totalEmployerCost} locale={locale} />
+            </div>
+            <div className="text-center pt-2">
+              <Badge variant="secondary">{t.effectiveRate}: {formatDecimal(result.effectiveRate, 1)}%</Badge>
+            </div>
+          </CardContent>
+        </Card>
+      )}
+    </div>
+  )
+}
+
+function ResultRow({ label, value, locale, negative, highlight }: {
+  label: string; value: number; locale: string; negative?: boolean; highlight?: boolean
+}) {
+  return (
+    <div className={`flex justify-between items-center gap-3 ${highlight ? 'font-bold text-lg text-primary' : ''}`}>
+      <span className="text-muted-foreground">{label}</span>
+      <span className={negative ? 'text-destructive' : highlight ? 'text-primary' : ''}>
+        {negative && value < 0 ? '−' : ''}{formatCurrency(Math.abs(value), 'UZS', locale)}
+      </span>
+    </div>
+  )
+}

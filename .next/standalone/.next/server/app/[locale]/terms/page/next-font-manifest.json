@@ -1,0 +1,11 @@
+{
+  "pages": {},
+  "app": {
+    "[project]/app/[locale]/terms/page": [
+      "static/media/9c72aa0f40e4eef8-s.p.16wz0325sxe26.woff2",
+      "static/media/83afe278b6a6bb3c-s.p.0ppem4h4u4.as.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pagesUsingSizeAdjust": false
+}
