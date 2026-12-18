@@ -4,8 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "build": "next build && node scripts/standalone-assets.mjs",
+    "start": "node app.js",
+    "smoke": "node scripts/smoke-standalone.mjs",
     "lint": "eslint",
     "check:stale": "node scripts/check-stale-prose.mjs && node scripts/check-ledger-consistency.mjs"
   },

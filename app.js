@@ -1,25 +1,14 @@
-const { createServer } = require("http");
-const { parse } = require("url");
-const next = require("next");
-
-const dev = false;
-const hostname = "0.0.0.0";
-const port = parseInt(process.env.PORT, 10) || 3000;
-
-const app = next({ dev, hostname, port });
-const handle = app.getRequestHandler();
-
-app.prepare().then(() => {
-  createServer(async (req, res) => {
-    try {
-      const parsedUrl = parse(req.url, true);
-      await handle(req, res, parsedUrl);
-    } catch (err) {
-      console.error("Error occurred handling", req.url, err);
-      res.statusCode = 500;
-      res.end("internal server error");
-    }
-  }).listen(port, () => {
-    console.log(`> Ready on http://${hostname}:${port}`);
-  });
-});
+// Стартовый файл Passenger в Plesk (Node.js → «Файл запуска приложения»: app.js).
+//
+// С 12.2026 сайт работает из сборки Next `output: "standalone"`: в .next/standalone
+// лежат server.js, только нужные рантайму пакеты (~40 МБ) и копия public и
+// .next/static (scripts/standalone-assets.mjs). Полный node_modules на сервере
+// больше не нужен, «Установку NPM» в Plesk нажимать не надо.
+//
+// Откат на прежний запуск (custom server через require("next")) — git revert
+// этого коммита; он требует полного node_modules на сервере.
+//
+// Passenger перехватывает listen(), порт и адрес ему не важны. HOSTNAME задаём
+// явно: в некоторых окружениях это имя машины, и server.js слушал бы только его.
+process.env.HOSTNAME = "0.0.0.0";
+require("./.next/standalone/server.js");

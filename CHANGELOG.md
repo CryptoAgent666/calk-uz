@@ -6,6 +6,13 @@
 
 
 
+## 2026-12-19: сервер из standalone-сборки
+
+- Хостинг дважды упирался в квоту (28.10 и 18.12.2026, сайт 503). Полный `node_modules` на сервере ~370 МБ, кэш npm до 633 МБ; рантайму нужно ~40 МБ.
+- `next.config.ts`: `output: "standalone"`. `app.js` теперь только запускает `.next/standalone/server.js`; прежний custom server через `require("next")` убран (он же требовал `typescript` на сервере, чтобы прочитать `next.config.ts`).
+- `npm run build` копирует `public` и `.next/static` в standalone (`scripts/standalone-assets.mjs`, падает без ads.txt / app-ads.txt / app-config.json). CI перед публикацией гоняет `npm run smoke` — `node app.js`, 16 адресов, чанк, CSP с доменами AdSense.
+- В ветку `deploy` идёт `.next/standalone` вместо `.next`. Локально: 188/188 адресов sitemap — 200, редиректы и заголовки как на проде.
+
 ## 2026-12-16: полировка — узбекская терминология, язык страниц, ссылки
 
 - Свой обход 188 адресов: кириллица на `/uz`, латиница на `/ru`, английские слова, типографика, мёртвые якоря.

@@ -94,6 +94,9 @@ Monitored by DATA_HUB: Tier-1 weekly (`calk-uz-monitor-config.json`) + Tier-2 qu
 повод перечитать константу, а не описание расхождения. Loop: alert → verify → fix `lib/constants` /
 `lib/calculators` / прозу в `lib/data` → changelog в `updates.ts` → `npm run check:stale` → build → push.
 Деплой идёт через GitHub Actions: push в `main` → сборка → снапшот в ветку `deploy` → Plesk подхватывает.
+Сервер запускается из `output: "standalone"` (`app.js` → `.next/standalone/server.js`); `npm run build` сам копирует
+туда `public` и `.next/static` (`scripts/standalone-assets.mjs`), CI перед публикацией гоняет `npm run smoke`
+(страницы, ads.txt, app-ads.txt, app-config.json, чанки, CSP). «Установка NPM» в Plesk больше не нужна.
 
 # Monetization (сайт + приложения) — не переоткрывать обследованием
 
