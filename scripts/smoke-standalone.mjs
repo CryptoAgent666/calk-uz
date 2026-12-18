@@ -23,6 +23,9 @@ const checks = [
   ["/robots.txt", 200, "Sitemap"],
   ["/sitemap.xml", 200, "<urlset"],
   ["/calculator/alimenty", 301, null],
+  // Ссылки установленного iOS-приложения (настройки и закладки)
+  ["/privacy-policy", 301, null],
+  ["/uz/calculator/kursy-bankov", 301, null],
   ["/phpmyadmin", 404, null],
 ];
 if (process.env.SMOKE_VERSION) checks.push(["/version.txt", 200, process.env.SMOKE_VERSION]);

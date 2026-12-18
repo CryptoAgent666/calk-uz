@@ -95,6 +95,9 @@ const nextConfig: NextConfig = {
       const rules = [
         { source: `/ru/calculator/${ru}`, destination: toRu },
         { source: `/uz/calculator/${uz}`, destination: toUz },
+        // Закладки iOS-приложения (BookmarksViewController) подставляют русский слаг и в /uz.
+        { source: `/uz/calculator/${ru}`, destination: toUz },
+        { source: `/ru/calculator/${uz}`, destination: toRu },
         { source: `/ru/calculator/${en}`, destination: toRu },
         { source: `/uz/calculator/${en}`, destination: toUz },
         { source: `/calculator/${ru}`, destination: toRu },
@@ -131,11 +134,18 @@ const nextConfig: NextConfig = {
     const pages = ["about", "contact", "privacy", "terms", "updates", "methodology"].flatMap((page) => [
       { source: `/${page}`, destination: `/ru/${page}`, statusCode: 301 as const },
     ])
+    // iOS-приложение (SettingsViewController) открывает /privacy-policy/ — такой страницы
+    // нет, политика живёт на /{locale}/privacy. Редирект чинит уже установленные версии.
+    const legacy = [
+      { source: "/privacy-policy", destination: "/ru/privacy", statusCode: 301 as const },
+      { source: "/ru/privacy-policy", destination: "/ru/privacy", statusCode: 301 as const },
+      { source: "/uz/privacy-policy", destination: "/uz/privacy", statusCode: 301 as const },
+    ]
     const sections = [
       { source: "/category/:id", destination: "/ru/category/:id", statusCode: 301 as const },
       { source: "/author/:id", destination: "/ru/author/:id", statusCode: 301 as const },
     ]
-    return [...removed, ...slugRules, ...pages, ...sections]
+    return [...removed, ...slugRules, ...pages, ...legacy, ...sections]
   },
   async headers() {
     return [
